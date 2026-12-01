@@ -195,3 +195,4 @@ action-lists:
     /content/documents/administration/labels/pages/itinerary: reload
     /content/documents/administration/labels/modules/otyml: reload
     /content/documents/administration/labels/modules/megalinks: reload    
+    /content/documents/administration/bsh-labels/modules/events-listings-module: reload
