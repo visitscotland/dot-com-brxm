@@ -185,7 +185,7 @@ public class EnhancedLink extends FlatLink {
     public void setVideoMetadata(YoutubeVideo videoMetadata) {
         this.videoMetadata = videoMetadata;
     }
-}
+
 
     public String getTag() {
         return tag;
