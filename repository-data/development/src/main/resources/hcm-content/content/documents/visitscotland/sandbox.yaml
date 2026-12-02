@@ -61511,7 +61511,7 @@
       hippostd:state: draft
       hippostdpubwf:createdBy: admin
       hippostdpubwf:creationDate: 2026-12-02T12:31:51.073Z
-      hippostdpubwf:lastModificationDate: 2026-12-02T12:33:46.289Z
+      hippostdpubwf:lastModificationDate: 2026-12-02T14:16:32.681Z
       hippostdpubwf:lastModifiedBy: admin
       hippotranslation:id: 2cf49f58-fe55-4cc0-8bac-06942e4c4855
       hippotranslation:locale: en
@@ -61548,6 +61548,10 @@
         hippostd:content: <p>No matter the time of year, there’s always something
           going on. When the darker nights arrive, the festival spirit still shines
           bright with Burns Night, Hogmanay and a range of wonderful winter festivals.</p>
+      /visitscotland:products:
+        jcr:primaryType: visitscotland:ExternalLink
+        visitscotland:label: View all Events
+        visitscotland:link: https://www.visitscotland.com/site-search-results?category=events&page=1
     /seasonal-events[2]:
       jcr:primaryType: visitscotland:Megalinks
       jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
@@ -61557,7 +61561,7 @@
       hippostd:state: unpublished
       hippostdpubwf:createdBy: admin
       hippostdpubwf:creationDate: 2026-12-02T12:31:51.073Z
-      hippostdpubwf:lastModificationDate: 2026-12-02T12:33:53.150Z
+      hippostdpubwf:lastModificationDate: 2026-12-02T14:17:04.039Z
       hippostdpubwf:lastModifiedBy: admin
       hippotranslation:id: 2cf49f58-fe55-4cc0-8bac-06942e4c4855
       hippotranslation:locale: en
@@ -61594,6 +61598,10 @@
         hippostd:content: <p>No matter the time of year, there’s always something
           going on. When the darker nights arrive, the festival spirit still shines
           bright with Burns Night, Hogmanay and a range of wonderful winter festivals.</p>
+      /visitscotland:products:
+        jcr:primaryType: visitscotland:ExternalLink
+        visitscotland:label: View all Events
+        visitscotland:link: https://www.visitscotland.com/site-search-results?category=events&page=1
     /seasonal-events[3]:
       jcr:primaryType: visitscotland:Megalinks
       jcr:mixinTypes: ['mix:referenceable']
@@ -61603,9 +61611,9 @@
       hippostd:state: published
       hippostdpubwf:createdBy: admin
       hippostdpubwf:creationDate: 2026-12-02T12:31:51.073Z
-      hippostdpubwf:lastModificationDate: 2026-12-02T12:33:53.150Z
+      hippostdpubwf:lastModificationDate: 2026-12-02T14:17:04.039Z
       hippostdpubwf:lastModifiedBy: admin
-      hippostdpubwf:publicationDate: 2026-12-02T12:33:55.505Z
+      hippostdpubwf:publicationDate: 2026-12-02T14:17:05.938Z
       hippotranslation:id: 2cf49f58-fe55-4cc0-8bac-06942e4c4855
       hippotranslation:locale: en
       visitscotland:layout: Grid
@@ -61641,3 +61649,7 @@
         hippostd:content: <p>No matter the time of year, there’s always something
           going on. When the darker nights arrive, the festival spirit still shines
           bright with Burns Night, Hogmanay and a range of wonderful winter festivals.</p>
+      /visitscotland:products:
+        jcr:primaryType: visitscotland:ExternalLink
+        visitscotland:label: View all Events
+        visitscotland:link: https://www.visitscotland.com/site-search-results?category=events&page=1
