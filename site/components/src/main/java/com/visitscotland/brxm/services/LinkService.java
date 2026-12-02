@@ -39,7 +39,7 @@ public class LinkService {
 
     //TODO: Use entry factory
     static final String VL_ITINERARY_MAP = "vs-itinerary-transports";
-    private final static String EVENTS_TAGS = "seasonal-events-tags";
+    private static final  String EVENTS_TAGS = "seasonal-events-tags";
 
     private final DMSDataService dmsData;
     private final ResourceBundleService bundle;
