@@ -609,8 +609,10 @@ public class LinkService {
         return sharedLink.getImage() != null && !Contract.isEmpty(sharedLink.getImage().getPath());
     }
     private String getSeasonalEventFirstTag(String[] tags, Locale locale) {
-        String tag = tags != null && tags.length > 0 ? tags[0] : null;
-        return bundle.getResourceBundle(EVENTS_TAGS, tag, locale);
+        if (tags == null || tags.length == 0) {
+            return null;
+        }
+        return bundle.getResourceBundle(EVENTS_TAGS, tags[0], locale);
     }
 
     private void setEnhanceLink(EnhancedLink link, HippoBean linkType, Locale locale, JsonNode product) {
