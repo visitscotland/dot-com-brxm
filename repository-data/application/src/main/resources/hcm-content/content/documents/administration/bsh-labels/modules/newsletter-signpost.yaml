@@ -3,7 +3,7 @@
   jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
   jcr:uuid: b5e7bda0-e6a9-43b8-86af-1e09c9bcd3f3
   hippo:name: Newsletter Signpost
-  hippo:versionHistory: 96a57a43-c340-4f06-9fad-b07a42afddfc
+  hippo:versionHistory: e8f0d745-4213-410f-9985-d8d0d336b146
   /newsletter-signpost[1]:
     jcr:primaryType: resourcebundle:resourcebundle
     jcr:mixinTypes: ['mix:versionable']
@@ -13,7 +13,7 @@
     hippostd:state: unpublished
     hippostdpubwf:createdBy: admin
     hippostdpubwf:creationDate: 2021-05-17T15:10:33.190+01:00
-    hippostdpubwf:lastModificationDate: 2024-07-30T19:21:47.190+01:00
+    hippostdpubwf:lastModificationDate: 2026-12-02T13:50:57.610Z
     hippostdpubwf:lastModifiedBy: admin
     resourcebundle:descriptions: ['', '', '', '', '']
     resourcebundle:id: bsh.newsletter-signpost
@@ -21,7 +21,7 @@
       newsletter.copy, newsletter.image]
     resourcebundle:messages: [Newsletter Sign up, 'https://businessevents.visitscotland.com/newsletter-signup/',
       Sign up Now, 'Subscribe here to our newsletter for updates, articles and insights
-        from across the Scottish business events sector.', assets/images/illustrations/newsletter.svg]
+        from across the Scottish business events sector.', /illustrations/newsletter-background.jpg]
   /newsletter-signpost[2]:
     jcr:primaryType: resourcebundle:resourcebundle
     jcr:mixinTypes: ['mix:referenceable']
@@ -31,7 +31,7 @@
     hippostd:state: draft
     hippostdpubwf:createdBy: admin
     hippostdpubwf:creationDate: 2021-05-17T15:10:33.190+01:00
-    hippostdpubwf:lastModificationDate: 2024-07-30T19:21:40.331+01:00
+    hippostdpubwf:lastModificationDate: 2026-12-02T13:49:56.806Z
     hippostdpubwf:lastModifiedBy: admin
     resourcebundle:descriptions: ['', '', '', '', '']
     resourcebundle:id: bsh.newsletter-signpost
@@ -39,7 +39,7 @@
       newsletter.copy, newsletter.image]
     resourcebundle:messages: [Newsletter Sign up, 'https://businessevents.visitscotland.com/newsletter-signup/',
       Sign up Now, 'Subscribe here to our newsletter for updates, articles and insights
-        from across the Scottish business events sector.', assets/images/illustrations/newsletter.svg]
+        from across the Scottish business events sector.', /illustrations/newsletter-background.jpg]
   /newsletter-signpost[3]:
     jcr:primaryType: resourcebundle:resourcebundle
     jcr:mixinTypes: ['mix:referenceable']
@@ -49,13 +49,13 @@
     hippostd:state: published
     hippostdpubwf:createdBy: admin
     hippostdpubwf:creationDate: 2021-05-17T15:10:33.190+01:00
-    hippostdpubwf:lastModificationDate: 2024-07-30T19:21:47.190+01:00
+    hippostdpubwf:lastModificationDate: 2026-12-02T13:50:57.610Z
     hippostdpubwf:lastModifiedBy: admin
-    hippostdpubwf:publicationDate: 2024-07-30T19:21:50.892+01:00
+    hippostdpubwf:publicationDate: 2026-12-02T13:51:00.784Z
     resourcebundle:descriptions: ['', '', '', '', '']
     resourcebundle:id: bsh.newsletter-signpost
     resourcebundle:keys: [newsletter.title, newsletter.cta.link, newsletter.cta.text,
       newsletter.copy, newsletter.image]
     resourcebundle:messages: [Newsletter Sign up, 'https://businessevents.visitscotland.com/newsletter-signup/',
       Sign up Now, 'Subscribe here to our newsletter for updates, articles and insights
-        from across the Scottish business events sector.', assets/images/illustrations/newsletter.svg]
+        from across the Scottish business events sector.', /illustrations/newsletter-background.jpg]
