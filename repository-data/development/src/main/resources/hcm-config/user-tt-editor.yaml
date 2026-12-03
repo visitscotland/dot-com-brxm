@@ -1,6 +1,6 @@
 definitions:
   config:
-    /hippo:configuration/hippo:users/bsh-editor:
+    /hippo:configuration/hippo:users/tt-editor:
       jcr:primaryType: hipposys:user
       hipposys:active: true
       hipposys:firstname: Editor
