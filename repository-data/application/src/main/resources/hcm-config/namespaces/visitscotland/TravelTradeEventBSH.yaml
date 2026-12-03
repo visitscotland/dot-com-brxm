@@ -194,7 +194,7 @@ definitions:
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
               size: '4'
-              maxlength: '4'
+              compoundNamesMaxLength: 4
           /organiser:
             jcr:primaryType: frontend:plugin
             caption: Organiser
@@ -254,8 +254,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: '3'
-              size: '3'
           /vat:
             jcr:primaryType: frontend:plugin
             caption: +VAT

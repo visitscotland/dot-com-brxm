@@ -69,7 +69,7 @@ public class PageTemplateInitializer  {
         addOTYML(pageCompositionHelper, pageTemplate);
 
         authorService.getBlog(pageCompositionHelper).ifPresent(pageTemplate::setAuthor);
-        addNewsletterSignup(pageCompositionHelper).ifPresent(pageTemplate::setNewsletter);
+        createNewsletterSignup(pageCompositionHelper).ifPresent(pageTemplate::setNewsletter);
 
         addSiteSpecificConfiguration(pageCompositionHelper);
 
@@ -103,6 +103,7 @@ public class PageTemplateInitializer  {
                 pageConfig.addAllSiteLabels(AMBIENT_VIDEO_BUNDLE);
             } else {
                 pageConfig.addAllSiteLabels(VIDEO_BUNDLE);
+                pageConfig.addVideoSchema(video);
             }
             pageTemplate.setVideo(video);
         }
@@ -134,7 +135,7 @@ public class PageTemplateInitializer  {
     /**
      * Adds the newsletter configuration to the request taking into account the target: (VisitScotland, Business Events or Ski)
      */
-    protected Optional<SignpostModule> addNewsletterSignup(PageCompositionHelper pageCompositionHelper) throws PageCompositionException {
+    protected Optional<SignpostModule> createNewsletterSignup(PageCompositionHelper pageCompositionHelper) throws PageCompositionException {
         Page page = pageCompositionHelper.getPage();
         if (Boolean.TRUE.equals(page.getHideNewsletter())) {
             return Optional.empty();
