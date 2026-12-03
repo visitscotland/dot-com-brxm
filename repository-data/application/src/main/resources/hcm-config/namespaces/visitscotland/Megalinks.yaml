@@ -139,7 +139,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: ''
           /introduction:
             jcr:primaryType: frontend:plugin
             caption: Copy

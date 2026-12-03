@@ -91,8 +91,6 @@ definitions:
             wicket.id: ${cluster.id}.field
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              size: ''
-              maxlength: ''
           /copy:
             jcr:primaryType: frontend:plugin
             caption: Override Copy
