@@ -15,7 +15,6 @@ import com.visitscotland.brxm.model.*;
 import com.visitscotland.brxm.model.Module;
 import com.visitscotland.brxm.model.megalinks.EnhancedLink;
 import com.visitscotland.brxm.model.megalinks.Entry;
-import com.visitscotland.brxm.pagebuilder.InvalidContentException;
 import com.visitscotland.brxm.utils.*;
 import com.visitscotland.utils.Contract;
 import org.hippoecm.hst.container.RequestContextProvider;
@@ -40,6 +39,7 @@ public class LinkService {
 
     //TODO: Use entry factory
     static final String VL_ITINERARY_MAP = "vs-itinerary-transports";
+    private static final  String EVENTS_TAGS = "seasonal-events-tags";
 
     private final DMSDataService dmsData;
     private final ResourceBundleService bundle;
@@ -554,13 +554,15 @@ public class LinkService {
         } else {
             link = new EnhancedLink();
             link.setTeaser(sharedLink.getTeaser());
-            if (sharedLink.getLinkType() instanceof CMSLink) {
-                CMSLink cmsLink = (CMSLink) sharedLink.getLinkType();
-                if (cmsLink.getLink() instanceof Page) {
-                    link.setLink(utils.createUrl((Page) cmsLink.getLink()));
-                }
-            } else {
-                link.setLink(getPlainLink(locale, sharedLink.getLinkType(), product));
+            if (sharedLink.getLinkType() instanceof SeasonalEventLink) {
+                SeasonalEventLink eventLink = (SeasonalEventLink) sharedLink.getLinkType();
+                link.setLocation(eventLink.getLocation());
+                link.setDates(eventLink.getDates());
+                link.setTag(getSeasonalEventFirstTag(eventLink.getTags(), locale));
+                setEnhanceLink(link, eventLink.getLinkType(), locale, product);
+            }
+            else {
+                setEnhanceLink(link, sharedLink.getLinkType(), locale, product);
             }
         }
 
@@ -605,6 +607,23 @@ public class LinkService {
 
     private boolean hasOverrideImage(SharedLink sharedLink){
         return sharedLink.getImage() != null && !Contract.isEmpty(sharedLink.getImage().getPath());
+    }
+    private String getSeasonalEventFirstTag(String[] tags, Locale locale) {
+        if (tags == null || tags.length == 0) {
+            return null;
+        }
+        return bundle.getResourceBundle(EVENTS_TAGS, tags[0], locale);
+    }
+
+    private void setEnhanceLink(EnhancedLink link, HippoBean linkType, Locale locale, JsonNode product) {
+        if (linkType instanceof CMSLink) {
+            CMSLink cmsLink = (CMSLink) linkType;
+            if (cmsLink.getLink() instanceof Page) {
+                link.setLink(utils.createUrl((Page) cmsLink.getLink()));
+            }
+        } else {
+            link.setLink(getPlainLink(locale, linkType, product));
+        }
     }
 
     /**
@@ -700,15 +719,18 @@ public class LinkService {
         videoLink.setLink(video.getUrl());
         videoLink.setCta(bundle.getVideoCtaLabel(video.getLabel(), locale));
         videoLink.setType(LinkType.VIDEO);
+        videoLink.setPublishedDate(new Date());
 
         if (isYoutubeUrl(video.getUrl())) {
             String youtubeId = getYoutubeId(video.getUrl());
             videoLink.setYoutubeId(youtubeId);
             Optional<YoutubeVideo> videoInfo = youtubeApiService.getVideoInfo(youtubeId);
-            videoLink.setPublishedDate(videoInfo.map(YoutubeVideo::getPublishDate).orElse(new Date()));
-        } else {
-            videoLink.setPublishedDate(new Date());
+            if (videoInfo.isPresent()) {
+                videoLink.setVideoMetadata(videoInfo.get());
+                videoLink.setPublishedDate(videoInfo.get().getPublishDate());
+            }
         }
+
         return videoLink;
     }
 
