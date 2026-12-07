@@ -198,3 +198,5 @@ action-lists:
     /content/documents/administration/bsh-labels/modules/events-listings-module: reload
 - 3.15.1:
     /content/documents/administration/bsh-labels/modules/events-listings: reload
+    /content/documents/administration/bsh-labels/modules/events-listings-module: reload
+    /content/documents/administration/options/comparison-tool/obs-features: reload
