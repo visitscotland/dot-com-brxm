@@ -37,6 +37,7 @@ class EventHstQueryBuilder {
     private static final String TOPICS = "visitscotland:topics";
     private static final String DEADLINE = "visitscotland:deadline";
     private static final String INTERNATIONAL = "visitscotland:international";
+    private static final String FEATURED = "visitscotland:featured";
 
     private final HstQueryBuilder builder;
 
@@ -56,6 +57,10 @@ class EventHstQueryBuilder {
      * Add pagination limits and pagination offset if needed
      */
     EventHstQueryBuilder addPagination(int pageSize) {
+
+        // order first by featured to bring all featured events to the first page
+        builder.orderByDescending(FEATURED);
+
         builder.limit(pageSize);
         if (getQueryParameters().containsKey(PAGE_PARAM)) {
             int pageIndex = Integer.parseInt(getQueryParameters().get(PAGE_PARAM)[0]);
