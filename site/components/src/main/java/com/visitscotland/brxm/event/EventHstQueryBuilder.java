@@ -95,8 +95,6 @@ class EventHstQueryBuilder {
             }
         }
 
-        builder.orderByDescending(FEATURED);
-
         return this;
     }
 
