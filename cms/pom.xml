@@ -138,6 +138,32 @@
 <!--      <scope>test</scope>-->
 <!--    </dependency>-->
 
+    <!-- Note: the hippo-plugin-relateddocs plugin is only needed as long a the bloat namespace is valid -->
+    <dependency>
+      <groupId>org.onehippo.cms7</groupId>
+      <artifactId>hippo-plugin-relateddocs</artifactId>
+      <scope>compile</scope>
+    </dependency>
+
+<!--    <dependency>-->
+<!--      <groupId>com.onehippo.cms7</groupId>-->
+<!--      <artifactId>hippo-addon-eforms-hcm-site</artifactId>-->
+<!--    </dependency>-->
+<!--    <dependency>-->
+<!--      <groupId>com.onehippo.cms7</groupId>-->
+<!--      <artifactId>hippo-addon-eforms-cms</artifactId>-->
+<!--    </dependency>-->
+<!--    <dependency>-->
+<!--      <groupId>org.onehippo.cms7</groupId>-->
+<!--      <artifactId>hippo-plugin-seo-support-repository</artifactId>-->
+<!--      <scope>compile</scope>-->
+<!--    </dependency>-->
+
+<!--    <dependency>-->
+<!--      <groupId>com.onehippo.cms7</groupId>-->
+<!--      <artifactId>hippo-addon-eforms-hcm-site</artifactId>-->
+<!--    </dependency>-->
+
   </dependencies>
   <build>
     <finalName>cms</finalName>
