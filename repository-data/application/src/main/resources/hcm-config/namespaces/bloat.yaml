@@ -1,0 +1,6 @@
+definitions:
+  config:
+    /hippo:namespaces/bloat:
+      jcr:primaryType: hipposysedit:namespace
+      jcr:mixinTypes: ['mix:referenceable']
+      jcr:uuid: b39b00d9-c980-4d3f-9a4e-03bcec98b4ce

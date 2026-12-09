@@ -1,0 +1,258 @@
+definitions:
+  config:
+    /hippo:namespaces/bloat/primary:
+      jcr:primaryType: hipposysedit:templatetype
+      jcr:mixinTypes: ['editor:editable', 'mix:referenceable']
+      jcr:uuid: ba73399b-3493-4c40-88f7-36d2c08d97b6
+      /hipposysedit:nodetype:
+        jcr:primaryType: hippo:handle
+        jcr:mixinTypes: ['mix:referenceable']
+        jcr:uuid: 104ef546-c54a-4a6d-8195-ed2240ee4165
+        /hipposysedit:nodetype:
+          jcr:primaryType: hipposysedit:nodetype
+          jcr:mixinTypes: ['hipposysedit:remodel']
+          hipposysedit:node: true
+          hipposysedit:supertype: ['hippogallery:imageset', 'hippogallery:relaxed']
+          hipposysedit:uri: http://www.onehippo.org/bloat/nt/1.0
+          /filename:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: hippogallery:filename
+            hipposysedit:type: String
+          /description:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: hippogallery:description
+            hipposysedit:type: String
+            hipposysedit:validators: [required]
+          /thumbnail:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:autocreated: true
+            hipposysedit:mandatory: true
+            hipposysedit:path: hippogallery:thumbnail
+            hipposysedit:primary: true
+            hipposysedit:type: hippogallery:image
+          /original:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: hippogallery:original
+            hipposysedit:type: hippogallery:image
+          /xs:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:xs
+            hipposysedit:type: hippogallery:image
+          /sm:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:sm
+            hipposysedit:type: hippogallery:image
+          /md:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:md
+            hipposysedit:type: hippogallery:image
+          /lg:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:lg
+            hipposysedit:type: hippogallery:image
+          /xl:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:xl
+            hipposysedit:type: hippogallery:image
+          /credit:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:credit
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /navigationCardPortrait:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:navigationCardPortrait
+            hipposysedit:type: hippogallery:image
+          /navigationCardLandscape:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:navigationCardLandscape
+            hipposysedit:type: hippogallery:image
+          /navigationCardLarge:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:path: bloat:navigationCardLarge
+            hipposysedit:type: hippogallery:image
+      /hipposysedit:prototypes:
+        jcr:primaryType: hipposysedit:prototypeset
+        /hipposysedit:prototype:
+          jcr:primaryType: bloat:primary
+          jcr:mixinTypes: ['mix:referenceable']
+          jcr:uuid: 373295e5-5ecb-4d32-a3ee-42ce91bd95d7
+          hippogallery:description: ''
+          bloat:credit: ''
+          /hippogallery:thumbnail:
+            jcr:primaryType: hippogallery:image
+            jcr:data:
+              type: binary
+              resource: /namespaces/bloat/primary/prototypes/prototype/thumbnail/thumbnail.jpg
+            jcr:lastModified: 2008-03-26T12:03:00+01:00
+            jcr:mimeType: image/jpeg
+            jcr:encoding: UTF-8
+            hippogallery:height: 94
+            hippogallery:width: 94
+          /hippogallery:original:
+            jcr:primaryType: hippogallery:image
+            hippogallery:height: 0
+            hippogallery:width: 0
+            jcr:data:
+              type: binary
+              resource: /namespaces/bloat/primary/prototypes/prototype/original/original.gif
+            jcr:lastModified: 1970-01-01T00:00:00Z
+            jcr:mimeType: image/gif
+          /bloat:xs:
+            jcr:primaryType: hippogallery:image
+            hippogallery:height: 94
+            hippogallery:width: 94
+            jcr:data:
+              type: binary
+              resource: /namespaces/bloat/primary/prototypes/prototype/xs/xs.jpg
+            jcr:encoding: UTF-8
+            jcr:lastModified: 2008-03-26T12:03:00+01:00
+            jcr:mimeType: image/jpeg
+          /bloat:sm:
+            jcr:primaryType: hippogallery:image
+            hippogallery:height: 94
+            hippogallery:width: 94
+            jcr:data:
+              type: binary
+              resource: /namespaces/bloat/primary/prototypes/prototype/sm/sm.jpg
+            jcr:encoding: UTF-8
+            jcr:lastModified: 2008-03-26T12:03:00+01:00
+            jcr:mimeType: image/jpeg
+          /bloat:md:
+            jcr:primaryType: hippogallery:image
+            hippogallery:height: 94
+            hippogallery:width: 94
+            jcr:data:
+              type: binary
+              resource: /namespaces/bloat/primary/prototypes/prototype/md/md.jpg
+            jcr:encoding: UTF-8
+            jcr:lastModified: 2008-03-26T12:03:00+01:00
+            jcr:mimeType: image/jpeg
+          /bloat:lg:
+            jcr:primaryType: hippogallery:image
+            hippogallery:height: 94
+            hippogallery:width: 94
+            jcr:data:
+              type: binary
+              resource: /namespaces/bloat/primary/prototypes/prototype/lg/lg.jpg
+            jcr:encoding: UTF-8
+            jcr:lastModified: 2008-03-26T12:03:00+01:00
+            jcr:mimeType: image/jpeg
+          /bloat:xl:
+            jcr:primaryType: hippogallery:image
+            hippogallery:height: 94
+            hippogallery:width: 94
+            jcr:data:
+              type: binary
+              resource: /namespaces/bloat/primary/prototypes/prototype/xl/xl.jpg
+            jcr:encoding: UTF-8
+            jcr:lastModified: 2008-03-26T12:03:00+01:00
+            jcr:mimeType: image/jpeg
+      /editor:templates:
+        jcr:primaryType: editor:templateset
+        /_default_:
+          jcr:primaryType: frontend:plugincluster
+          frontend:properties: [mode]
+          frontend:references: [model.compareTo, wicket.model, engine]
+          frontend:services: [wicket.id]
+          mode: edit
+          /root:
+            jcr:primaryType: frontend:plugin
+            item: ${cluster.id}.field
+            plugin.class: org.hippoecm.frontend.service.render.ListViewPlugin
+          /filename:
+            jcr:primaryType: frontend:plugin
+            caption: file name
+            field: filename
+            plugin.class: org.hippoecm.frontend.plugins.gallery.editor.FileNameDisplayPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /description:
+            jcr:primaryType: frontend:plugin
+            caption: Description
+            field: description
+            hint: Description should be no more than 100-130 characters and should
+              not start with "Image of...". A good example is "Highland cows grazing".
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /credit:
+            jcr:primaryType: frontend:plugin
+            caption: Credit
+            field: credit
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /thumbnail:
+            jcr:primaryType: frontend:plugin
+            caption: thumbnail
+            field: thumbnail
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /original:
+            jcr:primaryType: frontend:plugin
+            caption: original
+            field: original
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+          /xs:
+            jcr:primaryType: frontend:plugin
+            caption: xs
+            field: xs
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /sm:
+            jcr:primaryType: frontend:plugin
+            caption: sm
+            field: sm
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /md:
+            jcr:primaryType: frontend:plugin
+            caption: md
+            field: md
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+          /lg:
+            jcr:primaryType: frontend:plugin
+            caption: lg
+            field: lg
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+          /xl:
+            jcr:primaryType: frontend:plugin
+            caption: xl
+            field: xl
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+          /navigationCardPortrait:
+            jcr:primaryType: frontend:plugin
+            caption: navigationCardPortrait
+            field: navigationCardPortrait
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+          /navigationCardLandscape:
+            jcr:primaryType: frontend:plugin
+            caption: navigationCardLandscape
+            field: navigationCardLandscape
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+          /navigationCardLarge:
+            jcr:primaryType: frontend:plugin
+            caption: navigationCardLarge
+            field: navigationCardLarge
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
