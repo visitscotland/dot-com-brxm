@@ -125,17 +125,13 @@ pipeline {
         VS_BRC_ENV = 'demo'
         VS_BRC_STACK_URL = "https://api-${VS_BRC_STACK_URI}.onehippo.io"
         VS_BRC_STACK_API_VERSION = 'v3'
-        VS_DOCKER_IMAGE_NAME = 'vs/vs-brxm15:node18'
-        VS_DOCKER_BUILDER_IMAGE_NAME = 'vs/vs-brxm15-builder:node18'
+        VS_DOCKER_IMAGE_NAME = 'vs/vs-brxm16'
+        VS_DOCKER_BUILDER_IMAGE_NAME = 'vs/vs-brxm16-builder'
         VS_USE_DOCKER_BUILDER = "TRUE"
         // variables needed for the construction of the artefacts' url
         VS_JOB_NAME_TOKENS = env.JOB_NAME.tokenize('/')
         VS_JOB_NAME_WITH_JOB_IN_PATH = env.VS_JOB_NAME_TOKENS.join('/job/')
         VS_JOB_NAME_NO_DIR = env.JOB_NAME.tokenize('/').first()
-    }
-    tools {
-        maven 'Maven 3.5.4'
-        jdk 'jdk11'
     }
 
     stages {
@@ -175,6 +171,7 @@ pipeline {
             agent {
                 docker {
                     image '$VS_DOCKER_BUILDER_IMAGE_NAME'
+                    pullAlways 'true'
                     args '-v $JENKINS_HOME/.m2:$WORKSPACE/.m2:rw,z'
                     label 'thisAgent'
                     reuseNode true
