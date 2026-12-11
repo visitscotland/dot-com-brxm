@@ -28,6 +28,9 @@ public class EnhancedLink extends FlatLink {
     private List<String> region;
     private String readTime;
     private YoutubeVideo videoMetadata;
+    private String tag;
+    private String location;
+    private String dates;
 
     public FlatImage getImage() {
         return image;
@@ -181,5 +184,30 @@ public class EnhancedLink extends FlatLink {
 
     public void setVideoMetadata(YoutubeVideo videoMetadata) {
         this.videoMetadata = videoMetadata;
+    }
+
+
+    public String getTag() {
+        return tag;
+    }
+
+    public void setTag(String tag) {
+        this.tag = tag;
+    }
+
+    public String getLocation() {
+        return location;
+    }
+
+    public void setLocation(String location) {
+        this.location = location;
+    }
+
+    public String getDates() {
+        return dates;
+    }
+
+    public void setDates(String dates) {
+        this.dates = dates;
     }
 }
