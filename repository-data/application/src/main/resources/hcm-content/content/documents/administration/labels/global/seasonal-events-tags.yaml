@@ -3,7 +3,7 @@
   jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
   jcr:uuid: d70a5999-39c0-4ca9-a975-3689e38c2a23
   hippo:name: Seasonal Events Tags
-  hippo:versionHistory: b6bf330c-6560-436f-aa59-85d237f0d0a1
+  hippo:versionHistory: aeec23e4-7167-4a92-ad96-90cb6dc97076
   /seasonal-events-tags[1]:
     jcr:primaryType: resourcebundle:resourcebundle
     jcr:mixinTypes: ['mix:referenceable']
@@ -13,7 +13,7 @@
     hippostd:state: draft
     hippostdpubwf:createdBy: admin
     hippostdpubwf:creationDate: 2026-12-02T10:32:45.910Z
-    hippostdpubwf:lastModificationDate: 2026-12-02T10:32:45.911Z
+    hippostdpubwf:lastModificationDate: 2026-12-11T09:33:34.659Z
     hippostdpubwf:lastModifiedBy: admin
     resourcebundle:descriptions: ['', '', '', '', '', '', '', '', '', '', '', '']
     resourcebundle:id: seasonal-events-tags
@@ -21,11 +21,16 @@
       september, october, november, december]
     resourcebundle:messages: [JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV,
       DEC]
-    resourcebundle:messages_de: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_es: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_fr: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_it: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_nl: ['', '', '', '', '', '', '', '', '', '', '', '']
+    resourcebundle:messages_de: [JAN, FEB, MRZ, APR, MAI, JUN, JUL, AUG, SEP, OKT,
+      NOV, DEZ]
+    resourcebundle:messages_es: [ENE, FEB, MAR, ABR, MAY, JUN, JUL, AGO, SEP, OCT,
+      NOV, DEC]
+    resourcebundle:messages_fr: [JAN, FÉB, MAR, AVR, MAI, JUN, JUL, AOÛ, SEP, OCT,
+      NOV, DÉC]
+    resourcebundle:messages_it: [GEN, FEB, MAR, APR, MAG, GIU, LUG, AGO, SET, OTT,
+      NOV, DIC]
+    resourcebundle:messages_nl: [JAN, FEB, MRT, APR, MEI, JUN, JUL, AUG, SEP, OKT,
+      NOV, DEC]
   /seasonal-events-tags[2]:
     jcr:primaryType: resourcebundle:resourcebundle
     jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
@@ -35,7 +40,7 @@
     hippostd:state: unpublished
     hippostdpubwf:createdBy: admin
     hippostdpubwf:creationDate: 2026-12-02T10:32:45.910Z
-    hippostdpubwf:lastModificationDate: 2026-12-02T10:35:29.513Z
+    hippostdpubwf:lastModificationDate: 2026-12-11T09:39:29.089Z
     hippostdpubwf:lastModifiedBy: admin
     resourcebundle:descriptions: ['', '', '', '', '', '', '', '', '', '', '', '']
     resourcebundle:id: seasonal-events-tags
@@ -43,11 +48,16 @@
       september, october, november, december]
     resourcebundle:messages: [JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV,
       DEC]
-    resourcebundle:messages_de: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_es: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_fr: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_it: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_nl: ['', '', '', '', '', '', '', '', '', '', '', '']
+    resourcebundle:messages_de: [JAN, FEB, MRZ, APR, MAI, JUN, JUL, AUG, SEP, OKT,
+      NOV, DEZ]
+    resourcebundle:messages_es: [ENE, FEB, MAR, ABR, MAY, JUN, JUL, AGO, SEP, OCT,
+      NOV, DEC]
+    resourcebundle:messages_fr: [JAN, FÉB, MAR, AVR, MAI, JUN, JUL, AOÛ, SEP, OCT,
+      NOV, DÉC]
+    resourcebundle:messages_it: [GEN, FEB, MAR, APR, MAG, GIU, LUG, AGO, SET, OTT,
+      NOV, DIC]
+    resourcebundle:messages_nl: [JAN, FEB, MRT, APR, MEI, JUN, JUL, AUG, SEP, OKT,
+      NOV, DEC]
   /seasonal-events-tags[3]:
     jcr:primaryType: resourcebundle:resourcebundle
     jcr:mixinTypes: ['mix:referenceable']
@@ -57,17 +67,22 @@
     hippostd:state: published
     hippostdpubwf:createdBy: admin
     hippostdpubwf:creationDate: 2026-12-02T10:32:45.910Z
-    hippostdpubwf:lastModificationDate: 2026-12-02T10:35:29.513Z
+    hippostdpubwf:lastModificationDate: 2026-12-11T09:39:29.089Z
     hippostdpubwf:lastModifiedBy: admin
-    hippostdpubwf:publicationDate: 2026-12-02T10:35:33.330Z
+    hippostdpubwf:publicationDate: 2026-12-11T09:39:31.634Z
     resourcebundle:descriptions: ['', '', '', '', '', '', '', '', '', '', '', '']
     resourcebundle:id: seasonal-events-tags
     resourcebundle:keys: [january, february, march, april, may, june, july, august,
       september, october, november, december]
     resourcebundle:messages: [JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV,
       DEC]
-    resourcebundle:messages_de: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_es: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_fr: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_it: ['', '', '', '', '', '', '', '', '', '', '', '']
-    resourcebundle:messages_nl: ['', '', '', '', '', '', '', '', '', '', '', '']
+    resourcebundle:messages_de: [JAN, FEB, MRZ, APR, MAI, JUN, JUL, AUG, SEP, OKT,
+      NOV, DEZ]
+    resourcebundle:messages_es: [ENE, FEB, MAR, ABR, MAY, JUN, JUL, AGO, SEP, OCT,
+      NOV, DEC]
+    resourcebundle:messages_fr: [JAN, FÉB, MAR, AVR, MAI, JUN, JUL, AOÛ, SEP, OCT,
+      NOV, DÉC]
+    resourcebundle:messages_it: [GEN, FEB, MAR, APR, MAG, GIU, LUG, AGO, SET, OTT,
+      NOV, DIC]
+    resourcebundle:messages_nl: [JAN, FEB, MRT, APR, MEI, JUN, JUL, AUG, SEP, OKT,
+      NOV, DEC]
