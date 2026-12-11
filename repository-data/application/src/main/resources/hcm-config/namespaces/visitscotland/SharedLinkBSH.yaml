@@ -158,7 +158,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: ''
           /source:
             jcr:primaryType: frontend:plugin
             caption: Override Source
@@ -176,7 +175,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: ''
           /linkTypes:
             jcr:primaryType: frontend:plugin
             caption: Link

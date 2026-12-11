@@ -17,31 +17,10 @@ definitions:
           .meta:category: system
           type: string
           value: xm.content.admin
-      /vs-editor:
+      /everybody:
         jcr:primaryType: hipposys:authrole
         hipposys:role: readonly
         hipposys:userrole:
           .meta:category: system
           type: string
-          value: xm.content.editor
-      /be-editor:
-        jcr:primaryType: hipposys:authrole
-        hipposys:role: readonly
-        hipposys:userrole:
-          .meta:category: system
-          type: string
-          value: vs.content.business-events
-      /bsh-editor:
-        jcr:primaryType: hipposys:authrole
-        hipposys:role: readonly
-        hipposys:userrole:
-          .meta:category: system
-          type: string
-          value: vs.content.bsh
-      /bsh-author:
-        jcr:primaryType: hipposys:authrole
-        hipposys:role: readonly
-        hipposys:userrole:
-          .meta:category: system
-          type: string
-          value: vs.default-user.bsh
+          value: xm.content.user
