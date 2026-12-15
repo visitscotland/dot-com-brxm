@@ -141,7 +141,7 @@
     /selection:listitem[33]:
       jcr:primaryType: selection:listitem
       selection:key: setup-fee
-      selection:label: Setup fee
+      selection:label: Set-up fee
     /selection:listitem[34]:
       jcr:primaryType: selection:listitem
       selection:key: admin-fee
@@ -157,7 +157,7 @@
     /selection:listitem[37]:
       jcr:primaryType: selection:listitem
       selection:key: credit-debit-card
-      selection:label: Credit-debit card processing fee
+      selection:label: Credit/debit card processing fee
     /selection:listitem[38]:
       jcr:primaryType: selection:listitem
       selection:key: zero-business-cost

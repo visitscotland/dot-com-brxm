@@ -194,5 +194,11 @@ action-lists:
 - 3.15.0:
     /content/documents/administration/labels/pages/itinerary: reload
     /content/documents/administration/labels/modules/otyml: reload
-    /content/documents/administration/labels/modules/megalinks: reload    
+    /content/documents/administration/labels/modules/megalinks: reload
     /content/documents/administration/bsh-labels/modules/events-listings-module: reload
+- 3.15.1:
+    /content/documents/administration/bsh-labels/modules/events-listings: reload
+    /content/documents/administration/bsh-labels/modules/events-listings-module: reload
+- 3.15.1.1:    
+    /content/documents/administration/options/comparison-tool/obs-features: reload
+    /content/documents/administration/labels/modules/dev-module: reload
