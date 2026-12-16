@@ -75,6 +75,18 @@
       <scope>provided</scope>
     </dependency>
 
+    <!--BLOAT dependencies-->
+      <dependency>
+          <groupId>com.onehippo.cms7</groupId>
+          <artifactId>hippo-addon-eforms-hst</artifactId>
+      </dependency>
+      <dependency>
+        <groupId>org.onehippo.cms7</groupId>
+        <artifactId>hippo-plugin-relateddocs-hst-client</artifactId>
+        <scope>compile</scope>
+      </dependency>
+    <!--BLOAT end of dependencies-->
+
   </dependencies>
 
   <build>

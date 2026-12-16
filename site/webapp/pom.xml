@@ -19,11 +19,6 @@
       <artifactId>dot-com-brxm-repository-data-site</artifactId>
       <version>${project.version}</version>
     </dependency>
-<!--    <dependency>-->
-<!--      <groupId>com.visitscotland</groupId>-->
-<!--      <artifactId>dot-com-brxm-repository-data-webfiles</artifactId>-->
-<!--      <version>${project.version}</version>-->
-<!--    </dependency>-->
     <dependency>
       <groupId>com.visitscotland</groupId>
       <artifactId>dot-com-brxm-components</artifactId>
@@ -33,6 +28,23 @@
       <groupId>org.onehippo.cms7.hst.toolkit-resources.addon</groupId>
       <artifactId>hst-addon-hcm-site</artifactId>
     </dependency>
+
+    <!-- Bloat dependencies -->
+    <dependency>
+      <groupId>com.visitscotland</groupId>
+      <artifactId>bloat-repository-data-webfiles</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>com.onehippo.cms7</groupId>
+      <artifactId>hippo-addon-eforms-hst</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.onehippo.cms7</groupId>
+      <artifactId>hippo-addon-eforms-hcm-site</artifactId>
+    </dependency>
+    <!-- End of Bloat dependencies -->
+
   </dependencies>
 
   <build>
