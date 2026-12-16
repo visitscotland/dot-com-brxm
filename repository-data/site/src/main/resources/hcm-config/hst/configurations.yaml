@@ -46,6 +46,9 @@ definitions:
       /travel-trade:
         jcr:primaryType: hst:configuration
         hst:inheritsfrom: [../common]
-      /org:
+      /dot-org:
+        jcr:primaryType: hst:configuration
+        hst:inheritsfrom: [../common]
+      /dot-org-legacy:
         jcr:primaryType: hst:configuration
         hst:inheritsfrom: [../common]
