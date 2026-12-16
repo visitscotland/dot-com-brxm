@@ -1,0 +1,24 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:pages/form:
+      jcr:primaryType: hst:component
+      hst:referencecomponent: hst:abstractpages/base
+      /main:
+        jcr:primaryType: hst:containercomponent
+        hippo:identifier: 1294009c-d525-4b1e-a264-8425332b9336
+        hst:label: Forms Page
+        hst:xtype: hst.vbox
+        /form:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.org.forms.FormPageContentComponent
+          hst:iconpath: resources/addon/eforms/images/icons/form.png
+          hst:label: Enterprise Form
+          hst:parameternames: [form, postcode, eforms-from-email, eforms-from-name,
+            behaviors, eforms-mailsession, eforms-use-freemarker, vs-noindex]
+          hst:parametervalues: ['', com.visitscotland.hippo.beans, donotreply@visitscotland.com,
+            Do Not Reply, 'com.onehippo.cms7.eforms.hst.behaviors.MailFormDataBehavior,
+              com.onehippo.cms7.eforms.hst.behaviors.FormIntroBehavior,com.onehippo.cms7.eforms.hst.behaviors.StoreFormDataBehavior,com.onehippo.cms7.eforms.hst.behaviors.AfterProcessBehavior,com.visitscotland.hippo.org.components.FormActionURLBehavior,com.visitscotland.hippo.org.components.MarketoAPIBehavior,com.visitscotland.hippo.org.components.BregBehavior',
+            mail/Session, 'true', 'true']
+          hst:resourcetemplate: eforms.validation.default
+          hst:template: eforms-default
+          hst:xtype: HST.Item

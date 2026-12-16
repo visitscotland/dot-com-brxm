@@ -1,0 +1,9 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:abstractpages/breadcrumb-base:
+      jcr:primaryType: hst:component
+      hst:referencecomponent: hst:abstractpages/base
+      /banner:
+        jcr:primaryType: hst:component
+        hst:componentclassname: com.visitscotland.org.component.content.BannerContentComponent
+        hst:template: base-banner

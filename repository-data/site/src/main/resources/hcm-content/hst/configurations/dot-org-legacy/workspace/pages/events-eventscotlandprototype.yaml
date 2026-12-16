@@ -1,0 +1,129 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:pages/events-eventscotlandprototype:
+  jcr:primaryType: hst:component
+  hst:lastmodified: 2019-10-25T11:33:47.908+01:00
+  hst:referencecomponent: hst:abstractpages/eventscotland-base
+  /main:
+    jcr:primaryType: hst:containercomponent
+    hippo:identifier: 5df067c8-49b7-42d4-8c94-7278e136e76a
+    hst:label: Content
+    hst:lastmodified: 2023-03-24T11:54:14.191+01:00
+    hst:xtype: hst.vbox
+    /introduction-doc-picker:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: com.visitscotland.hippo.org.components.IntroductionDocumentComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Introduction Picker
+      hst:parameternames: [document]
+      hst:parametersinfoclassname: com.visitscotland.hippo.org.components.IntroductionDocumentComponentInfo
+      hst:parametervalues: [events/content-items/introduction-es-homepage]
+      hst:template: introduction-main
+      hst:xtype: hst.item
+    /banner7:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsBannerComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Banner
+      hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+      hst:parametervalues: [events/content-items/banner---strategy-consultation, 'webfile:/freemarker/hstdefault/essentials-banner/essentials-banner-cta.ftl']
+      hst:template: essentials-banner
+    /key-benefits-doc-picker:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: com.visitscotland.hippo.org.components.KeyBenefitsDocumentComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Key Benefits Picker
+      hst:parameternames: [document]
+      hst:parametersinfoclassname: com.visitscotland.hippo.org.components.KeyBenefitsDocumentComponentInfo
+      hst:parametervalues: [events/content-items/key-benefits---events]
+      hst:template: keybenefits-main
+      hst:xtype: hst.item
+    /banner3:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsBannerComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Banner
+      hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+      hst:parametervalues: [events/content-items/banner---themed-years, 'webfile:/freemarker/hstdefault/essentials-banner/essentials-banner-cta.ftl']
+      hst:template: essentials-banner
+      hst:xtype: hst.item
+    /seo:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: org.onehippo.forge.seo.support.SEOHelperComponent
+      hst:iconpath: images/essentials/catalog-component-icons/seo.png
+      hst:label: SEO
+      hst:parameternames: [default-meta-keywords, menu-name, menu-attribute, site-dc-copyright-link,
+        template-page-title, dc-language, document-attribute, document-title-bean-props,
+        dc-schema-link, site-title-in-template, params-info-attribute, menu-item-allow-expanded,
+        keywords-in-document-title, document-image-bean-props, site-title, default-meta-description,
+        document-description-bean-props, document-keywords-bean-props, dc-terms-link,
+        headers-in-template, enable-dc-language]
+      hst:parametervalues: ['', main, '', '', 'Scotland: The Perfect Stage - EventScotland
+          | VisitScotland.org', '', '', 'bloat:title', 'http://purl.org/dc/elements/1.1/',
+        'off', '', 'off', '', image, VisitScotland.org, Find information on the advice
+          & financial support EventScotland can provide you and your events business.,
+        description, '', 'http://purl.org/dc/terms/', '', '']
+      hst:template: seo
+      hst:xtype: hst.item
+    /metadata-doc-picker:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: com.visitscotland.hippo.org.components.MetadataDocumentComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Metadata Doc Picker
+      hst:parameternames: [document]
+      hst:parametersinfoclassname: com.visitscotland.hippo.org.components.MetadataDocumentComponentInfo
+      hst:parametervalues: [events/content-items/metadata-es-homepage]
+      hst:template: metadata-main
+      hst:xtype: hst.item
+    /navigation-grid:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: com.visitscotland.hippo.org.components.NavigationGridDocumentComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Navigation grid
+      hst:parameternames: [document]
+      hst:parametersinfoclassname: com.visitscotland.hippo.org.components.NavigationGridDocumentComponentInfo
+      hst:parametervalues: [events/content-items/navigationgrid---events]
+      hst:template: navigationgrid-main
+      hst:xtype: hst.document
+    /newslist:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: com.visitscotland.hippo.org.components.NewsListComponent
+      hst:iconpath: images/essentials/catalog-component-icons/news-list.png
+      hst:label: News List
+      hst:parameternames: [hideFutureItems, eventScotlandNews, pageSize, showPagination]
+      hst:parametersinfoclassname: com.visitscotland.hippo.org.components.NewsListComponentInfo
+      hst:parametervalues: ['on', 'on', '4', 'on']
+      hst:template: newslist-main-newslist
+      hst:xtype: hst.item
+    /banner:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsBannerComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Banner
+      hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+      hst:parametervalues: [events/content-items/banner-cta-es-newsletter, 'webfile:/freemarker/hstdefault/essentials-banner/essentials-banner-modal.ftl']
+      hst:template: essentials-banner
+      hst:xtype: hst.item
+    /dev-doc-picker:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: com.visitscotland.hippo.org.components.DevDocumentComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Dev Doc Picker
+      hst:parameternames: [document]
+      hst:parametersinfoclassname: com.visitscotland.hippo.org.components.DevDocumentComponentInfo
+      hst:parametervalues: [events/content-items/devdoc-stackla-twitter]
+      hst:template: dev-main
+      hst:xtype: hst.item
+  /banner:
+    jcr:primaryType: hst:containercomponent
+    hippo:identifier: abf0459a-ebb4-45c3-8720-6ef22662fafe
+    hst:label: Banner
+    hst:lastmodified: 2022-10-20T10:56:33.152+02:00
+    hst:xtype: hst.vbox
+    /banner:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsBannerComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Banner
+      hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+      hst:parametervalues: [events/content-items/banner-default-es-homepage, 'webfile:/freemarker/hstdefault/essentials-banner.ftl']
+      hst:template: essentials-banner
+      hst:xtype: hst.item

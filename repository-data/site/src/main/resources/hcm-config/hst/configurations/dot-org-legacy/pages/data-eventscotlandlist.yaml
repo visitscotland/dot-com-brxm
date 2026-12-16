@@ -1,0 +1,8 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:pages/data-eventscotlandlist:
+      jcr:primaryType: hst:component
+      hst:componentclassname: com.visitscotland.hippo.org.components.EventScotlandEventFilterListComponent
+      hst:parameternames: []
+      hst:parametervalues: []
+      hst:template: data-eventscotlandlist

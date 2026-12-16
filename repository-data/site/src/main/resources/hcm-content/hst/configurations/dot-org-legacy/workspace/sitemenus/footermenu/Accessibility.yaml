@@ -1,0 +1,4 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:sitemenus/footermenu/Accessibility:
+  jcr:primaryType: hst:sitemenuitem
+  hst:referencesitemapitem: what-we-do/policies/accessibility
+  hst:repobased: false

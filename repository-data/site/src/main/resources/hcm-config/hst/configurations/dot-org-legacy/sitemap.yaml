@@ -1,0 +1,133 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:sitemap:
+      jcr:primaryType: hst:sitemap
+      /root:
+        jcr:primaryType: hst:sitemapitem
+        hst:componentconfigurationid: hst:pages/standardpage
+        hst:refId: root
+        hst:relativecontentpath: home-page/content
+      /_any_:
+        jcr:primaryType: hst:sitemapitem
+        hst:componentconfigurationid: hst:pages/pagenotfound
+      /pagenotfound:
+        jcr:primaryType: hst:sitemapitem
+        hst:componentconfigurationid: hst:pages/pagenotfound
+        hst:refId: pagenotfound
+      /search:
+        jcr:primaryType: hst:sitemapitem
+        hst:componentconfigurationid: hst:pages/search
+        hst:refId: search
+      /robots.txt:
+        jcr:primaryType: hst:sitemapitem
+        hst:componentconfigurationid: hst:pages/robotstxt
+        hst:hiddeninchannelmanager: true
+        hst:relativecontentpath: ../administration/robots
+      /data:
+        jcr:primaryType: hst:sitemapitem
+        hst:hiddeninchannelmanager: true
+        /newslist:
+          jcr:primaryType: hst:sitemapitem
+          hst:componentconfigurationid: hst:pages/data-newslist
+          hst:refId: data/newslist
+          hst:relativecontentpath: ''
+        /eventslist:
+          jcr:primaryType: hst:sitemapitem
+          hst:componentconfigurationid: hst:pages/data-eventslist
+          hst:refId: data/eventslist
+          hst:relativecontentpath: ''
+        /eventscotlandlist:
+          jcr:primaryType: hst:sitemapitem
+          hst:componentconfigurationid: hst:pages/data-eventscotlandlist
+          hst:refId: data/eventscotlandlist
+          hst:relativecontentpath: ''
+      /_default_:
+        jcr:primaryType: hst:sitemapitem
+        hst:componentconfigurationid: hst:pages/pagenotfound
+        hst:componentconfigurationmappingnames: ['hippostd:folder']
+        hst:componentconfigurationmappingvalues: ['hst:pages/pagenotfound']
+        hst:relativecontentpath: ${1}
+        /_index_:
+          jcr:primaryType: hst:sitemapitem
+          hst:componentconfigurationid: hst:pages/standardpage
+          hst:componentconfigurationmappingnames: ['bloat:timeline', 'eforms:form']
+          hst:componentconfigurationmappingvalues: ['hst:pages/timeline', 'hst:pages/form']
+          hst:relativecontentpath: ${parent}/content
+        /_default_:
+          jcr:primaryType: hst:sitemapitem
+          hst:componentconfigurationid: hst:pages/pagenotfound
+          hst:componentconfigurationmappingnames: ['hippostd:folder']
+          hst:componentconfigurationmappingvalues: ['hst:pages/pagenotfound']
+          hst:relativecontentpath: ${parent}/${2}
+          /_default_:
+            jcr:primaryType: hst:sitemapitem
+            hst:componentconfigurationid: hst:pages/pagenotfound
+            hst:componentconfigurationmappingnames: ['hippostd:folder']
+            hst:componentconfigurationmappingvalues: ['hst:pages/pagenotfound']
+            hst:relativecontentpath: ${parent}/${3}
+            /_default_:
+              jcr:primaryType: hst:sitemapitem
+              hst:componentconfigurationid: hst:pages/pagenotfound
+              hst:componentconfigurationmappingnames: ['hippostd:folder']
+              hst:componentconfigurationmappingvalues: ['hst:pages/pagenotfound']
+              hst:relativecontentpath: ${parent}/${4}
+              /_index_:
+                jcr:primaryType: hst:sitemapitem
+                hst:componentconfigurationid: hst:pages/standardpage
+                hst:componentconfigurationmappingnames: ['bloat:timeline', 'eforms:form']
+                hst:componentconfigurationmappingvalues: ['hst:pages/timeline', 'hst:pages/form']
+                hst:relativecontentpath: ${parent}/content
+              /_default_:
+                jcr:primaryType: hst:sitemapitem
+                hst:componentconfigurationid: hst:pages/pagenotfound
+                hst:componentconfigurationmappingnames: ['hippostd:folder']
+                hst:componentconfigurationmappingvalues: ['hst:pages/pagenotfound']
+                hst:relativecontentpath: ${parent}/${5}
+                /_default_:
+                  jcr:primaryType: hst:sitemapitem
+                  hst:componentconfigurationid: hst:pages/pagenotfound
+                  hst:componentconfigurationmappingnames: ['hippostd:folder']
+                  hst:componentconfigurationmappingvalues: ['hst:pages/pagenotfound']
+                  hst:relativecontentpath: ${parent}/${6}
+                  /_default_:
+                    jcr:primaryType: hst:sitemapitem
+                    hst:componentconfigurationid: hst:pages/pagenotfound
+                    hst:componentconfigurationmappingnames: ['hippostd:folder']
+                    hst:componentconfigurationmappingvalues: ['hst:pages/pagenotfound']
+                    hst:relativecontentpath: ${parent}/${7}
+                    /_index_:
+                      jcr:primaryType: hst:sitemapitem
+                      hst:componentconfigurationid: hst:pages/standardpage
+                      hst:componentconfigurationmappingnames: ['bloat:timeline', 'eforms:form']
+                      hst:componentconfigurationmappingvalues: ['hst:pages/timeline',
+                        'hst:pages/form']
+                      hst:relativecontentpath: ${parent}/content
+                  /_index_:
+                    jcr:primaryType: hst:sitemapitem
+                    hst:componentconfigurationid: hst:pages/standardpage
+                    hst:componentconfigurationmappingnames: ['bloat:timeline', 'eforms:form']
+                    hst:componentconfigurationmappingvalues: ['hst:pages/timeline',
+                      'hst:pages/form']
+                    hst:relativecontentpath: ${parent}/content
+                /_index_:
+                  jcr:primaryType: hst:sitemapitem
+                  hst:componentconfigurationid: hst:pages/standardpage
+                  hst:componentconfigurationmappingnames: ['bloat:timeline', 'eforms:form']
+                  hst:componentconfigurationmappingvalues: ['hst:pages/timeline',
+                    'hst:pages/form']
+                  hst:relativecontentpath: ${parent}/content
+            /_index_:
+              jcr:primaryType: hst:sitemapitem
+              hst:componentconfigurationid: hst:pages/standardpage
+              hst:componentconfigurationmappingnames: ['bloat:timeline', 'eforms:form']
+              hst:componentconfigurationmappingvalues: ['hst:pages/timeline', 'hst:pages/form']
+              hst:relativecontentpath: ${parent}/content
+          /_index_:
+            jcr:primaryType: hst:sitemapitem
+            hst:componentconfigurationid: hst:pages/standardpage
+            hst:componentconfigurationmappingnames: ['bloat:timeline', 'eforms:form']
+            hst:componentconfigurationmappingvalues: ['hst:pages/timeline', 'hst:pages/form']
+            hst:relativecontentpath: ${parent}/content
+      /home-page:
+        jcr:primaryType: hst:sitemapitem
+        hst:componentconfigurationid: hst:pages/pagenotfound

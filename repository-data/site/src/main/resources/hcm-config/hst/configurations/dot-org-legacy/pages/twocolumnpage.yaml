@@ -1,0 +1,15 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:pages/twocolumnpage:
+      jcr:primaryType: hst:component
+      hst:referencecomponent: hst:abstractpages/breadcrumb-base
+      /main:
+        jcr:primaryType: hst:containercomponent
+        hippo:identifier: 0aa591b4-b469-4cd5-8015-d887c12f2436
+        hst:label: Two Column Article Page Main
+        hst:xtype: hst.vbox
+        /content:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsContentComponent
+          hst:template: twocolumnpage-main
+          hst:xtype: hst.item

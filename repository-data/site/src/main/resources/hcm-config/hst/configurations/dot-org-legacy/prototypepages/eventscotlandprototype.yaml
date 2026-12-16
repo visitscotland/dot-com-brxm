@@ -1,0 +1,39 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:prototypepages/eventscotlandprototype:
+      jcr:primaryType: hst:component
+      hst:referencecomponent: hst:abstractpages/eventscotland-base
+      /main:
+        jcr:primaryType: hst:containercomponent
+        hippo:identifier: 7a480477-aa5b-4380-b926-b8514df002cc
+        hst:label: Content
+        hst:xtype: hst.vbox
+        /seo:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: org.onehippo.forge.seo.support.SEOHelperComponent
+          hst:iconpath: images/essentials/catalog-component-icons/seo.png
+          hst:label: SEO
+          hst:parameternames: [menu-name, site-dc-copyright-link, template-page-title,
+            dc-language, document-title-bean-props, dc-schema-link, site-title-in-template,
+            menu-item-allow-expanded, site-title, default-meta-description, document-description-bean-props,
+            dc-terms-link, enable-dc-language]
+          hst:parametervalues: [main, '', '%(pageTitle) | %(siteTitle)', '', 'bloat:title',
+            'http://purl.org/dc/elements/1.1/', 'off', 'off', VisitScotland.org, '',
+            description, 'http://purl.org/dc/terms/', '']
+          hst:template: seo
+          hst:xtype: hst.item
+      /banner:
+        jcr:primaryType: hst:containercomponent
+        hippo:identifier: d7d2a3ce-d2d5-424e-8a30-3689d4dff8e2
+        hst:label: Banner
+        hst:lastmodified: 2019-02-19T16:38:49.161Z
+        hst:xtype: hst.vbox
+        /banner:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsBannerComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Banner
+          hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+          hst:parametervalues: ['', 'webfile:/freemarker/hstdefault/essentials-banner.ftl']
+          hst:template: essentials-banner
+          hst:xtype: hst.item

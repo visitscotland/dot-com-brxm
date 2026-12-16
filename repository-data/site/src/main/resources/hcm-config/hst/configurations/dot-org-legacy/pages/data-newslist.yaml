@@ -1,0 +1,8 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:pages/data-newslist:
+      jcr:primaryType: hst:component
+      hst:componentclassname: com.visitscotland.hippo.org.components.NewsFilterListComponent
+      hst:parameternames: []
+      hst:parametervalues: []
+      hst:template: data-newslist

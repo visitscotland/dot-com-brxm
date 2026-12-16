@@ -1,0 +1,11 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:containers/homepage/main/newslist:
+  .meta:order-before: banner4
+  jcr:primaryType: hst:containeritemcomponent
+  hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsNewsComponent
+  hst:iconpath: images/essentials/catalog-component-icons/news-list.png
+  hst:label: News List
+  hst:parameternames: [hideFutureItems, pageSize, showPagination]
+  hst:parametersinfoclassname: com.visitscotland.hippo.org.components.NewsListComponentInfo
+  hst:parametervalues: ['on', '4', 'on']
+  hst:template: newslist-main-newslist
+  hst:xtype: hst.item

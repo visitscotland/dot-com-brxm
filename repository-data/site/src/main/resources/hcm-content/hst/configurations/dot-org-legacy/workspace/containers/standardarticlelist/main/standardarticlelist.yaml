@@ -1,0 +1,9 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:containers/standardarticlelist/main/standardarticlelist:
+  jcr:primaryType: hst:containeritemcomponent
+  hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsListComponent
+  hst:label: Standard Article List
+  hst:parameternames: [path, documentTypes, sortOrder, sortField, pageSize, showPagination,
+    includeSubtypes]
+  hst:parametervalues: [standardarticle, '', desc, '', '10', 'off', 'on']
+  hst:template: standardarticlelist-main
+  hst:xtype: hst.item

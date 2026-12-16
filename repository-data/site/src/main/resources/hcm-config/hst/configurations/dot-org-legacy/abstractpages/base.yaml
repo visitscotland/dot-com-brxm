@@ -1,0 +1,41 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:abstractpages/base:
+      jcr:primaryType: hst:component
+      hst:template: base-layout
+      /menu:
+        jcr:primaryType: hst:component
+        hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsMenuComponent
+        hst:parameternames: [selectedMenu, level, menu]
+        hst:parametervalues: ['on', '1', main]
+        hst:template: base-top-menu
+      /breadcrumb:
+        jcr:primaryType: hst:component
+        hst:referencecomponent: hst:components/breadcrumb
+      /alert:
+        jcr:primaryType: hst:containercomponent
+        hippo:identifier: faccc8bb-d10e-4441-9209-5b98287ddbaf
+        hst:componentclassname: com.visitscotland.hippo.org.components.AlertBannerDocumentComponent
+        hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+        hst:parametervalues: [alert-banner/alert-banner, 'webfile:/freemarker/hstdefault/alert-banner.ftl']
+        hst:xtype: hst:item
+      /footer:
+        jcr:primaryType: hst:component
+        hst:template: base-footer
+        /menu:
+          jcr:primaryType: hst:component
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsMenuComponent
+          hst:parameternames: [selectedMenu, level, menu]
+          hst:parametervalues: ['on', '1', footermenu]
+          hst:template: base-footer-menu
+        /container:
+          jcr:primaryType: hst:containercomponentreference
+          hst:referencecomponent: base/footer
+        /signup:
+          jcr:primaryType: hst:containercomponent
+          hippo:identifier: 213e9e93-c6f6-4a09-ad48-afa8a6b39cf3
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsDocumentComponent
+          hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+          hst:parametervalues: [footer/modal-newsletter-signup, 'webfile:/freemarker/hstdefault/essentials-banner/essentials-banner-modal.ftl']
+          hst:template: essentials-banner
+          hst:xtype: hst:item

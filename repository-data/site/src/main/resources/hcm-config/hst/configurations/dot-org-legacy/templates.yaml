@@ -1,0 +1,127 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:templates:
+      jcr:primaryType: hst:templates
+      /base-layout:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/base-layout.ftl
+      /base-top-menu:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/base-top-menu.ftl
+      /base-footer:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/base-footer.ftl
+      /homepage-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/homepage-main.ftl
+      /pagenotfound-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/pagenotfound-main.ftl
+      /search-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/search-main.ftl
+      /base-footer-menu:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/base-footer-menu.ftl
+      /contactslist-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/contactlist-main.ftl
+      /standardarticlelist-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/standardarticlelist-main.ftl
+      /galleryitem-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/galleryitem-main.ftl
+      /standardpage-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/standardpage-main.ftl
+      /introduction-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/introduction-main.ftl
+      /stepbystep-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/stepbystep-main.ftl
+      /keybenefits-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/keybenefits-main.ftl
+      /external-links:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/external-links.ftl
+      /linkpicker-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/linkpicker-main.ftl
+      /keystatistics-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/keystatistics-main.ftl
+      /metadata-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/metadata-main.ftl
+      /chart-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/chart-main.ftl
+      /video-document-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/video-document-main.ftl
+      /data-newslist:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/data/newslist.ftl
+      /data-eventslist:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/data/eventslist.ftl
+      /simple-content-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/simple-content-main.ftl
+      /eforms-default:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/eforms/eforms-default.ftl
+      /eforms-validation-default:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/eforms/eforms-validation-default.ftl
+      /dev-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/dev-main.ftl
+      /download-linkpicker-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/download-linkpicker-main.ftl
+      /thankyoupage-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/thankyoupage-main.ftl
+      /timeline-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/timeline-main.ftl
+      /breadcrumb:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/breadcrumb.ftl
+      /base-banner:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/base-banner.ftl
+      /homepage-banner:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/homepage-banner.ftl
+      /contentlist-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/contentlist-main.ftl
+      /eventscotland-base-layout:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/eventscotland-base-layout.ftl
+      /fundingprogramme-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/fundingprogramme-main.ftl
+      /data-eventscotlandlist:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/data/eventscotlandlist.ftl
+      /fundinglist-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/fundinglist-main.ftl
+      /navigationgrid-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/navigationgrid-main.ftl
+      /accordiongroup-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/accordiongroup-main.ftl
+      /alert-banner:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/hstdefault/alert-banner.ftl
+      /twocolumnpage-main:
+        jcr:primaryType: hst:template
+        hst:renderpath: webfile:/freemarker/dot-org/twocolumnpage-main.ftl

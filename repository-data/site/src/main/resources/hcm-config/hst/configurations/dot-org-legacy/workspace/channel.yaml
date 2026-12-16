@@ -1,0 +1,11 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:channel:
+      .meta:residual-child-node-category: content
+      jcr:primaryType: hst:channel
+      hst:defaultdevice: default
+      hst:devices: []
+      hst:lastmodified: 2025-06-09T11:20:58.213+02:00
+      hst:lastmodifiedby: jlhurtado
+      hst:name: dot-ORG (Legacy)
+      hst:type: website

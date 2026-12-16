@@ -1,0 +1,39 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:pages/events-_default_-_index_-eventscotlandprototype:
+  jcr:primaryType: hst:component
+  hst:lastmodified: 2022-11-25T11:31:35.939+01:00
+  hst:referencecomponent: hst:abstractpages/eventscotland-base
+  /main:
+    jcr:primaryType: hst:containercomponent
+    hippo:identifier: e29843d9-5a93-467d-8bf3-ce628dac0029
+    hst:label: Content
+    hst:lastmodified: 2022-11-25T11:33:32.652+01:00
+    hst:xtype: hst.vbox
+    /seo:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: org.onehippo.forge.seo.support.SEOHelperComponent
+      hst:iconpath: images/essentials/catalog-component-icons/seo.png
+      hst:label: SEO
+      hst:parameternames: [menu-name, site-dc-copyright-link, template-page-title,
+        dc-language, document-title-bean-props, dc-schema-link, site-title-in-template,
+        menu-item-allow-expanded, site-title, default-meta-description, document-description-bean-props,
+        dc-terms-link, enable-dc-language]
+      hst:parametervalues: [main, '', '%(pageTitle) | %(siteTitle)', '', 'bloat:title',
+        'http://purl.org/dc/elements/1.1/', 'off', 'off', VisitScotland.org, '', description,
+        'http://purl.org/dc/terms/', '']
+      hst:template: seo
+      hst:xtype: hst.item
+  /banner:
+    jcr:primaryType: hst:containercomponent
+    hippo:identifier: 7c2f8896-9b56-4177-9bc2-04fe63142fcc
+    hst:label: Banner
+    hst:lastmodified: 2022-11-25T11:33:32.652+01:00
+    hst:xtype: hst.vbox
+    /banner:
+      jcr:primaryType: hst:containeritemcomponent
+      hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsBannerComponent
+      hst:iconpath: images/essentials/catalog-component-icons/banner.png
+      hst:label: Banner
+      hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+      hst:parametervalues: ['', 'webfile:/freemarker/hstdefault/essentials-banner.ftl']
+      hst:template: essentials-banner
+      hst:xtype: hst.item

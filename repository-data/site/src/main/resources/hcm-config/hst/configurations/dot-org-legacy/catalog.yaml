@@ -1,0 +1,142 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:catalog:
+      jcr:primaryType: hst:catalog
+      /dot-org-catalog:
+        jcr:primaryType: hst:containeritempackage
+        /gallery-list:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.GalleryDocumentComponent
+          hst:iconpath: images/catalog-component-icons/gallery-list.png
+          hst:label: Gallery (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.GalleryDocumentComponentInfo
+          hst:template: galleryitem-main
+        /link-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsListPickerComponent
+          hst:iconpath: images/catalog-component-icons/gallery-list.png
+          hst:label: Link Picker
+          hst:template: linkpicker-main
+        /step-by-step-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.StepByStepDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Step by Step Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.StepByStepDocumentComponentInfo
+          hst:template: stepbystep-main
+        /introduction-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.IntroductionDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Introduction Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.IntroductionDocumentComponentInfo
+          hst:template: introduction-main
+        /key-benefits-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.KeyBenefitsDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Key Benefits Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.KeyBenefitsDocumentComponentInfo
+          hst:template: keybenefits-main
+        /external-links-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.ExternalLinksDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: External Links Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.ExternalLinksDocumentComponentInfo
+          hst:template: external-links
+        /key-statistics-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.KeyStatisticsDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Key Statistics Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.KeyStatisticsDocumentComponentInfo
+          hst:template: keystatistics-main
+        /metadata-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.MetadataDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: TO BE DELETED - Metadata Doc Picker
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.MetadataDocumentComponentInfo
+          hst:template: metadata-main
+        /video-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.VideoDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Video Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.VideoDocumentComponentInfo
+          hst:template: video-document-main
+        /simple-content-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.SimpleContentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: TO BE DELETED - Simple Content Picker
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.SimpleContentComponentInfo
+          hst:template: simple-content-main
+        /dev-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.DevDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Dev Doc Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.DevDocumentComponentInfo
+          hst:template: dev-main
+        /download-doc-link-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.DownloadDocListPickerComponent
+          hst:iconpath: images/catalog-component-icons/gallery-list.png
+          hst:label: TO BE DELETED - Download Multi-Link Picker
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.DownloadDocListPickerComponentInfo
+          hst:template: download-linkpicker-main
+        /contactslist:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsListComponent
+          hst:iconpath: images/catalog-component-icons/contacts-list.png
+          hst:label: Contacts List
+          hst:template: contactslist-main
+          hst:xtype: hst.item
+        /standardarticlelist:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsListComponent
+          hst:iconpath: images/catalog-component-icons/standardarticle-list.png
+          hst:label: Standard Article List
+          hst:template: standardarticlelist-main
+          hst:xtype: hst.item
+        /fundinglist:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsListComponent
+          hst:iconpath: images/catalog-component-icons/contacts-list.png
+          hst:label: TO BE DELETED - Funding List
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.FundingListDocumentComponentInfo
+          hst:template: fundinglist-main
+        /navigation-grid:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.NavigationGridDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Navigation grid (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.NavigationGridDocumentComponentInfo
+          hst:template: navigationgrid-main
+          hst:xtype: hst.document
+        /accordion-group-doc-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.AccordionGroupDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Accordion Group (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.AccordionGroupDocumentComponentInfo
+          hst:template: accordiongroup-main
+          hst:xtype: hst.document
+        /alert-banner-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.AlertBannerDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/banner.png
+          hst:label: Alert banner (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.AlertBannerDocumentComponentInfo
+          hst:template: alert-banner
+          hst:xtype: hst.document
+        /contentlist-picker:
+          jcr:primaryType: hst:containeritemcomponent
+          hst:componentclassname: com.visitscotland.hippo.org.components.ContentListDocumentComponent
+          hst:iconpath: images/essentials/catalog-component-icons/news-list.png
+          hst:label: Content List Picker (Deprecated)
+          hst:parametersinfoclassname: com.visitscotland.hippo.org.components.ContentListDocumentComponentInfo
+          hst:template: contentlist-main
+          hst:xtype: hst.document

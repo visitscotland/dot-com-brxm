@@ -1,0 +1,11 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:containers/homepage/main/navigation-grid:
+  .meta:order-before: banner
+  jcr:primaryType: hst:containeritemcomponent
+  hst:componentclassname: com.visitscotland.hippo.org.components.NavigationGridDocumentComponent
+  hst:iconpath: images/essentials/catalog-component-icons/banner.png
+  hst:label: Navigation grid
+  hst:parameternames: [document]
+  hst:parametersinfoclassname: com.visitscotland.hippo.org.components.NavigationGridDocumentComponentInfo
+  hst:parametervalues: [home-page/content-items/navigationgrid-introduction]
+  hst:template: navigationgrid-main
+  hst:xtype: hst.document

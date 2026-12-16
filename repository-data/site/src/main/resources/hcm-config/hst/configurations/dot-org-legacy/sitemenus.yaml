@@ -1,0 +1,4 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:sitemenus:
+      jcr:primaryType: hst:sitemenus
