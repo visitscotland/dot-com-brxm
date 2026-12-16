@@ -1,0 +1,95 @@
+.eforms-field {
+    .label {
+        color: $vs-black-01;
+
+        &.pick-address-label {
+            margin-top: 2rem;
+        }
+    }
+
+    .charCounter {
+        color: rgba(vs-colors(gray-mid), 0.8);
+    }
+
+    fieldset.pick-address {
+        position: relative;
+    }
+
+    .print-helper {
+        display: none;
+    }
+
+    .error-icon {
+        display: none;
+        content: '';
+        width: 12px;
+        height: 12px;
+        position: absolute;
+        background-size: cover;
+        background-position: center;
+        right: -5px;
+        top: -5px;
+    }
+
+    .eforms-likert-table {
+        tbody {
+            tr {
+                &:first-child {
+                    td {
+                        padding: 1.2rem;
+                        font-size: 1rem;
+                        color: $vs-black-01;
+                    }
+                }
+            }
+        }
+    }
+
+    &__input {
+        position: relative;
+    }
+
+    &--error {
+        color: $vs-error;
+        margin-bottom: 1rem;
+
+        .form-control {
+            &:not(.address-dropdown) {
+                outline: 0;
+                box-shadow: none;
+                transition: background-color 750ms 550ms;
+                background-color: #ffffce;
+                border-color: $vs-error;
+            }
+        }
+
+        .form-control-file,
+        .eforms-likert-table input {
+            outline: 0;
+            box-shadow: none;
+        }
+
+        .error-icon.alert-icon {
+            display: block;
+            background: url('../../images/icons/alert.svg') no-repeat;
+        }
+    }
+
+    &--valid {
+        .form-control {
+            border-color: $vs-glencoe;
+        }
+
+        .error-icon.tick-icon {
+            background: url('../../images/icons/tick.svg') no-repeat;
+            display: block;
+        }
+    }
+
+    .form-control:hover {
+        color: #495057;
+        background-color: #fff;
+        border-color: $vs-interaction-color;
+        outline: 0;
+    }
+}

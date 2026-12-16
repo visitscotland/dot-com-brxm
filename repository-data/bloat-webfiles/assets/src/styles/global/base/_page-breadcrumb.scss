@@ -1,0 +1,36 @@
+.page-breadcrumb {
+    ul {
+        margin: 0;
+        padding: 0.5rem;
+        display: flex;
+        flex-wrap: wrap;
+
+        @include media-breakpoint-down(xs) {
+            overflow: hidden;
+        }
+
+        li {
+            display: inline-block;
+            position: relative;
+
+            a {
+                color: $vs-black-01;
+                font-weight: bold;
+            }
+
+            &::after {
+                padding: 6px;
+                font-size: 0.8rem;
+                color: inherit;
+                content: '\276F\00a0';
+            }
+
+            &:last-of-type::after {
+                display: none;
+            }
+        }
+    }
+    a[aria-current='page'] {
+        color: $vs-thistle;
+    }
+}

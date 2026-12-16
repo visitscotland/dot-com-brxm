@@ -1,0 +1,200 @@
+/**
+ * Page BannerSplitblock
+ */
+
+.banner-splitblock {
+    --grid-columns: 12px 1fr 1fr 12px;
+    --content_maxwidth: 100%;
+    --container-col: 2 / span 2;
+    --container-row: 2;
+    --gradient-row: 2;
+    --gradient-col: 1 / -1;
+    --image-col: 1 / -1;
+
+    background: linear-gradient(116deg, #5b2487 23.72%, #a8308c 100.58%);
+
+    &__content {
+        p {
+            margin: vs-margin(sm) 0 0;
+            font-size: vs-font-size(xs);
+            letter-spacing: normal;
+        }
+    }
+
+    &__image {
+        grid-row: var(--image-row);
+        grid-column: var(--image-col);
+        position: relative;
+        overflow: hidden;
+        z-index: 0;
+        background-position: 50% 50%;
+        background-size: cover;
+        min-height: 14rem;
+        max-width: 1000px;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: var(--grid-columns);
+        width: 100%;
+    }
+
+    &__container {
+        grid-row: var(--container-row);
+        grid-column: var(--container-col);
+        width: var(--content_maxwidth);
+    }
+
+    &__gradient {
+        grid-row: var(--gradient-row);
+        grid-column: var(--gradient-col);
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(116deg, #5b2487 23.72%, #a8308c 100.58%);
+    }
+
+    @extend .clearfix, %invert-color;
+
+    &__text {
+        height: 100%;
+        width: 100%;
+        color: #fff;
+
+        padding-top: vs-padding(xs);
+        padding-bottom: vs-padding(sm);
+
+        &-prefix {
+            display: block;
+            font-size: vs-font-size(md);
+            line-height: 1.6;
+            font-family:
+                Source Sans Pro,
+                -apple-system,
+                BlinkMacSystemFont,
+                Segoe UI,
+                Roboto,
+                Helvetica Neue,
+                Arial,
+                sans-serif,
+                Apple Color Emoji,
+                Segoe UI Emoji,
+                Segoe UI Symbol;
+            text-transform: none;
+        }
+
+        &-title {
+            margin: 0;
+            max-width: 90%;
+            line-height: 1.25;
+            letter-spacing: normal;
+            font-size: vs-font-size(xl);
+
+            @extend %eveleth-regular;
+        }
+    }
+
+    @include media-breakpoint-up(xs) {
+        --content_maxwidth: 100%;
+    }
+
+    @include media-breakpoint-up(sm) {
+        --content_maxwidth: 516px;
+        --grid-columns: 1fr min-content min-content 1fr;
+
+        &__image {
+            min-height: 18rem;
+        }
+        &__container {
+            padding: 2em 0 2em;
+        }
+        &__text {
+            &-prefix {
+                display: block;
+                font-size: vs-font-size(lg);
+            }
+
+            &-title {
+                font-size: vs-font-size(xxl);
+            }
+        }
+    }
+
+    @include media-breakpoint-up(md) {
+        --content_maxwidth: 696px;
+
+        &__image {
+            min-height: 24rem;
+        }
+
+        &__text {
+            &-prefix {
+                font-size: vs-font-size(lg);
+                line-height: 1.4;
+            }
+
+            &-title {
+                font-size: vs-font-size(xxl);
+                line-height: 1.1;
+            }
+        }
+
+        &__content {
+            p {
+                font-size: vs-font-size(md);
+            }
+        }
+    }
+
+    @include media-breakpoint-up(lg) {
+        --content_maxwidth: 936px;
+        --container-row: 1;
+        --container-col: 2 / span 2;
+        --gradient-row: 1;
+        --gradient-col: 1 / span 2;
+        --image-row: 1;
+        --image-col: 3 / span 2;
+
+        &__container {
+            padding: vs-padding(md) 0 vs-padding(md);
+        }
+
+        &__image {
+            width: 100%;
+            grid-row: 1;
+            grid-column: 3 / span 2;
+        }
+
+        &__text {
+            width: 50%;
+            padding-right: 7rem;
+            align-items: center;
+        }
+    }
+
+    @include media-breakpoint-up(xl) {
+        --content_maxwidth: 1116px;
+
+        &__container {
+            padding: vs-padding(md) 0 vs-padding(md);
+        }
+
+        &__text {
+            &-prefix {
+                font-size: vs-font-size(xxl);
+                line-height: 1.25;
+            }
+
+            &-title {
+                font-size: vs-font-size(xxxl);
+            }
+        }
+    }
+
+    @include media-breakpoint-up(xxl) {
+        --content_maxwidth: 1316px;
+    }
+
+    &--default {
+        background-image: url(../../images/placeholders/banner-default-lg.jpg);
+    }
+}

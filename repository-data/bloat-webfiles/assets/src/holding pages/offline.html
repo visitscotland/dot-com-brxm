@@ -1,0 +1,2123 @@
+<!DOCTYPE html>
+<html lang="en" data-version="1.0.39 (21153092358)" class="no-js">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#700e57" />
+  <title>Site Offline</title>
+
+  <link rel="canonical" href="https://www.visitscotland.org" />
+
+  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600" rel="stylesheet" type="text/css" />
+  <link rel="icon" type="image/png" href="/webfiles/1622717361638/assets/dist/images/icons/32x32.png" sizes="32x32" />
+  <link rel="icon" type="image/png" href="/webfiles/1622717361638/assets/dist/images/icons/96x96.png" sizes="96x96" />
+  <style>
+    #footer {
+      position: relative;
+      bottom: 0;
+      width: 100%;
+    }
+
+    .banner-cta__content a[target="_blank"]:after,
+    .content-article a[target="_blank"]:after,
+    .content-introduction__body a[target="_blank"]:after,
+    .content-introduction a[target="_blank"]:after,
+    .content-list__item__text a[target="_blank"]:after,
+    .event__content__description a[target="_blank"]:after,
+    .key-benefits-list__item__text a[target="_blank"]:after,
+    .step-by-step__list__item a[target="_blank"]:after,
+    .user-content a[target="_blank"]:after {
+      content: " ";
+      display: inline-block;
+      width: 0.66em;
+      height: 0.66em;
+      margin: 0 0.125em;
+      background-image: url(../../images/icons/external-link.svg);
+    }
+
+    @font-face {
+      font-family: evelethclean-thin;
+      src: url(../../fonts/eveleth-clean-thin.woff2) format("woff2"),
+        url(../../fonts/eveleth-clean-thin.woff) format("woff");
+      font-weight: 400;
+      font-style: normal;
+    }
+
+    .banner__header__text__subtitle {
+      font-family: evelethclean-thin, sans-serif, Source Sans Pro,
+        -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue,
+        Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+      font-weight: 400;
+      letter-spacing: -0.03em;
+    }
+
+    @font-face {
+      font-family: evelethclean-regular;
+      src: url(../../fonts/eveleth-clean-regular.woff2) format("woff2"),
+        url(../../fonts/eveleth-clean-regular.woff) format("woff");
+      font-weight: 400;
+      font-style: normal;
+    }
+
+    .banner,
+    .banner a,
+    .banner a:focus,
+    .banner a:hover,
+    .site-footer,
+    .site-footer-base,
+    .site-footer-base a,
+    .site-footer-base a:focus,
+    .site-footer-base a:hover,
+    .site-footer a,
+    .site-footer a:focus,
+    .site-footer a:hover,
+    .site-menu-org,
+    .site-menu-org a,
+    .site-menu-org a:focus,
+    .site-menu-org a:hover {
+      color: #fff;
+    }
+
+    *,
+    :after,
+    :before {
+      -webkit-box-sizing: border-box;
+      box-sizing: border-box;
+    }
+
+    html {
+      font-family: sans-serif;
+      line-height: 1.15;
+      -webkit-text-size-adjust: 100%;
+      -webkit-tap-highlight-color: rgba(29, 29, 27, 0);
+    }
+
+    article,
+    aside,
+    figcaption,
+    figure,
+    footer,
+    header,
+    hgroup,
+    main,
+    nav,
+    section {
+      display: block;
+    }
+
+    body {
+      margin: 0;
+      font-family: Source Sans Pro, -apple-system, BlinkMacSystemFont,
+        Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif, Apple Color Emoji,
+        Segoe UI Emoji, Segoe UI Symbol;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: #1d1d1b;
+      text-align: left;
+      height: 100%;
+    }
+
+    [tabindex="-1"]:focus:not(:focus-visible) {
+      outline: 0 !important;
+    }
+
+    hr {
+      -webkit-box-sizing: content-box;
+      box-sizing: content-box;
+      height: 0;
+      overflow: visible;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    abbr[data-original-title],
+    abbr[title] {
+      text-decoration: underline;
+      -webkit-text-decoration: underline dotted;
+      text-decoration: underline dotted;
+      cursor: help;
+      border-bottom: 0;
+      text-decoration-skip-ink: none;
+    }
+
+    dt {
+      font-weight: 600;
+    }
+
+    dd {
+      margin-bottom: 0.5rem;
+      margin-left: 0;
+    }
+
+    blockquote {
+      margin: 0 0 1rem;
+    }
+
+    b,
+    strong {
+      font-weight: bolder;
+    }
+
+    small {
+      font-size: 80%;
+    }
+
+    sub,
+    sup {
+      position: relative;
+      font-size: 75%;
+      line-height: 0;
+      vertical-align: baseline;
+    }
+
+    sub {
+      bottom: -0.25em;
+    }
+
+    sup {
+      top: -0.5em;
+    }
+
+    a {
+      color: #af006e;
+      background-color: transparent;
+    }
+
+    a,
+    a:hover {
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #1d1d1b;
+    }
+
+    a:not([href]),
+    a:not([href]):hover {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    code,
+    kbd,
+    pre,
+    samp {
+      font-family: SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono,
+        Courier New, monospace;
+      font-size: 1em;
+    }
+
+    pre {
+      margin-top: 0;
+      margin-bottom: 1rem;
+      overflow: auto;
+    }
+
+    figure {
+      margin: 0 0 1rem;
+    }
+
+    img {
+      border-style: none;
+    }
+
+    img,
+    svg {
+      vertical-align: middle;
+    }
+
+    svg {
+      overflow: hidden;
+    }
+
+    table {
+      border-collapse: collapse;
+    }
+
+    caption {
+      padding-top: 0.75rem;
+      padding-bottom: 0.75rem;
+      color: #6c757d;
+      text-align: left;
+      caption-side: bottom;
+    }
+
+    th {
+      text-align: inherit;
+    }
+
+    label {
+      display: inline-block;
+      margin-bottom: 0.5rem;
+    }
+
+    button {
+      border-radius: 0;
+    }
+
+    button:focus {
+      outline: 1px dotted;
+      outline: 5px auto -webkit-focus-ring-color;
+    }
+
+    button,
+    input,
+    optgroup,
+    select,
+    textarea {
+      margin: 0;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: inherit;
+    }
+
+    button,
+    input {
+      overflow: visible;
+    }
+
+    button,
+    select {
+      text-transform: none;
+    }
+
+    select {
+      word-wrap: normal;
+    }
+
+    [type="button"],
+    [type="reset"],
+    [type="submit"],
+    button {
+      -webkit-appearance: button;
+    }
+
+    [type="button"]:not(:disabled),
+    [type="reset"]:not(:disabled),
+    [type="submit"]:not(:disabled),
+    button:not(:disabled) {
+      cursor: pointer;
+    }
+
+    [type="button"]::-moz-focus-inner,
+    [type="reset"]::-moz-focus-inner,
+    [type="submit"]::-moz-focus-inner,
+    button::-moz-focus-inner {
+      padding: 0;
+      border-style: none;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"] {
+      -webkit-box-sizing: border-box;
+      box-sizing: border-box;
+      padding: 0;
+    }
+
+    input[type="date"],
+    input[type="datetime-local"],
+    input[type="month"],
+    input[type="time"] {
+      -webkit-appearance: listbox;
+    }
+
+    textarea {
+      overflow: auto;
+      resize: vertical;
+    }
+
+    fieldset {
+      min-width: 0;
+      padding: 0;
+      margin: 0;
+      border: 0;
+    }
+
+    output {
+      display: inline-block;
+    }
+
+    summary {
+      display: list-item;
+      cursor: pointer;
+    }
+
+    template {
+      display: none;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .h1,
+    .h2,
+    .h3,
+    .h4,
+    .h5,
+    .h6,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin-bottom: 0.5rem;
+      font-family: Source Sans Pro, -apple-system, BlinkMacSystemFont,
+        Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif, Apple Color Emoji,
+        Segoe UI Emoji, Segoe UI Symbol;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .h1,
+    h1 {
+      font-size: 2.6rem;
+    }
+
+    .h2,
+    h2 {
+      font-size: 2rem;
+    }
+
+    .h3,
+    h3 {
+      font-size: 1.75rem;
+    }
+
+    .h4,
+    h4 {
+      font-size: 1.5rem;
+    }
+
+    .h5,
+    h5 {
+      font-size: 1.25rem;
+    }
+
+    .h6,
+    h6 {
+      font-size: 1rem;
+    }
+
+    .lead {
+      font-size: 1.25rem;
+      font-weight: 300;
+    }
+
+    hr {
+      margin-top: 1rem;
+      margin-bottom: 1rem;
+      border: 0;
+      border-top: 1px solid rgba(29, 29, 27, 0.1);
+    }
+
+    .small,
+    small {
+      font-size: 80%;
+      font-weight: 400;
+    }
+
+    .mark,
+    mark {
+      padding: 0.2em;
+      background-color: #fcf8e3;
+    }
+
+    .list-inline,
+    .list-unstyled,
+    .share__list {
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .list-inline-item {
+      display: inline-block;
+    }
+
+    .list-inline-item:not(:last-child) {
+      margin-right: 0.5rem;
+    }
+
+    .initialism {
+      font-size: 90%;
+      text-transform: uppercase;
+    }
+
+    .blockquote {
+      margin-bottom: 1rem;
+      font-size: 1.25rem;
+    }
+
+    .blockquote-footer {
+      display: block;
+      font-size: 80%;
+      color: #6c757d;
+    }
+
+    .blockquote-footer:before {
+      content: "\2014\A0";
+    }
+
+    .bg-primary {
+      background-color: #af006e !important;
+    }
+
+    a.bg-primary:focus,
+    a.bg-primary:hover,
+    button.bg-primary:focus,
+    button.bg-primary:hover {
+      background-color: #7c004e !important;
+    }
+
+    .bg-secondary {
+      background-color: #700e57 !important;
+    }
+
+    a.bg-secondary:focus,
+    a.bg-secondary:hover,
+    button.bg-secondary:focus,
+    button.bg-secondary:hover {
+      background-color: #430834 !important;
+    }
+
+    .bg-success {
+      background-color: #28a745 !important;
+    }
+
+    a.bg-success:focus,
+    a.bg-success:hover,
+    button.bg-success:focus,
+    button.bg-success:hover {
+      background-color: #1e7e34 !important;
+    }
+
+    .bg-info {
+      background-color: #007bff !important;
+    }
+
+    a.bg-info:focus,
+    a.bg-info:hover,
+    button.bg-info:focus,
+    button.bg-info:hover {
+      background-color: #0062cc !important;
+    }
+
+    .bg-warning {
+      background-color: #ffc107 !important;
+    }
+
+    a.bg-warning:focus,
+    a.bg-warning:hover,
+    button.bg-warning:focus,
+    button.bg-warning:hover {
+      background-color: #d39e00 !important;
+    }
+
+    .bg-danger {
+      background-color: #dc3545 !important;
+    }
+
+    a.bg-danger:focus,
+    a.bg-danger:hover,
+    button.bg-danger:focus,
+    button.bg-danger:hover {
+      background-color: #bd2130 !important;
+    }
+
+    .bg-light {
+      background-color: #707070 !important;
+    }
+
+    a.bg-light:focus,
+    a.bg-light:hover,
+    button.bg-light:focus,
+    button.bg-light:hover {
+      background-color: #575757 !important;
+    }
+
+    .bg-dark {
+      background-color: #39393b !important;
+    }
+
+    a.bg-dark:focus,
+    a.bg-dark:hover,
+    button.bg-dark:focus,
+    button.bg-dark:hover {
+      background-color: #202021 !important;
+    }
+
+    .bg-white {
+      background-color: #fff !important;
+    }
+
+    .bg-transparent {
+      background-color: transparent !important;
+    }
+
+    .border {
+      border: 1px solid #dee2e6 !important;
+    }
+
+    .border-top {
+      border-top: 1px solid #dee2e6 !important;
+    }
+
+    .border-right {
+      border-right: 1px solid #dee2e6 !important;
+    }
+
+    .border-bottom {
+      border-bottom: 1px solid #dee2e6 !important;
+    }
+
+    .border-left {
+      border-left: 1px solid #dee2e6 !important;
+    }
+
+    .border-0 {
+      border: 0 !important;
+    }
+
+    .border-top-0 {
+      border-top: 0 !important;
+    }
+
+    .border-right-0 {
+      border-right: 0 !important;
+    }
+
+    .border-bottom-0 {
+      border-bottom: 0 !important;
+    }
+
+    .border-left-0 {
+      border-left: 0 !important;
+    }
+
+    .border-primary {
+      border-color: #af006e !important;
+    }
+
+    .border-secondary {
+      border-color: #700e57 !important;
+    }
+
+    .border-success {
+      border-color: #28a745 !important;
+    }
+
+    .border-info {
+      border-color: #007bff !important;
+    }
+
+    .border-warning {
+      border-color: #ffc107 !important;
+    }
+
+    .border-danger {
+      border-color: #dc3545 !important;
+    }
+
+    .border-light {
+      border-color: #707070 !important;
+    }
+
+    .border-dark {
+      border-color: #39393b !important;
+    }
+
+    .border-white {
+      border-color: #fff !important;
+    }
+
+    .rounded-sm {
+      border-radius: 0.2rem !important;
+    }
+
+    .rounded,
+    .share__list {
+      border-radius: 0.25rem !important;
+    }
+
+    .rounded-top {
+      border-top-left-radius: 0.25rem !important;
+    }
+
+    .rounded-right,
+    .rounded-top {
+      border-top-right-radius: 0.25rem !important;
+    }
+
+    .rounded-bottom,
+    .rounded-right {
+      border-bottom-right-radius: 0.25rem !important;
+    }
+
+    .rounded-bottom,
+    .rounded-left {
+      border-bottom-left-radius: 0.25rem !important;
+    }
+
+    .rounded-left {
+      border-top-left-radius: 0.25rem !important;
+    }
+
+    .rounded-lg {
+      border-radius: 0.3rem !important;
+    }
+
+    .rounded-circle {
+      border-radius: 50% !important;
+    }
+
+    .rounded-pill {
+      border-radius: 50rem !important;
+    }
+
+    .rounded-0 {
+      border-radius: 0 !important;
+    }
+
+    .banner:after,
+    .clearfix:after {
+      display: block;
+      clear: both;
+      content: "";
+    }
+
+    .d-none {
+      display: none !important;
+    }
+
+    .d-inline {
+      display: inline !important;
+    }
+
+    .d-inline-block {
+      display: inline-block !important;
+    }
+
+    .d-block {
+      display: block !important;
+    }
+
+    .d-table {
+      display: table !important;
+    }
+
+    .d-table-row {
+      display: table-row !important;
+    }
+
+    .d-table-cell {
+      display: table-cell !important;
+    }
+
+    .d-flex {
+      display: -webkit-box !important;
+      display: -ms-flexbox !important;
+      display: flex !important;
+    }
+
+    .d-inline-flex {
+      display: -webkit-inline-box !important;
+      display: -ms-inline-flexbox !important;
+      display: inline-flex !important;
+    }
+
+    @media (min-width: 576px) {
+      .d-sm-none {
+        display: none !important;
+      }
+
+      .d-sm-inline {
+        display: inline !important;
+      }
+
+      .d-sm-inline-block {
+        display: inline-block !important;
+      }
+
+      .d-sm-block {
+        display: block !important;
+      }
+
+      .d-sm-table {
+        display: table !important;
+      }
+
+      .d-sm-table-row {
+        display: table-row !important;
+      }
+
+      .d-sm-table-cell {
+        display: table-cell !important;
+      }
+
+      .d-sm-flex {
+        display: -webkit-box !important;
+        display: -ms-flexbox !important;
+        display: flex !important;
+      }
+
+      .d-sm-inline-flex {
+        display: -webkit-inline-box !important;
+        display: -ms-inline-flexbox !important;
+        display: inline-flex !important;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .d-md-none {
+        display: none !important;
+      }
+
+      .d-md-inline {
+        display: inline !important;
+      }
+
+      .d-md-inline-block {
+        display: inline-block !important;
+      }
+
+      .d-md-block {
+        display: block !important;
+      }
+
+      .d-md-table {
+        display: table !important;
+      }
+
+      .d-md-table-row {
+        display: table-row !important;
+      }
+
+      .d-md-table-cell {
+        display: table-cell !important;
+      }
+
+      .d-md-flex {
+        display: -webkit-box !important;
+        display: -ms-flexbox !important;
+        display: flex !important;
+      }
+
+      .d-md-inline-flex {
+        display: -webkit-inline-box !important;
+        display: -ms-inline-flexbox !important;
+        display: inline-flex !important;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .d-lg-none {
+        display: none !important;
+      }
+
+      .d-lg-inline {
+        display: inline !important;
+      }
+
+      .d-lg-inline-block {
+        display: inline-block !important;
+      }
+
+      .d-lg-block {
+        display: block !important;
+      }
+
+      .d-lg-table {
+        display: table !important;
+      }
+
+      .d-lg-table-row {
+        display: table-row !important;
+      }
+
+      .d-lg-table-cell {
+        display: table-cell !important;
+      }
+
+      .d-lg-flex {
+        display: -webkit-box !important;
+        display: -ms-flexbox !important;
+        display: flex !important;
+      }
+
+      .d-lg-inline-flex {
+        display: -webkit-inline-box !important;
+        display: -ms-inline-flexbox !important;
+        display: inline-flex !important;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .d-xl-none {
+        display: none !important;
+      }
+
+      .d-xl-inline {
+        display: inline !important;
+      }
+
+      .d-xl-inline-block {
+        display: inline-block !important;
+      }
+
+      .d-xl-block {
+        display: block !important;
+      }
+
+      .d-xl-table {
+        display: table !important;
+      }
+
+      .d-xl-table-row {
+        display: table-row !important;
+      }
+
+      .d-xl-table-cell {
+        display: table-cell !important;
+      }
+
+      .d-xl-flex {
+        display: -webkit-box !important;
+        display: -ms-flexbox !important;
+        display: flex !important;
+      }
+
+      .d-xl-inline-flex {
+        display: -webkit-inline-box !important;
+        display: -ms-inline-flexbox !important;
+        display: inline-flex !important;
+      }
+    }
+
+
+    @media (min-width: 992px) {
+      .float-lg-left {
+        float: left !important;
+      }
+
+      .float-lg-right {
+        float: right !important;
+      }
+
+      .float-lg-none {
+        float: none !important;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .float-xl-left {
+        float: left !important;
+      }
+
+      .float-xl-right {
+        float: right !important;
+      }
+
+      .float-xl-none {
+        float: none !important;
+      }
+    }
+
+    @media (min-width: 1400px) {
+      .float-xxl-left {
+        float: left !important;
+      }
+
+      .float-xxl-right {
+        float: right !important;
+      }
+
+      .float-xxl-none {
+        float: none !important;
+      }
+    }
+
+    .overflow-auto {
+      overflow: auto !important;
+    }
+
+    .overflow-hidden {
+      overflow: hidden !important;
+    }
+
+    .position-static {
+      position: static !important;
+    }
+
+    .position-relative {
+      position: relative !important;
+    }
+
+    .position-absolute {
+      position: absolute !important;
+    }
+
+    .position-fixed {
+      position: fixed !important;
+    }
+
+    .position-sticky {
+      position: -webkit-sticky !important;
+      position: sticky !important;
+    }
+
+    .fixed-top {
+      top: 0;
+    }
+
+    .fixed-bottom,
+    .fixed-top {
+      position: fixed;
+      right: 0;
+      left: 0;
+      z-index: 1030;
+    }
+
+    .fixed-bottom {
+      bottom: 0;
+    }
+
+    @supports ((position: -webkit-sticky) or (position: sticky)) {
+      .sticky-top {
+        position: -webkit-sticky;
+        position: sticky;
+        top: 0;
+        z-index: 1020;
+      }
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .sr-only-focusable:active,
+    .sr-only-focusable:focus {
+      position: static;
+      width: auto;
+      height: auto;
+      overflow: visible;
+      clip: auto;
+      white-space: normal;
+    }
+
+    .shadow-sm {
+      -webkit-box-shadow: 0 0.125rem 0.25rem rgba(29, 29, 27, 0.075) !important;
+      box-shadow: 0 0.125rem 0.25rem rgba(29, 29, 27, 0.075) !important;
+    }
+
+    .shadow {
+      -webkit-box-shadow: 0 0.5rem 1rem rgba(29, 29, 27, 0.15) !important;
+      box-shadow: 0 0.5rem 1rem rgba(29, 29, 27, 0.15) !important;
+    }
+
+    .shadow-lg {
+      -webkit-box-shadow: 0 1rem 3rem rgba(29, 29, 27, 0.175) !important;
+      box-shadow: 0 1rem 3rem rgba(29, 29, 27, 0.175) !important;
+    }
+
+    .shadow-none {
+      -webkit-box-shadow: none !important;
+      box-shadow: none !important;
+    }
+
+    .stretched-link:after {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 1;
+      pointer-events: auto;
+      content: "";
+      background-color: transparent;
+    }
+
+
+    @media (min-width: 576px) {
+      .text-sm-left {
+        text-align: left !important;
+      }
+
+      .text-sm-right {
+        text-align: right !important;
+      }
+
+      .text-sm-center {
+        text-align: center !important;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .text-md-left {
+        text-align: left !important;
+      }
+
+      .text-md-right {
+        text-align: right !important;
+      }
+
+      .text-md-center {
+        text-align: center !important;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .text-lg-left {
+        text-align: left !important;
+      }
+
+      .text-lg-right {
+        text-align: right !important;
+      }
+
+      .text-lg-center {
+        text-align: center !important;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .text-xl-left {
+        text-align: left !important;
+      }
+
+      .text-xl-right {
+        text-align: right !important;
+      }
+
+      .text-xl-center {
+        text-align: center !important;
+      }
+    }
+
+    @media (min-width: 1400px) {
+      .text-xxl-left {
+        text-align: left !important;
+      }
+
+      .text-xxl-right {
+        text-align: right !important;
+      }
+
+      .text-xxl-center {
+        text-align: center !important;
+      }
+    }
+
+    .text-lowercase {
+      text-transform: lowercase !important;
+    }
+
+    .text-uppercase {
+      text-transform: uppercase !important;
+    }
+
+    .text-capitalize {
+      text-transform: capitalize !important;
+    }
+
+    .font-weight-light {
+      font-weight: 400 !important;
+    }
+
+    .font-weight-lighter {
+      font-weight: lighter !important;
+    }
+
+    .font-weight-normal {
+      font-weight: 400 !important;
+    }
+
+    .font-weight-bold {
+      font-weight: 600 !important;
+    }
+
+    .font-weight-bolder {
+      font-weight: bolder !important;
+    }
+
+    .font-italic {
+      font-style: italic !important;
+    }
+
+    .text-white {
+      color: #fff !important;
+    }
+
+    .text-primary {
+      color: #af006e !important;
+    }
+
+    a.text-primary:focus,
+    a.text-primary:hover {
+      color: #63003e !important;
+    }
+
+    .text-secondary {
+      color: #700e57 !important;
+    }
+
+    a.text-secondary:focus,
+    a.text-secondary:hover {
+      color: #2c0622 !important;
+    }
+
+    .text-success {
+      color: #28a745 !important;
+    }
+
+    a.text-success:focus,
+    a.text-success:hover {
+      color: #19692c !important;
+    }
+
+    .text-info {
+      color: #007bff !important;
+    }
+
+    a.text-info:focus,
+    a.text-info:hover {
+      color: #0056b3 !important;
+    }
+
+    .text-warning {
+      color: #ffc107 !important;
+    }
+
+    a.text-warning:focus,
+    a.text-warning:hover {
+      color: #ba8b00 !important;
+    }
+
+    .text-danger {
+      color: #dc3545 !important;
+    }
+
+    a.text-danger:focus,
+    a.text-danger:hover {
+      color: #a71d2a !important;
+    }
+
+    .text-light {
+      color: #707070 !important;
+    }
+
+    a.text-light:focus,
+    a.text-light:hover {
+      color: #4a4a4a !important;
+    }
+
+    .text-dark {
+      color: #39393b !important;
+    }
+
+    a.text-dark:focus,
+    a.text-dark:hover {
+      color: #131314 !important;
+    }
+
+    .text-body {
+      color: #1d1d1b !important;
+    }
+
+    .text-muted {
+      color: #6c757d !important;
+    }
+
+    .text-black-50 {
+      color: rgba(29, 29, 27, 0.5) !important;
+    }
+
+    .text-white-50 {
+      color: hsla(0, 0%, 100%, 0.5) !important;
+    }
+
+    .text-hide {
+      font: 0/0 a;
+      color: transparent;
+      text-shadow: none;
+      background-color: transparent;
+      border: 0;
+    }
+
+    .text-decoration-none {
+      text-decoration: none !important;
+    }
+
+    .text-break {
+      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+    }
+
+    .text-reset {
+      color: inherit !important;
+    }
+
+    .visible {
+      visibility: visible !important;
+    }
+
+    .invisible {
+      visibility: hidden !important;
+    }
+
+    .container,
+    .event__container,
+    .site-header,
+    .offline {
+      width: 100%;
+      padding-right: 12px;
+      padding-left: 12px;
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    @media (min-width: 576px) {
+
+      .container,
+      .event__container,
+      .site-header {
+        max-width: 540px;
+      }
+    }
+
+    @media (min-width: 768px) {
+
+      .container,
+      .event__container,
+      .site-header {
+        max-width: 720px;
+      }
+    }
+
+    @media (min-width: 992px) {
+
+      .container,
+      .event__container,
+      .site-header {
+        max-width: 960px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+
+      .container,
+      .event__container,
+      .site-header {
+        max-width: 1140px;
+      }
+    }
+
+    @media (min-width: 1400px) {
+
+      .container,
+      .event__container,
+      .site-header {
+        max-width: 1340px;
+      }
+    }
+
+    .container-fluid,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+      width: 100%;
+      padding-right: 12px;
+      padding-left: 12px;
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    @media (min-width: 576px) {
+
+      .container,
+      .container-sm,
+      .event__container,
+      .site-header {
+        max-width: 540px;
+      }
+    }
+
+    @media (min-width: 768px) {
+
+      .container,
+      .container-md,
+      .container-sm,
+      .event__container,
+      .site-header {
+        max-width: 720px;
+      }
+    }
+
+    @media (min-width: 992px) {
+
+      .container,
+      .container-lg,
+      .container-md,
+      .container-sm,
+      .event__container,
+      .site-header {
+        max-width: 960px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+
+      .container,
+      .container-lg,
+      .container-md,
+      .container-sm,
+      .container-xl,
+      .event__container,
+      .site-header {
+        max-width: 1140px;
+      }
+    }
+
+    @media (min-width: 1400px) {
+
+      .container,
+      .container-lg,
+      .container-md,
+      .container-sm,
+      .container-xl,
+      .container-xxl,
+      .event__container,
+      .site-header {
+        max-width: 1340px;
+      }
+    }
+
+    .row {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+      margin-right: -12px;
+      margin-left: -12px;
+    }
+
+    .no-gutters {
+      margin-right: 0;
+      margin-left: 0;
+    }
+
+    .no-gutters>.col,
+    .no-gutters>[class*="col-"] {
+      padding-right: 0;
+      padding-left: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+    }
+
+    .offline {
+      display: flex;
+      flex-direction: column;
+      align-items: left;
+      justify-content: center;
+      position: relative;
+      color: #fff;
+      background: -webkit-gradient(linear,
+          left top,
+          right top,
+          from(#3082b4),
+          to(#700e57));
+      background: linear-gradient(90deg, #3082b4, #700e57);
+      content: "";
+      min-height: 87vh;
+    }
+
+    @media (min-width: 767.98px) {
+      .offline {
+        margin-top: 85px;
+        padding: 2rem 4rem;
+      }
+    }
+
+    @media (max-width: 1199.98px) {
+      .offline {
+        margin-top: 85px;
+      }
+    }
+
+    .offline h1 {
+      justify-content: space-around;
+      padding: 0 0 2rem 0;
+    }
+
+    .offline a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+
+
+    @media (max-width: 375px) {
+      .offline h1 {
+        font-size: 2rem;
+      }
+    }
+
+    @media (max-width: 1199.98px) {
+      body>header {
+        background-color: #fff;
+        -webkit-box-shadow: 0 3px 7px rgba(0, 0, 0, 0.16);
+        box-shadow: 0 3px 7px rgba(0, 0, 0, 0.16);
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 1000;
+      }
+
+      body>main {
+        margin-top: 120px;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      body>.main {
+        margin-top: 85px;
+      }
+    }
+
+    header .site-header__container,
+    header .site-logo {
+      -webkit-transition: all 0.5s ease;
+      transition: all 0.5s ease;
+    }
+
+    header .header--reduced .site-header__container {
+      height: 60px;
+    }
+
+    header .header--reduced .site-logo--header {
+      overflow: hidden;
+      width: 28px;
+    }
+
+    .site-menu-org {
+      background: #700e57;
+      height: 35px;
+    }
+
+    .site-menu-org .external-links-list {
+      display: inline-block;
+      padding: 0;
+      margin: 0;
+    }
+
+    .site-menu-org .external-links-list li {
+      float: left;
+      position: relative;
+      list-style: none;
+    }
+
+    .site-menu-org .external-links-list li a {
+      display: block;
+      margin: 0;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 35px;
+      padding: 0 1em;
+    }
+
+    .site-menu-org .external-links-list li a.active {
+      background: #fff;
+      color: #700e57;
+    }
+
+    .site-menu-org .external-links-list li a.active:hover {
+      color: #4c093c;
+      background: #fff;
+    }
+
+    .site-menu-org .external-links-list li:after,
+    .site-menu-org .external-links-list li:first-child:before {
+      content: " ";
+      display: block;
+      position: absolute;
+      top: 0;
+      width: 1px;
+      height: 100%;
+      border-right: 1px solid hsla(0, 0%, 100%, 0.2);
+    }
+
+    .site-menu-org .external-links-list li:first-child:before {
+      left: 0;
+    }
+
+    .site-menu-org .external-links-list li:after {
+      right: 0;
+    }
+
+    .site-header__container {
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      height: 85px;
+      -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .site-header .site-logo__large {
+      fill: #700e57;
+      color: transparent;
+      height: 40px;
+    }
+
+    .site-footer {
+      position: relative;
+      padding: 2rem 0;
+      background: #39393b;
+    }
+
+    .site-footer-base {
+      padding: 1.25rem 0;
+      background: #700e57;
+      font-size: 0.875rem;
+      text-align: center;
+    }
+
+    .site-footer-base small {
+      font-size: 100%;
+    }
+
+    .site-footer-base .site-logo__large {
+      margin: 0 auto 0.75rem;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer-base {
+        text-align: left;
+      }
+
+      .site-footer-base .container,
+      .site-footer-base .event__container,
+      .site-footer-base .site-header {
+        position: relative;
+      }
+
+      .site-footer-base .site-logo {
+        position: absolute;
+        right: 0;
+        top: -4px;
+      }
+
+      .site-footer-base .site-logo__large {
+        margin: inherit;
+      }
+    }
+
+    .site-footer-icons {
+      text-align: center;
+    }
+
+    .site-footer-icons ul {
+      list-style: none;
+      display: inline-block;
+      padding: 0;
+      margin: 0;
+    }
+
+    .site-footer-icons ul li {
+      display: inline-block;
+      margin: 0 0 0 2rem;
+    }
+
+    .site-footer-icons ul li:first-child {
+      margin: 0;
+    }
+
+    .site-footer-icons ul li a {
+      font-size: 1.25rem;
+    }
+
+    .site-footer-icons ul li a.twitter,
+    .site-footer-icons ul li a.youtube {
+      padding: 0.2em 0.45em 0.06em;
+    }
+
+    .site-footer-icons ul li a.linkedin {
+      padding: 0.13em 0.52em;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer-icons {
+        text-align: left;
+        padding-left: 2rem;
+      }
+
+      .site-footer-icons ul li:first-child {
+        margin: 0 0 0 2rem;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .site-footer-icons {
+        text-align: right;
+      }
+
+      .site-footer-icons ul li,
+      .site-footer-icons ul li:first-child {
+        margin: 0 0 0 1rem;
+      }
+    }
+
+    .site-footer-menu {
+      font-size: 0.875rem;
+      margin: 0 0 2rem;
+    }
+
+    .site-footer-menu,
+    .site-footer-menu .external-links-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .site-footer-menu li {
+      margin: 0;
+      padding: 0.3em 0;
+      display: block;
+      border-bottom: 1px solid #707070;
+    }
+
+    @media (min-width: 576px) {
+      .site-footer-menu li {
+        border-bottom: none;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .site-footer-menu {
+        margin: 0;
+      }
+
+      .site-footer-menu li {
+        display: block;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .site-footer-menu li {
+        padding: 1em 0;
+        display: inline-block;
+        margin-right: 1em;
+      }
+    }
+
+    .site-logo {
+      display: block;
+    }
+
+    .site-logo svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-logo__large,
+    .site-logo__small {
+      fill: #fff;
+      color: transparent;
+    }
+
+    .site-logo--header {
+      overflow: hidden;
+      -webkit-transition: all 0.5s ease;
+      transition: all 0.5s ease;
+      width: 240px;
+    }
+
+    .site-logo--header .site-logo__small {
+      fill: #700e57;
+      display: block;
+      width: 30px;
+    }
+
+    .site-logo--header .site-logo__large {
+      fill: #700e57;
+      width: 200px;
+    }
+
+    @media (min-width: 992px) {
+      .site-logo--header .site-logo__small {
+        display: none;
+      }
+
+      .site-logo--header .site-logo__large {
+        display: block;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .site-logo--header {
+        overflow: inherit;
+      }
+
+      .site-logo--header .site-logo__large {
+        width: 240px;
+      }
+    }
+
+    .site-logo--footer .site-logo__large {
+      width: 180px;
+      height: 32px;
+    }
+
+    @media (min-width: 768px) {
+      .site-logo--footer .site-logo__large {
+        width: 150px;
+        height: 27px;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .site-logo--footer .site-logo__large {
+        width: 180px;
+        height: 32px;
+      }
+    }
+
+    .skip-to-content {
+      outline: 0;
+    }
+
+    .skip-to-content__container {
+      background: #700e57;
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    .skip-to-content__text {
+      color: #fff;
+      outline: 1px dotted #fff;
+      padding: 5px;
+    }
+
+    main>div>div:nth-child(odd)>.background-auto .step-by-step {
+      background-color: #ebedf5;
+    }
+
+    ::-moz-selection {
+      background-color: #3082b4;
+      color: #fff;
+    }
+
+    ::selection {
+      background-color: #3082b4;
+      color: #fff;
+    }
+
+    a {
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+
+  <script>
+    document.documentElement.className =
+      document.documentElement.className.replace("no-js", "js");
+
+    var VS = { paths: {} };
+    VS.paths.root = "https://www.visitscotland.org/";
+    VS.paths.webfiles =
+      "https://www.visitscotland.org/webfiles/1622717361638";
+    VS.isCmsRequest = false;
+  </script>
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-N7DLK8");
+  </script>
+</head>
+
+<body>
+  <header aria-label="Site header">
+    <a class="sr-only sr-only-focusable skip-to-content" href="#offline">
+      <div class="skip-to-content__container">
+        <span class="skip-to-content__text">Skip to main content</span>
+      </div>
+    </a>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N7DLK8" height="0" width="0" style="display: none; visibility: hidden"></iframe>
+      </noscript>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+      <defs>
+        <symbol id="svg-vs-logo" alt="VisitScotland logo">
+          <title>VisitScotland | Alba logo</title>
+          <use xlink:href="#svg-vs-thistle">
+            <svg id="svg-vs-thistle">
+              <desc>Visit Scotland | Alba</desc>
+              <g class="vs-logo-thistle">
+                <path
+                  d="M0.2,62.9C-0.5,57.4,0.4,52.1,4,48.6l0.3,0.9c0,0,0,0.1,0,0.2c0,0.1,0,0.1,0,0.2c-0.7,2.2-0.4,5.3-0.1,7.8
+                        c0.8,6.2,6.1,11.7,9.8,13.7c5.3,2.8,9.2,5.9,10.2,12.6c0.1,1.1,0.2,2.1,0.1,3.1l-0.9-0.3c0,0-0.1,0-0.2-0.1
+                        c-0.1-0.1-0.1-0.1-0.1-0.2c-2.9-6.1-6-6.6-10.9-9.2c-4.3-2.1-7.4-4.3-9.3-6.8C1.3,68.3,0.5,65.7,0.2,62.9">
+                </path>
+                <path d="M36.9,86.4c0,0.1-0.1,0.1-0.1,0.2c-0.1,0.1-0.2,0.1-0.2,0.1L35.8,87c-0.3-1.2-0.5-2.6-0.4-3.9
+                        C35.9,76.6,40.6,71,48,67.2c5.6-2.6,12.9-8.5,12.8-17c0-3.3-0.4-6.7-2-9.4c0-0.1-0.1-0.1-0.1-0.2c0-0.1,0-0.2,0-0.2l0.3-0.8
+                        c4.9,3.2,7.2,9.2,6.3,15.4c-1.1,7.5-3.5,12.4-10.4,16.2C43.2,77.5,38.9,79.4,36.9,86.4"></path>
+                <path d="M11.9,53.6c-3.8-7.5,2.5-18.3,14-24.1c7.4-3.8,15.1-4.6,20.7-2.8c0.2,0.1,0.3,0.1,0.5,0.2
+                        c2.8,1,4.6,2.7,4.3,4.3c-0.3,1.8-3.1,2.8-6.5,2.5c-0.1,0-0.3,0-0.4,0c-0.3,0-0.6-0.1-0.9-0.1l-0.2,0c-4.8-0.6-11.7-0.1-16.3,2.4
+                        c-6.8,3.6-10.4,10-8,14.2c2.4,4.2,11,4.5,17.9,0.9c6.3-3.4,8.5-9,7.1-10.8c-1-1.3-3.6-1.1-6.6,0.3c2.5,1.8,4,4.3,3,5.9
+                        c-0.1,0.1-0.5,1-1.6,1c-0.8,0-1.4-0.8-1.6-1.3c-0.4-1.4-1.1-2.5-2.7-3.9c-0.4,0.3-0.8,0.5-1.1,0.8c-2.2,1.7-3.9,3.7-4.8,5.4
+                        c0,0.1-0.1,0.1-0.1,0.1c-0.1,0.1-0.2,0.1-0.2,0.1L28,48.8c0.4-2.8,1.8-5.7,4.2-8.4c-1.2-0.6-2.3-0.9-3.3-1.1l0.2-0.7
+                        c1.2-0.4,3-0.4,4.8,0.1l0.2-0.2c5.9-5,13-4.7,16.4-0.6c3.4,4,1.6,10.2-4.2,15.3c-0.5,0.4-1.1,0.8-1.8,1.2c-0.9,0.6-1.9,1.2-3.1,1.8
+                        C29.9,62.2,15.7,61.1,11.9,53.6"></path>
+                <path d="M36.7,98.1c-5-7.7-5.1-21.4,0.3-35.4c0.2-0.5-0.3-0.9-0.7-0.8c-3.5,1-7,1.5-10.4,1.5c-0.2,1.1-0.3,2.1-0.4,3.2
+                        c-1.2,13,1.8,24.7,7.4,31.4H36.7z"></path>
+                <path d="M33.3,24.2c0.5-7.2,4.2-13,10.3-15.6c-1.3-1.9-4.2-4-7.8-4.6c-3.5,6.6-5.5,13.1-4.4,20.4
+                        C32.1,24.3,32.7,24.3,33.3,24.2"></path>
+                <path d="M29.8,24.8c-1.2-5.4-0.8-15.1,2.9-21.7c-2.6-1-5.4-1.6-8.9-0.7c-0.1,7.5,1.4,15.9,3.9,23
+                        C28.5,25.2,29.1,24.9,29.8,24.8"></path>
+                <path d="M26.2,26c-4.6-12.8-5.6-23.3-5.6-23.3c-3.6-0.5-7.5,1-10.5,3.7c0.3,0.3,8.4,8.1,14.1,20.5
+                        C24.9,26.6,25.6,26.3,26.2,26"></path>
+                <path d="M21.4,29.1c0.5-0.4,1-0.8,1.6-1.3c-3.1-7.1-9.3-14.5-15.3-19.2C4,11,2.7,14,2.1,17.4c3.1,0.2,7.9,1.7,12.8,5.3
+                        C17.6,24.7,19.8,27,21.4,29.1"></path>
+              </g>
+            </svg>
+          </use>
+          <g class="vs-logo-scotland">
+            <path
+              d="M331.5,30.7c-1.2,0-1.5,0.3-1.8,1.1l-0.4,1.3c0,0.1,0,0.2,0,0.2c0,0.6,0.7,0.9,1.4,1.2c0.7,0.3,1.4,0.5,1.8,1
+                        c0.3,0.3,0.6,0.6,0.6,1.5c0,0.3,0,0.7-0.1,1.1c0,0-1.5,7.7-1.9,9.8c-1.2-0.7-3.8-1.3-6.7-1.3c-12.9,0-22.6,12.9-22.6,24.4
+                        c0,9.6,5.5,14,10.7,14c4.7,0,10.5-4.5,13.5-9.2c-0.4,1.8-1.5,6.5-1.5,6.5c-0.1,0.3-0.1,0.5-0.1,0.8c0,0.5,0.1,0.9,0.4,1.3
+                        c0.4,0.5,1.1,0.7,2.2,0.7l0.1,0L336,82c0,0,0.4-0.2,0.4-0.2c1-0.4,1.9-0.7,1.9-1.7c0,0-0.3-1.6-0.3-1.6c-0.3-0.9-1.4-0.6-2.5-0.4
+                        l-1.4,0.3c-0.5,0.1-0.9,0-1.1-0.2c-0.4-0.4-0.2-1.7,0-2.8l8-42.1c0.2-1,0.1-1.7-0.2-2.1c-0.3-0.4-0.8-0.5-1.5-0.5H331.5 M309.5,72.1
+                        c0-10.2,6.3-21.6,14.7-21.6c1.6,0,5.4,0.5,5.4,5.6c0,10.9-9.4,24.1-15.3,24.1C309.7,80.1,309.5,73.4,309.5,72.1" />
+            <path d="M274.7,54.6c0.3-1.4,1-5.2,1-5.2c0-0.2,0.1-0.4,0.1-0.6c0-0.3-0.1-0.6-0.3-0.8c-0.3-0.4-0.9-0.4-1.3-0.4h-7.9
+                        c-1.2,0-1.6,0.3-1.8,1.1c0,0-0.4,1.3-0.4,1.3c-0.2,0.8,0.6,1.2,1.5,1.5c0.6,0.3,1.3,0.5,1.8,1c0.3,0.3,0.6,0.6,0.3,2.6l-5.6,29.1
+                        h7.1l2.3-12.1c1.1-5.9,2-10.9,6.5-16c2.4-2.7,5-4.3,7.2-4.3c1.6,0,2.8,0.4,3.4,1.2c1.2,1.5,1.3,4.5,0.2,10L285,82.4
+                        c-0.1,1,0,1.7,0.4,2.1c0.4,0.4,0.9,0.6,1.7,0.6l0.1,0l9.1-3.1c0,0,0.4-0.2,0.4-0.2c1-0.4,1.9-0.7,1.9-1.7c0,0-0.3-1.6-0.3-1.6
+                        c-0.3-0.9-1.4-0.6-2.5-0.4l-1.4,0.3c-0.5,0.1-0.9,0-1.1-0.2c-0.4-0.4-0.2-1.7,0-2.8l3.2-15.9c1-5,0.7-8.5-1-10.5
+                        c-1.3-1.5-3.2-2.3-6.1-2.3C283.9,46.9,278.1,50,274.7,54.6" />
+            <path d="M222.1,71.1c0,9.6,5.5,14,10.7,14c4.7,0,10.5-4.6,13.5-9.2c-0.4,1.8-1.4,6.5-1.4,6.5c-0.1,0.3-0.1,0.6-0.1,0.9
+                        c0,0.4,0.1,0.8,0.3,1.1c0.4,0.5,1.1,0.8,2.2,0.8l0.1,0l8.8-3.1l0.4-0.2c1-0.4,1.9-0.7,1.9-1.7c0,0-0.3-1.6-0.3-1.6
+                        c-0.3-0.9-1.3-0.6-2.5-0.4l-1.4,0.3c-0.5,0.1-0.8,0-1-0.2c-0.4-0.4-0.2-1.7,0-2.8l3.9-20.3c0.7-4.2-0.6-5-2.2-5.9l-0.8-0.5
+                        c-2.9-1.3-6-2-9.2-2C231.5,46.7,222.1,59.6,222.1,71.1 M229.7,72.1c0-10.2,6.3-21.6,14.7-21.6c1.6,0,5.4,0.5,5.4,5.6
+                        c0,10.9-9.4,24.1-15.3,24.1C229.9,80.1,229.7,73.4,229.7,72.1" />
+            <path d="M219.1,30.7h-7.3c-1.2,0-1.6,0.3-1.8,1.1c0,0-0.4,1.3-0.4,1.3c-0.2,0.8,0.7,1.2,1.5,1.5c0.6,0.3,1.3,0.5,1.8,1
+                        c0.4,0.4,0.8,0.8,0.4,2.6c0,0-8.6,44.2-8.6,44.2c-0.2,1,0,1.7,0.4,2.1c0.4,0.4,0.9,0.6,1.6,0.5l0.1,0l9.3-3.1c0,0,0.4-0.2,0.4-0.2
+                        c1-0.4,1.9-0.7,1.9-1.7c0,0-0.3-1.6-0.3-1.6c-0.4-0.9-1.4-0.6-2.5-0.4l-1.4,0.3c-0.5,0.1-0.9,0-1.1-0.2c-0.4-0.4-0.2-1.7,0-2.8
+                        l8.1-42.1c0.2-1,0.1-1.6-0.3-2C220.6,30.8,220,30.7,219.1,30.7" />
+            <path
+              d="M195.6,37.2l-4.2,3.2l-0.1,0.2c0,0-1.2,6.4-1.3,6.9h-5.4l-0.7,3.7h5.6C189.2,52,185,74,185,74
+                        c-0.3,1.4-0.4,2.7-0.4,3.9c0,2.3,0.5,4.1,1.5,5.3c1,1.2,2.5,1.8,4.4,1.8c3.3,0,6.7-2.2,7.3-2.7c0,0,1-0.6,1-0.6
+                        c0.3-0.1,1.1-0.6,0.8-1.3c0,0-0.8-1.7-0.8-1.7c0-0.1-0.1-0.2-0.3-0.3c-0.3-0.1-0.6,0-0.9,0.1c-0.9,0.5-2.1,1-4,1
+                        c-0.6,0-1.1-0.2-1.4-0.6c-0.4-0.5-0.6-1.2-0.6-2.2c0-0.6,0.1-1.4,0.2-2.2c0,0,4-20.7,4.5-23.2h7.2l0.2-0.1l1.6-1.5l0.1-0.2l0.1-1.5
+                        l-0.3-0.4H197c0.1-0.7,1.9-9.8,1.9-9.8c0-0.1,0-0.1,0-0.2c0-0.3-0.2-0.6-0.5-0.8C197.7,36.4,196.5,36.6,195.6,37.2" />
+            <path d="M147.4,70.9c0,6.8,4.3,14.1,13.8,14.1c13.4,0,20.8-14.1,20.8-23.8c0-8.7-5.2-14.5-13.1-14.5
+                        C157.1,46.7,147.4,57.6,147.4,70.9 M154.9,69.4c0-11.9,8.1-18.1,12.5-18.1c6.6,0,7.1,7.2,7.1,9.4c0,6.7-3.8,19.7-12.5,19.7
+                        C157.1,80.5,154.9,74.9,154.9,69.4" />
+            <path
+              d="M117.5,69.6c0,10,7,15.4,13.5,15.4c4.3,0,6.8-1.1,8.9-2l0.2-0.1c1.6-0.8,2.2-1.4,2.4-2.5c0,0,0.4-1.6,0.4-1.6
+                        c0.1-0.5-0.1-0.9-0.5-1.2c-0.6-0.4-1.7-0.2-2.9,0.6c-1.6,1-3.8,1.6-6.2,1.6c-5,0-8.2-4.2-8.2-10.8c0-9.6,6.3-17.9,13.5-17.9
+                        c3.2,0,4.6,0.7,5.4,2.6l0.2,0.6c0.3,1,0.6,2,1.2,2.2c0.2,0.1,0.4,0.1,0.8-0.1c0,0,0.8-0.5,0.8-0.5c0.7-0.3,0.8-0.8,0.8-1.1
+                        c0,0.1,0.9-4.5,0.9-4.5c0.3-1.5-0.3-2.5-1.8-2.9c-1.6-0.5-3.9-0.7-6.3-0.7C125.4,46.7,117.5,60,117.5,69.6" />
+            <path d="M89.8,36.8c0,5.1,2.6,10.3,8.6,17.3c3.4,3.9,7.4,9.8,7.4,15.2c0,3-2.3,11.3-9.7,11.3c-3.9,0-6.9-2-7.6-5.1
+                        c-0.6-1.6-0.8-3.2-1-4.5c-0.1-1.3-0.2-2-0.7-2.3c-0.1-0.1-0.3-0.2-0.6-0.1c0,0-2,0.7-2,0.7c-0.8,0.3-0.9,1.3-1,2.1l-0.1,0.5
+                        l-1.3,7.8c-0.4,2.3,0,2.5,3.4,3.7C87,84.3,89.6,85,95.5,85c12.7,0,18.6-10.1,18.6-16.9c0-4.9-0.6-7.9-6.7-15.8l-3.2-4
+                        c-3.9-4.7-6.9-8.4-6.9-12.8c0-4.1,4.2-6.9,8.2-6.9c2.2,0,6,0.6,6.9,4.4c0,0,0.4,1.2,0.4,1.2c0.7,2.4,1.1,3.5,1.7,3.7
+                        c0.2,0.1,0.4,0,0.5-0.1l1.8-1.4l0.1-0.1L117,36c0.2-0.2,0.4-0.5,0.5-0.8c0,0,1.1-6,1.1-6c0.5-1.7-1.2-2.6-2.8-3.3
+                        c-2.3-1.1-5.1-1.6-8.9-1.6C96.3,24.3,89.8,29.1,89.8,36.8" />
+          </g>
+          <g class="vs-logo-visit">
+            <path
+              d="M147,13.6c0-1.6,1.1-2.7,2.6-2.7c1.5,0,2.1,1.5,2.1,2.3c0,1.8-1.1,2.8-2.5,2.8C147.5,16,147,14.7,147,13.6" />
+            <path d="M173.9,13.6c0-1.6,1.1-2.7,2.6-2.7c1.5,0,2.1,1.5,2.1,2.3c0,1.8-1.1,2.8-2.5,2.8
+                        C174.5,16,173.9,14.7,173.9,13.6" />
+            <path
+              d="M144.1,10.1l-0.2,0h-5c-0.5,0-0.7,0.3-0.8,0.5l-0.1,0.1c0,0-0.4,0.6-0.4,0.6c-0.1,0.1-0.2,0.3-0.2,0.4
+                        c0,0.1,0,0.1,0,0.2c0.1,0.3,0.4,0.4,0.7,0.6c0.3,0.1,0.6,0.3,0.7,0.5c0,0.1,0,0.1,0,0.2c0,0.2-0.1,0.6-0.3,0.9
+                        c0,0-7.3,13.5-9.1,16.8c-0.2-1.5-2.6-16.6-2.6-16.6c0-0.1,0-0.3,0-0.4c0-0.8,0.5-1,1.1-1.3c0.4-0.2,0.8-0.4,1-0.7
+                        c0,0,0.5-0.7,0.5-0.7c0.2-0.3,0.2-0.6,0.1-0.8c-0.1-0.2-0.4-0.3-0.8-0.3h-6.9c-0.6,0-0.9,0-1.3,0.6l-0.4,0.7
+                        c-0.1,0.2-0.1,0.3-0.1,0.4c0,0.1,0,0.1,0,0.2c0.1,0.3,0.5,0.4,0.6,0.5c1.5,0.4,1.6,0.5,1.9,2.1l3.7,21.7l0.1,0.4
+                        c0.1,0.7,0.2,1.5,0.9,1.5h0.7c0.4,0,0.9-0.5,1.5-1.7l11.6-21.1c0.5-0.9,1.1-2,2.1-2.6l0.6-0.3c0.5-0.2,0.9-0.4,1.1-0.8
+                        c0,0,0.3-0.6,0.3-0.6c0.1-0.1,0.1-0.3,0.1-0.4c0-0.1,0-0.2-0.1-0.3C144.9,10,144.5,10,144.1,10.1" />
+            <path d="M149.5,17.9h-4.3c-0.6,0-1,0.1-1.1,0.7c0,0-0.2,0.7-0.2,0.7c-0.1,0.6,0.4,0.8,0.9,1c0.3,0.1,0.7,0.3,0.9,0.5
+                        c0.1,0.1,0.3,0.3,0.1,1.3L142.8,37c-0.1,0.6,0,1,0.3,1.3c0.2,0.3,0.6,0.4,1.1,0.4l0.1,0l5-1.7c0,0,0.2-0.1,0.2-0.1
+                        c0.5-0.2,1.2-0.4,1.1-1.1c0,0-0.2-0.9-0.2-0.9c-0.2-0.7-0.9-0.5-1.6-0.3l-0.7,0.2c-0.2,0-0.4,0-0.4-0.1c-0.1-0.1-0.1-0.6,0-1.4
+                        l2.7-14.1c0.1-0.4,0-0.7-0.1-0.9C150.1,17.9,149.8,17.9,149.5,17.9" />
+            <path d="M156.1,22.1c-0.1,0.5-0.1,0.9-0.1,1.3c0,2.3,1.5,3.6,2.8,4.7l0.4,0.3c0,0,0.2,0.2,0.2,0.2
+                        c1.3,1.1,2.9,2.5,2.9,4.4c0,0.1,0,0.3,0,0.5c-0.3,2.2-2.2,2.7-3.2,2.7c-1.2,0-2.1-0.5-2.8-1.5c0,0-1.2-2-1.2-2c0,0-0.1-0.3-0.4-0.3
+                        c-0.3-0.1-0.6,0.2-0.6,0.2c0,0-1.2,0.8-1.2,0.8c-0.5,0.4-0.4,0.9-0.3,1.1c0,0,0.7,2.6,0.7,2.6l0.1,0.2c0.6,0.5,2.3,1.4,5,1.4
+                        c2.7,0,7.1-1.4,8-5.3c0.8-3.1-1-5.4-3.8-7.9l-0.3-0.3c-1.4-1.2-2.5-2.1-2.2-3.7c0.2-1,1.3-1.7,2.6-1.7c1.6,0,2.3,0.6,2.5,2
+                        c0.1,0.4,0.4,0.7,0.9,0.7h0.6c0.6,0,0.7-0.5,0.9-1.1l0.3-0.9c0,0,0.4-1.1,0.4-1.1c0.1-0.2,0.1-0.5,0-0.7c-0.2-0.4-0.6-0.6-0.9-0.7
+                        c-1-0.3-2.1-0.5-3.7-0.5C160.4,17.4,156.8,19.1,156.1,22.1" />
+            <path d="M176.5,17.9h-4.3c-0.6,0-1,0.1-1.1,0.7c0,0-0.2,0.7-0.2,0.7c-0.1,0.6,0.4,0.8,0.9,1c0.3,0.1,0.7,0.3,0.9,0.5
+                        c0.1,0.1,0.3,0.3,0.1,1.3L169.8,37c-0.1,0.6,0,1,0.3,1.3c0.2,0.3,0.6,0.4,1.1,0.4l0.1,0l5-1.7c0,0,0.2-0.1,0.2-0.1
+                        c0.5-0.2,1.2-0.4,1.1-1.1c0,0-0.2-0.9-0.2-0.9c-0.2-0.7-0.9-0.5-1.6-0.3l-0.7,0.2c-0.2,0-0.4,0-0.4-0.1c-0.1-0.1-0.1-0.6,0-1.4
+                        l2.7-14.1c0.1-0.4,0-0.7-0.1-0.9C177.1,17.9,176.7,17.9,176.5,17.9" />
+            <path
+              d="M187.5,12.3l-2.4,2c0,0-0.6,3.2-0.7,3.7c-0.4,0-3,0-3,0l-0.4,2.3c0,0,2.4,0,3,0c-0.1,0.7-2.3,12.2-2.3,12.2
+                        c-0.1,0.8-0.2,1.5-0.2,2.2c0,1.3,0.3,2.3,0.9,3c0.6,0.7,1.4,1.1,2.5,1.1c1.8,0,3.7-1.2,4.1-1.5c0,0,0.5-0.3,0.5-0.3
+                        c0.6-0.3,0.6-0.7,0.5-0.9c0,0-0.4-1-0.4-1c0-0.1-0.1-0.2-0.2-0.2c-0.2-0.1-0.4,0-0.6,0.1c-0.5,0.3-1.1,0.5-2.1,0.5
+                        c-0.3,0-0.5-0.1-0.7-0.3c-0.1-0.2-0.3-0.5-0.3-1.1c0-0.3,0-0.7,0.1-1.2c0,0,2.3-12,2.4-12.6h3.8l1.2-1.1l0.1-0.8l0-0.4
+                        c0,0-4.1,0-4.7,0c0.1-0.7,1-5.2,1-5.2c0,0,0-0.1,0-0.1c0-0.2-0.1-0.4-0.3-0.6C188.8,11.8,188,11.9,187.5,12.3" />
+          </g>
+          <g class="vs-logo-alba">
+            <path d="M464.2,85.1c-0.7,0-1.2-0.1-1.5-0.6c-0.2-0.4-0.3-1-0.2-1.8l8.7-45c0.2-1,0.3-1.6,0.1-2
+                        c-0.2-0.4-0.4-0.7-0.6-0.9c-0.3-0.3-0.6-0.5-1-0.7c-0.4-0.2-0.8-0.3-1.1-0.5c-0.3-0.1-0.6-0.3-0.8-0.4c-0.2-0.1-0.3-0.3-0.3-0.6
+                        l0.4-1.3c0.1-0.3,0.2-0.6,0.4-0.7c0.2-0.1,0.5-0.2,1.1-0.2h7.5c0.9,0,1.4,0.1,1.7,0.5c0.2,0.4,0.3,0.9,0.1,1.7l-8.2,42.9
+                        c-0.2,1.4-0.3,2.3-0.1,2.8c0.2,0.5,0.7,0.7,1.6,0.6c0.8-0.1,1.5-0.3,2.2-0.5c0.7-0.2,1.2-0.1,1.4,0.3l0.3,1.6c0,0.5-0.1,0.8-0.6,1
+                        c-0.4,0.2-1,0.4-1.5,0.6L464.2,85.1z" />
+            <path d="M488.3,37.7c0.2-1,0.2-1.6,0-2c-0.2-0.4-0.4-0.7-0.6-0.9c-0.3-0.3-0.6-0.5-1-0.7c-0.4-0.2-0.7-0.3-1.1-0.5
+                        c-0.3-0.1-0.6-0.3-0.8-0.4c-0.2-0.1-0.3-0.3-0.3-0.6l0.4-1.3c0.1-0.3,0.2-0.6,0.4-0.7c0.2-0.1,0.6-0.2,1.1-0.2h7.4
+                        c0.9,0,1.5,0.1,1.7,0.5c0.2,0.4,0.3,1,0.1,1.8l-3.9,20.5l0.1,0.1c1.1-1.2,2.2-2.3,3.5-3.1c1.3-0.9,2.5-1.5,3.8-2
+                        c1.2-0.5,2.4-0.9,3.5-1.1c1.1-0.2,2.1-0.3,2.9-0.3c2.9,0,5.3,1.1,7.2,3.4c1.9,2.2,2.9,5.4,2.9,9.4c0,3.2-0.6,6.4-1.8,9.4
+                        c-1.2,3-2.9,5.8-5,8.2c-2.1,2.4-4.6,4.3-7.4,5.8c-2.8,1.5-5.9,2.2-9.1,2.2c-1.6,0-3.2-0.2-4.8-0.6c-1.6-0.4-2.9-0.8-3.8-1.4
+                        c-0.5-0.2-0.9-0.5-1.4-0.7c-0.4-0.2-0.8-0.6-1-1c-0.3-0.4-0.5-1-0.5-1.7c-0.1-0.7-0.1-1.6,0-2.8L488.3,37.7z M492.9,81.5
+                        c1.9,0.2,3.9-0.3,5.7-1.4c1.9-1.1,3.6-2.6,5-4.6c1.5-1.9,2.7-4.2,3.6-6.8c0.9-2.6,1.4-5.3,1.4-8.1c0-2.1-0.3-3.8-0.8-5
+                        c-0.5-1.3-1.2-2.2-1.9-2.9c-0.7-0.7-1.4-1.1-2.2-1.3c-0.7-0.2-1.3-0.3-1.6-0.3c-1.8,0-3.3,0.5-4.7,1.4c-1.4,0.9-2.6,2.1-3.7,3.5
+                        s-2,3-2.7,4.8c-0.8,1.8-1.4,3.5-1.9,5.3c-0.5,1.7-0.9,3.3-1.1,4.8c-0.2,1.5-0.3,2.6-0.3,3.5v1.8c0,0.8,0.1,1.5,0.4,2.2
+                        c0.3,0.7,0.8,1.4,1.5,2C490.4,81,491.5,81.3,492.9,81.5" />
+            <path
+              d="M543.3,74.8l-0.1-0.1c-0.7,1.3-1.6,2.5-2.7,3.8c-1.1,1.2-2.3,2.4-3.6,3.3c-1.3,1-2.6,1.8-4,2.4
+                        c-1.4,0.6-2.7,0.9-3.9,0.9c-1.3,0-2.5-0.3-3.8-0.8c-1.3-0.6-2.4-1.4-3.4-2.6c-1-1.1-1.8-2.6-2.4-4.3c-0.6-1.7-0.9-3.8-0.9-6.2
+                        c0-2.8,0.5-5.7,1.6-8.6c1.1-2.9,2.6-5.5,4.6-7.9c2-2.3,4.4-4.3,7.2-5.7c2.8-1.5,5.9-2.2,9.3-2.2c1.8,0,3.5,0.2,5,0.6
+                        c1.5,0.4,2.9,0.8,4.2,1.4c0.5,0.3,1,0.6,1.4,0.8c0.5,0.2,0.8,0.5,1.1,0.9c0.3,0.4,0.5,0.9,0.6,1.6c0.1,0.7,0,1.6-0.1,2.8l-3.9,20.6
+                        c-0.2,1.4-0.3,2.3-0.1,2.8c0.2,0.5,0.7,0.7,1.5,0.6c0.8-0.1,1.6-0.3,2.3-0.5c0.7-0.2,1.1-0.1,1.3,0.3l0.3,1.6c0,0.5-0.1,0.8-0.6,1
+                        c-0.4,0.2-1,0.4-1.5,0.6l-9,3.1c-1,0-1.6-0.2-1.9-0.6c-0.3-0.4-0.4-1-0.2-1.7L543.3,74.8z M530.7,80.7c1.6,0,3.3-0.8,5.2-2.3
+                        c1.9-1.6,3.6-3.5,5.2-6c1.6-2.4,2.9-5.1,3.9-8c1-2.9,1.6-5.8,1.6-8.5c0-1.2-0.2-2.1-0.5-2.9c-0.3-0.8-0.8-1.4-1.4-1.8
+                        c-0.6-0.4-1.2-0.8-1.9-1c-0.7-0.2-1.4-0.3-2-0.3c-2.1,0-4.1,0.6-6,1.9c-1.9,1.3-3.5,3-4.8,5.1c-1.4,2.1-2.4,4.5-3.3,7.2
+                        c-0.8,2.7-1.2,5.4-1.2,8.1c0,0.4,0,1.1,0.1,2c0.1,0.9,0.3,1.9,0.7,2.8c0.3,1,0.9,1.8,1.5,2.5C528.5,80.3,529.4,80.7,530.7,80.7" />
+            <path d="M440.2,85.1c-0.4,0-0.7-0.1-0.9-0.3c-0.2-0.2-0.2-0.5,0.1-1l1-1.6c0.2-0.3,0.6-0.6,1.2-0.7
+                        c0.6-0.1,1.1-0.3,1.6-0.7c0.5-0.3,1-0.8,1.4-1.4c0.4-0.6,0.5-1.6,0.3-2.9l-1.5-9.8h-21.8l-5.9,10.7c-0.6,1-0.7,1.8-0.3,2.3
+                        c0.3,0.5,0.8,0.9,1.3,1.2c0.5,0.3,1.1,0.6,1.5,0.8c0.5,0.2,0.5,0.6,0.2,1l-0.7,1c-0.2,0.2-0.4,0.5-0.7,0.8c-0.3,0.3-0.7,0.5-1.2,0.5
+                        h-11.7c-0.7,0-1.3-0.1-2-0.2c-0.6-0.1-0.7-0.6-0.1-1.3l0.7-1.1c0.2-0.4,0.4-0.7,0.8-0.8c0.3-0.1,0.8-0.3,1.5-0.5
+                        c0.9-0.2,1.6-0.5,2.1-0.7c0.5-0.2,1.1-0.5,1.5-0.9c0.5-0.4,0.9-0.9,1.3-1.4c0.4-0.6,0.9-1.4,1.5-2.3l22.1-40.1
+                        c0.5-0.9,0.8-1.7,0.9-2.4c0.1-0.7,0.1-1.2,0-1.7c-0.1-0.5-0.3-0.8-0.6-1.1c-0.3-0.3-0.5-0.5-0.7-0.8c-0.3-0.4-0.8-0.7-1.4-0.9
+                        c-0.6-0.2-1.1-0.4-1.6-0.6c-0.5-0.2-0.8-0.4-1-0.6c-0.2-0.2-0.1-0.6,0.2-1.1l0.6-1.2c0.2-0.5,0.5-0.7,0.9-0.8
+                        c0.3-0.1,0.8-0.1,1.2-0.1h11.5c0.5,0,0.9,0.3,1.1,0.8c0.2,0.5,0.3,1.1,0.3,1.7c1.1,8.7,2.4,17.2,3.9,25.7s2.8,16.3,4.1,23.5
+                        c0.2,1.1,0.4,1.9,0.6,2.5c0.2,0.6,0.5,1,0.8,1.3c0.3,0.3,0.8,0.5,1.4,0.7c0.6,0.1,1.4,0.4,2.4,0.7c0.5,0.1,0.7,0.3,0.8,0.6
+                        c0.1,0.3,0.1,0.5,0,0.7l-1.2,1.9c-0.2,0.3-0.5,0.5-0.9,0.6c-0.4,0.1-0.7,0.1-1.1,0.1H440.2z M442.7,62.1l-4-27.1h-0.2l-14.4,27.1
+                        H442.7z" />
+          </g>
+          <rect x="373.6" y="13.1" class="vs-logo-bar" width="2.3" height="83" />
+        </symbol>
+
+      </defs>
+    </svg>
+
+    <a id="top"></a>
+    <nav class="site-menu-org d-none d-md-block" aria-label="External menu">
+      <div class="container">
+        <ul class="external-links-list">
+          <li>
+            <a href="https://www.visitscotland.com/" target="_blank" rel="noopener">VisitScotland</a>
+          </li>
+          <li>
+            <a href="http://www.conventionscotland.com/" target="_blank" rel="noopener">Business Events</a>
+          </li>
+          <li>
+            <a href="https://traveltrade.visitscotland.org/" target="_blank" rel="noopener">Travel Trade</a>
+          </li>
+          <li>
+            <a href="http://mediacentre.visitscotland.org/" target="_blank" rel="noopener">Media Centre</a>
+          </li>
+          <li>
+            <a href="#" class="active">Corporate</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="site-header">
+      <div class="site-header__container">
+        <a class="site-logo site-logo--header" href="#" title="VisitScotland | Alba logo">
+          <svg class="site-logo__large" width="553" height="100" viewBox="0 0 553 100" focusable="false">
+            <use xlink:href="#svg-vs-logo" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+  <div class="offline">
+    <div class="container">
+      <h1>Welcome to VisitScotland.org, our corporate website.</h1>
+      <p>We’re currently upgrading our system which means we’ve had to take the site offline.</p>
+      <p>Our web development team is working hard to get it back up and running as soon as possible so please check back
+        in about fifteen minutes.</p>
+      <p>In the meantime, why not check out one of our other websites for businesses:
+      <ul>
+        <li><a href="https://businessevents.visitscotland.com/" target="_blank" rel="noopener">Business events</a></li>
+        <li><a href="https://traveltrade.visitscotland.org/" target="_blank" rel="noopener">Travel trade</a></li>
+        <li><a href="https://media.visitscotland.org/" target="_blank" rel="noopener">Media centre</a></li>
+      </ul>
+      </p>
+      <p>For information about holidays in Scotland, <a href="https://www.visitscotland.com">explore our visitor
+          website</a>.</p>
+    </div>
+  </div>
+  <footer id="footer">
+    <div class="site-footer-base">
+      <div class="container">
+        <a class="site-logo site-logo--footer" href="#" title="VisitScotland | Alba">
+          <span class="sr-only">VisitScotland</span>
+          <svg class="site-logo__large" width="553" height="100" viewBox="0 0 553 100">
+            <use xlink:href="#svg-vs-logo" />
+          </svg>
+        </a>
+        <small>&copy; 2021 VisitScotland. All Rights Reserved.</small>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

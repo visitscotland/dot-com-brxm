@@ -1,0 +1,181 @@
+// Default button
+
+%button,
+a.button,
+button.button {
+    display: inline-block;
+    position: relative;
+    padding: 0.5em 1em;
+    border: 2px solid $vs-interaction-color;
+    border-radius: 1000px;
+    background: $vs-interaction-color;
+    color: white;
+    font-weight: $font-weight-bold;
+    cursor: pointer;
+    user-select: none;
+
+    %button:hover,
+    &:focus,
+    &:hover {
+        background: $vs-snow;
+        border-color: $vs-interaction-color;
+        color: $vs-interaction-color;
+
+        box-shadow:
+            0 0 0 2px $vs-snow inset,
+            0 0 0 3px $vs-interaction-color inset;
+    }
+
+    &[disabled] {
+        opacity: 0.85;
+        cursor: default;
+        pointer-events: none;
+        background-color: $vs-grey-02;
+        border-color: $vs-grey-02 !important;
+    }
+
+    %button--keyline,
+    &--keyline {
+        background: transparent;
+        color: $vs-interaction-color;
+        border-color: $vs-interaction-color;
+
+        &:focus,
+        &:hover {
+            background: $vs-interaction-color;
+            color: $vs-snow;
+
+            box-shadow:
+                0 0 0 2px $vs-snow inset,
+                0 0 0 3px $vs-interaction-color inset;
+        }
+    }
+
+    %button--keyline-white,
+    &--keyline-white {
+        background: transparent;
+        color: $vs-snow;
+        border-color: $vs-snow;
+
+        &:focus,
+        &:hover,
+        &:focus-visible {
+            background: $vs-snow;
+            color: $vs-black-02;
+            border-color: $vs-snow;
+            outline: none;
+
+            box-shadow:
+                0 0 0 2px $vs-black-02 inset,
+                0 0 0 3px transparent inset;
+        }
+    }
+
+    %button--icon-right,
+    &--icon-right {
+        padding-right: 2.8em;
+        text-align: left;
+
+        .icon {
+            position: absolute;
+            top: 50%;
+            margin-top: -0.5em;
+            right: 0.75em;
+            line-height: 1;
+        }
+    }
+
+    %button--icon-left,
+    &--icon-left {
+        padding-left: 2.8em;
+
+        .icon {
+            position: absolute;
+            top: 50%;
+            margin-top: -0.5em;
+            left: 0.75em;
+            line-height: 1;
+        }
+    }
+
+    &--dropdown {
+        border-radius: $border-radius-lg;
+        border-width: 1px;
+        border-color: $vs-grey-01;
+        color: $vs-grey-01;
+        background: $vs-snow;
+
+        &:focus,
+        &:hover {
+            border-color: $vs-bramble;
+            color: $vs-bramble;
+            background: $vs-snow;
+        }
+    }
+
+    &--tag {
+        border: 0;
+        background-color: $vs-grey-05;
+        color: $vs-black-01;
+        border-radius: $border-radius;
+
+        &:focus,
+        &:hover {
+            background: darken($vs-grey-05, 15%);
+            color: $vs-black-01;
+        }
+    }
+
+    &--link {
+        border: 0;
+        background: transparent;
+        color: vs-colors(pink);
+        border-radius: 0;
+        font-size: 0.875rem;
+
+        &:focus,
+        &:hover {
+            background: transparent;
+            color: vs-colors(black);
+        }
+    }
+}
+
+// Site menu toggle button.
+.button-menu {
+    border-radius: 0;
+    border: 1px solid $vs-color-brand-primary;
+    background: $vs-snow;
+    color: $vs-color-brand-primary;
+    cursor: pointer;
+
+    @extend %button;
+
+    @include media-breakpoint-down(lg) {
+        border: 0;
+
+        &:hover,
+        &:focus {
+            border: 0;
+        }
+    }
+
+    &:hover,
+    &:focus {
+        border: 1px solid $vs-color-brand-primary;
+        background: $vs-snow;
+        color: $vs-color-brand-primary;
+        box-shadow: none;
+    }
+
+    &--active,
+    &--active:hover,
+    &--active:focus {
+        background: $vs-color-brand-primary;
+        border: 1px solid $vs-color-brand-primary;
+        box-shadow: none;
+        color: $vs-snow;
+        padding-bottom: 22px;
+        margin-top: 30px;
+    }
+}

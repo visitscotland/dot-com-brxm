@@ -1,0 +1,7 @@
+.simple-content__body {
+    @include media-breakpoint-up(md) {
+        p {
+            font-size: vs-font-size(md);
+        }
+    }
+}

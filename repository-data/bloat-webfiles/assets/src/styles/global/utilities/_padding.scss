@@ -1,0 +1,25 @@
+.py-lg {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+
+    @include media-breakpoint-up(xl) {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+}
+
+.pt-lg {
+    padding-top: 2rem;
+
+    @include media-breakpoint-up(xl) {
+        padding-top: 2.5rem;
+    }
+}
+
+.pb-lg {
+    padding-bottom: 2rem;
+
+    @include media-breakpoint-up(xl) {
+        padding-bottom: 2.5rem;
+    }
+}

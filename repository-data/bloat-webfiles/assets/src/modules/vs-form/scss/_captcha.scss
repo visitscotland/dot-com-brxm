@@ -1,0 +1,72 @@
+.captcha-error {
+    display: inline-block;
+    position: relative;
+    color: $vs-error;
+    font-size: 0.875rem;
+    padding: 0.3rem 0 0.3rem 1.5rem;
+    margin: 1rem 0;
+
+    @at-root html.js & {
+        opacity: 0;
+        animation: captcha-error-show 350ms 100ms forwards;
+    }
+
+    span {
+        position: relative;
+        padding: 0.4rem 0.5rem;
+        border-radius: 3px;
+        border: 1px solid $vs-error;
+        background: vs-colors(silver);
+        color: $vs-error;
+
+        &::after,
+        &::before {
+            right: 100%;
+            top: 50%;
+            border: solid transparent;
+            content: ' ';
+            height: 0;
+            width: 0;
+            position: absolute;
+            pointer-events: none;
+        }
+
+        &::after {
+            border-color: rgba(245, 246, 250, 0);
+            border-right-color: vs-colors(silver);
+            border-width: 6px;
+            margin-top: -6px;
+        }
+
+        &::before {
+            border-color: rgba(172, 1, 13, 0);
+            border-right-color: $vs-error;
+            border-width: 7px;
+            margin-top: -7px;
+        }
+    }
+
+    &::before {
+        content: '';
+        width: 12px;
+        height: 12px;
+        position: absolute;
+        background: url(../../images/icons/alert.svg) no-repeat;
+        background-size: cover;
+        background-position: center;
+        left: 0;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+        transform: translateY(-50%);
+    }
+}
+
+@keyframes captcha-error-show {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

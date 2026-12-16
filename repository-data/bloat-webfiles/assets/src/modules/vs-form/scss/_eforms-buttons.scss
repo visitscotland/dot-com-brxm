@@ -1,0 +1,42 @@
+.eforms-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+
+    &.multi-button {
+        #submitButton,
+        #nextPageButton {
+            grid-column-start: 2;
+            grid-row-start: 1;
+            justify-self: flex-end;
+        }
+
+        #previousPageButton {
+            grid-column-start: 1;
+            grid-row-start: 1;
+            justify-self: flex-start;
+        }
+    }
+
+    .button {
+        display: block;
+        justify-self: flex-start;
+        margin: 24px 0 0 0;
+        min-width: 46%;
+
+        @include media-breakpoint-up(md) {
+            display: inline-block;
+            min-width: 20%;
+        }
+
+        &--previous {
+            margin: 24px 5% 0 0;
+        }
+
+        &--submit {
+            .spinner-border {
+                margin-right: 5px;
+            }
+        }
+    }
+}

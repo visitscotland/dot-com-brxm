@@ -1,0 +1,55 @@
+.eforms-field-check {
+    position: relative;
+
+    label {
+        margin-bottom: 3px;
+        padding: 3px 6px 3px 2em;
+        line-height: 1.2;
+        border-radius: $border-radius-lg;
+        border: 1px solid transparent;
+        cursor: pointer;
+
+        &:hover {
+            background-color: rgba(vs-colors(white), 0.3);
+        }
+    }
+
+    input {
+        position: absolute;
+        top: 50%;
+        left: 6px;
+        margin-top: -0.5em;
+
+        &:focus ~ label {
+            background-color: rgba(vs-colors(white), 0.3);
+        }
+
+        &:checked ~ label {
+            background-color: #d8def0;
+        }
+    }
+
+    &__group {
+        label {
+            display: flex;
+            flex: 1 0 auto;
+            min-height: 68px;
+            margin: 0;
+            padding: 1em 0.66em;
+            border: 1px solid $vs-grey-03;
+            line-height: 1.1;
+            text-align: center;
+            align-items: center;
+
+            span {
+                display: block;
+                width: 100%;
+                word-wrap: break-word;
+            }
+        }
+
+        input {
+            left: -9999em;
+        }
+    }
+}

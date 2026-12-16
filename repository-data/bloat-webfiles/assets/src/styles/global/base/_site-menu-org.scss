@@ -1,0 +1,66 @@
+.site-menu-org {
+    background: $vs-color-brand-primary;
+    height: 35px;
+
+    @extend %invert-color;
+
+    .external-links-list {
+        display: inline-block;
+        padding: 0;
+        margin: 0;
+
+        li {
+            float: left;
+            position: relative;
+            list-style: none;
+
+            a {
+                display: block;
+                margin: 0;
+                font-size: 12px;
+                font-weight: $font-weight-normal;
+                line-height: 35px;
+                padding: 0 1em;
+                color: inherit;
+
+                &:hover,
+                &:focus {
+                    background-color: $vs-heather;
+                    color: $vs-snow;
+                }
+
+                &.active {
+                    background: $vs-snow;
+                    color: $vs-thistle;
+
+                    &:hover {
+                        background: $vs-snow;
+                    }
+                }
+            }
+
+            &:first-child::before,
+            &::after {
+                content: ' ';
+                display: block;
+                position: absolute;
+                top: 0;
+                width: 1px;
+                height: 100%;
+                border-right: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+            &:first-child::before {
+                left: 0;
+            }
+
+            &::after {
+                right: 0;
+            }
+        }
+    }
+
+    @media print {
+        display: none !important;
+    }
+}

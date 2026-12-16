@@ -1,0 +1,101 @@
+.vs-pagination {
+    .pagination {
+        flex-wrap: wrap;
+
+        .page-item.disabled:not([role='separator']) .page-link {
+            background-color: $vs-grey-04;
+            border-color: $vs-grey-04;
+            color: $vs-snow;
+            cursor: not-allowed;
+            pointer-events: initial;
+            transition-duration: 350ms;
+        }
+
+        .page-item.disabled[role='separator'] {
+            @include media-breakpoint-down(xs) {
+                display: block !important;
+            }
+        }
+    }
+
+    .page-item {
+        .page-link {
+            background-color: transparent;
+            border: 1px solid transparent;
+            border-radius: 5px;
+            color: $vs-black-01;
+            height: 2em;
+            line-height: 1.8;
+            margin: 2px;
+            min-width: 2em;
+            padding: 0 0.5em;
+            text-align: center;
+
+            &:focus,
+            &:hover {
+                background: $vs-grey-02;
+                box-shadow: none;
+                color: $vs-snow;
+            }
+
+            &:focus {
+                outline: 5px auto -webkit-focus-ring-color;
+            }
+        }
+
+        &.active,
+        &:first-child,
+        &:last-child {
+            .page-link {
+                background-color: $vs-interaction-color;
+                color: $vs-snow;
+
+                &:focus,
+                &:hover {
+                    background: $vs-interaction-hover-color;
+                }
+            }
+        }
+
+        &:first-child,
+        &:last-child {
+            .icon {
+                height: 1em;
+                line-height: 1;
+                font-size: 12px;
+                margin-top: -0.5em;
+                position: absolute;
+                top: 50%;
+                width: 1em;
+            }
+
+            @include media-breakpoint-down(xs) {
+                .responsive-label {
+                    display: none;
+                }
+            }
+        }
+
+        &:first-child .page-link {
+            @include media-breakpoint-up(sm) {
+                padding-right: 0.75em;
+                padding-left: 2em;
+            }
+
+            .icon {
+                left: 0.75em;
+            }
+        }
+
+        &:last-child .page-link {
+            @include media-breakpoint-up(sm) {
+                padding-right: 2em;
+                padding-left: 0.75em;
+            }
+
+            .icon {
+                right: 0.75em;
+            }
+        }
+    }
+}

@@ -1,0 +1,36 @@
+::selection {
+    background-color: vs-colors(blue);
+    color: white;
+}
+
+a {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.text-muted {
+    color: $vs-grey-01 !important;
+}
+
+// To be used with CMS content from rich text editor fields.
+.user-content {
+    > :last-child {
+        margin-bottom: 0;
+    }
+
+    a:not(.button) {
+        text-decoration: underline;
+    }
+}
+
+// Create font-size classes from map (.font-size-sm, .font-size-lg etc)
+@each $name, $value in $vs-font-size {
+    .font-size-#{$name} {
+        font-size: $value;
+    }
+}

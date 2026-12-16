@@ -1,0 +1,43 @@
+.external-links {
+    // change card color depending on auto background color.
+    @at-root main > div > div {
+        &:nth-child(even) > .background-auto {
+            .external-links__card__content {
+                @extend %card-style-gray;
+            }
+        }
+    }
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    &__card {
+        &__content {
+            display: flex;
+            flex-direction: column;
+            padding: vs-padding(sm);
+            padding-bottom: 0;
+            flex: 1 1 38ch;
+
+            @include media-breakpoint-up(lg) {
+                flex-grow: 0;
+            }
+
+            @extend %card-style-white;
+
+            &__link {
+                display: block;
+                margin-bottom: 0.75rem;
+                color: $vs-interaction-color;
+                line-height: 1.2;
+                text-decoration: underline;
+
+                &:focus,
+                &:hover {
+                    color: $vs-interaction-hover-color;
+                }
+            }
+        }
+    }
+}

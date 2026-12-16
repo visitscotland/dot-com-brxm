@@ -1,0 +1,37 @@
+.eforms-error-messages {
+    margin-bottom: $grid-gutter-width * 1;
+    padding: $grid-gutter-width * 0.66;
+    animation: form-errors-show 500ms 550ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation-fill-mode: forwards;
+    opacity: 0;
+
+    @extend %card-style-white;
+
+    + & {
+        margin-top: -5px;
+    }
+
+    h3 {
+        color: vs-colors(pink);
+    }
+
+    > :first-child {
+        margin-top: 0;
+    }
+
+    > :last-child {
+        margin-bottom: 0;
+    }
+}
+
+@keyframes form-errors-show {
+    from {
+        opacity: 0;
+        transform: scale3d(0.95, 0.95, 0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale3d(1, 1, 1);
+    }
+}

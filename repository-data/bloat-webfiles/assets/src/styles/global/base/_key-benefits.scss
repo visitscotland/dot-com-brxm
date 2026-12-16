@@ -1,0 +1,29 @@
+.key-benefits-list {
+    list-style: none;
+    padding: 0;
+
+    &__item {
+        display: flex;
+
+        &__icon {
+            color: $vs-tolsta;
+            font-size: vs-font-size(lg);
+            line-height: 0.5;
+            font-size: 2.5rem;
+        }
+
+        &__text {
+            padding-left: vs-padding(xs);
+            display: flex;
+            flex-direction: column;
+
+            @include media-breakpoint-up(md) {
+                font-size: vs-font-size(sm);
+            }
+
+            h4 {
+                font-size: vs-font-size(sm);
+            }
+        }
+    }
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkbloat=self.webpackChunkbloat||[]).push([[889],{4017:function(e,n,t){function c(){document.querySelectorAll(".banner").forEach(function(e){var n=document.querySelector(".banner__credit__details");n&&n.addEventListener("click",function(n){n.preventDefault(),e.classList.toggle("banner--show-credit")})})}t.d(n,{default:function(){return c}})}}]);

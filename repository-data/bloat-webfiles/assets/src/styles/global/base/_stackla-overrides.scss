@@ -1,0 +1,11 @@
+@include media-breakpoint-down(xs) {
+    .stacklapopup-content.stacklapopup-mobile {
+        .stacklapopup-user-info-wrapper {
+            margin: 0 0 10px -10px;
+        }
+
+        .stacklapopup-close {
+            right: 0;
+        }
+    }
+}

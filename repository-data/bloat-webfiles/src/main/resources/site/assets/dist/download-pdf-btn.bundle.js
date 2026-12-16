@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkbloat=self.webpackChunkbloat||[]).push([[357],{5005:function(e,t,n){function o(){var e=document.querySelector(".download-pdf-btn");e&&(document.querySelector("#footer").getBoundingClientRect().top-window.innerHeight<0?e.classList.remove("download-pdf-btn--fixed"):e.classList.add("download-pdf-btn--fixed"))}n.d(t,{default:function(){return o}})}}]);

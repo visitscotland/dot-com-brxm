@@ -1,0 +1,41 @@
+.download {
+    @extend %card-style-white;
+
+    .button {
+        min-width: 13.7em;
+
+        &::after {
+            display: none !important; /* Hiding external link icon */
+        }
+
+        @include media-breakpoint-down(sm) {
+            margin-left: 44px;
+            min-width: 12.7em;
+        }
+
+        @include media-breakpoint-down(xs) {
+            min-width: 8.7em;
+        }
+    }
+
+    &__details {
+        position: relative;
+        padding-left: 44px;
+
+        &__icon {
+            position: absolute;
+            top: 4px;
+            left: 0;
+            width: 32px;
+        }
+    }
+
+    @media print {
+        display: none;
+    }
+}
+
+.background-download + .background-download {
+    margin-top: -2rem;
+    padding-top: 0;
+}

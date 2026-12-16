@@ -1,0 +1,85 @@
+.alert-banner {
+    background-color: $vs-bramble;
+    color: $vs-snow;
+
+    &__content {
+        padding-top: vs-padding(sm);
+        padding-bottom: vs-padding(sm);
+    }
+
+    &--icon .alert-banner__content {
+        padding-top: vs-padding(xs);
+        padding-bottom: vs-padding(xs);
+    }
+
+    &__left-column,
+    &__right-column {
+        align-items: center;
+
+        @include media-breakpoint-up(md) {
+            display: flex;
+        }
+
+        p {
+            margin-bottom: 0;
+        }
+    }
+
+    &__right-column {
+        justify-content: flex-end;
+    }
+
+    &__link {
+        background-color: transparent !important;
+        border-color: $vs-snow !important;
+        color: $vs-snow !important;
+        margin-top: vs-margin(sm);
+
+        @include media-breakpoint-up(md) {
+            margin-top: 0;
+        }
+
+        &:focus,
+        &:hover {
+            background-color: $vs-snow !important;
+            border-color: $vs-bramble !important;
+            color: $vs-bramble !important;
+        }
+    }
+
+    &--black {
+        background-color: $vs-black-01;
+
+        .alert-banner__link {
+            &:focus,
+            &:hover {
+                background-color: $vs-snow;
+                border-color: $vs-black-01;
+                color: $vs-black-01;
+            }
+
+            @include media-breakpoint-up(md) {
+                margin-top: 0;
+            }
+
+            &:focus,
+            &:hover {
+                background-color: $vs-snow !important;
+                border-color: $vs-black-01 !important;
+                color: $vs-black-01 !important;
+            }
+        }
+    }
+
+    &__icon {
+        background-image: url(../../images/icons/briefcase-white.svg);
+        background-repeat: no-repeat;
+        background-position: left center;
+        background-size: 150px;
+        height: 90px;
+    }
+
+    @media print {
+        display: none;
+    }
+}

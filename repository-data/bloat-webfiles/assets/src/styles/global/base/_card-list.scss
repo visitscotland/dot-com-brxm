@@ -1,0 +1,28 @@
+.card-list {
+    padding: 2.5rem 0;
+
+    a {
+        text-decoration: underline;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__header {
+        padding: 2.5rem 0;
+    }
+
+    &__body {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    @include media-breakpoint-up(lg) {
+        &__body {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+}

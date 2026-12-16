@@ -1,0 +1,23 @@
+.anchor-link-list {
+    background-color: vs-colors(gray-xxlight);
+    padding: vs-padding(md);
+
+    @include media-breakpoint-up(lg) {
+        padding-right: vs-padding(lg);
+        padding-left: vs-padding(lg);
+    }
+
+    &__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__item {
+        margin-bottom: vs-margin(xs);
+    }
+
+    &__link {
+        text-decoration: underline;
+    }
+}

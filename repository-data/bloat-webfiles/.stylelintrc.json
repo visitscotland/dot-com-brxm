@@ -1,0 +1,36 @@
+{
+    "extends": ["stylelint-config-recommended-scss", "./customStyleRules.json"],
+    "plugins": ["stylelint-order"],
+    "customSyntax": "postcss-html",
+    "rules": {
+        "no-descending-specificity": null,
+        "at-rule-no-unknown": [
+            true,
+            {
+                "ignoreAtRules": ["at-root", "extend", "include", "function", "return", "if", "else", "error", "for", "warn", "each", "mixin"]
+            }
+        ],
+        "rule-empty-line-before": [
+            "always-multi-line",
+            {
+                "except": ["first-nested"],
+                "ignore": ["inside-block", "after-comment"]
+            }
+        ],
+        "at-rule-empty-line-before": [
+            "always",
+            {
+                "except": ["after-same-name"],
+                "ignore": ["blockless-after-blockless", "inside-block", "after-comment"]
+            }
+        ],
+        "scss/at-extend-no-missing-placeholder": null,
+        "order/order": null,
+        "scss/load-no-partial-leading-underscore": null,
+        "scss/no-global-function-names": null,
+        "selector-pseudo-element-no-unknown": [
+            true,
+            { "ignorePseudoElements": "v-deep" }
+        ]
+    }
+}
