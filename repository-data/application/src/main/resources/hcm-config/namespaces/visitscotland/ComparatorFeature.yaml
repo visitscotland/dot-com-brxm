@@ -11,7 +11,7 @@ definitions:
         /hipposysedit:nodetype:
           jcr:primaryType: hipposysedit:nodetype
           jcr:mixinTypes: ['mix:referenceable', 'hipposysedit:remodel']
-          jcr:uuid: 152af606-c6ef-4a89-b7d3-ed5a8c5102d6
+          jcr:uuid: 5de10e0e-5286-4174-91e9-7856a2c5c505
           hipposysedit:node: true
           hipposysedit:supertype: ['visitscotland:basedocument', 'hippostd:relaxed',
             'hippotranslation:translated']
@@ -57,7 +57,7 @@ definitions:
           visitscotland:id: ''
           visitscotland:description: ''
           visitscotland:category: ''
-          jcr:uuid: 5d1cd3b6-681d-4692-979b-a2dc95bab34d
+          jcr:uuid: 8f0046b6-0794-4270-8054-842eee56bc72
           hippostdpubwf:lastModificationDate: 2025-07-18T19:08:46.595+01:00
           hippostdpubwf:creationDate: 2025-07-18T19:08:46.595+01:00
       /editor:templates:
@@ -101,6 +101,7 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
+              compoundNamesMaxLength: 100
               maxlength: '100'
           /category:
             jcr:primaryType: frontend:plugin

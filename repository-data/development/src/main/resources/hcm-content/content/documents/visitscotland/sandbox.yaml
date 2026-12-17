@@ -4330,9 +4330,10 @@
             hippo:availability: []
             hippostd:retainable: false
             hippostd:state: draft
+            hippostd:transferable: false
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-07-10T13:34:45.173+01:00
-            hippostdpubwf:lastModificationDate: 2021-06-24T14:58:04.289+01:00
+            hippostdpubwf:lastModificationDate: 2026-12-02T09:54:06.744Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: 4ca683a5-e68a-47f6-b65a-481061871a0d
             hippotranslation:locale: en
@@ -4347,9 +4348,10 @@
               hippo:modes: []
               hippo:values: []
             /visitscotland:linkTypes:
-              jcr:primaryType: visitscotland:ExternalLink
-              visitscotland:label: ''
-              visitscotland:link: https://www.visitouterhebrides.co.uk/our-islands/isle-of-lewis/stornoway
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: ''
+              visitscotland:location: ''
+              visitscotland:tags: []
           /www.visitscotland.com---lewis-and-harris[3]:
             jcr:primaryType: visitscotland:SharedLink
             jcr:mixinTypes: ['mix:referenceable']
@@ -4389,15 +4391,17 @@
             jcr:mixinTypes: ['mix:versionable']
             jcr:uuid: e3f5e71e-da33-48f1-90b3-93f704433bbf
             hippo:availability: [preview]
+            hippostd:retainable: false
             hippostd:state: unpublished
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-07-10T13:34:45.173+01:00
-            hippostdpubwf:lastModificationDate: 2020-10-26T11:30:40.686Z
+            hippostdpubwf:lastModificationDate: 2026-12-01T11:03:22.917Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: 51dfff09-00d0-4923-b704-26bb28e5b28b
             hippotranslation:locale: en
             visitscotland:teaser: Visit Outer Hebrides from behind of a camera.
             visitscotland:title: Photography Trail
+            visitscotland:translation: ''
             /visitscotland:image:
               jcr:primaryType: hippogallerypicker:imagelink
               hippo:docbase: 38e2d695-f644-4c92-a62a-a8a7247ba63b
@@ -4405,50 +4409,49 @@
               hippo:modes: []
               hippo:values: []
             /visitscotland:linkTypes:
-              jcr:primaryType: visitscotland:ExternalLink
-              visitscotland:label: ''
-              visitscotland:link: https://www.visitouterhebrides.co.uk/see-and-do/nature/photography-trail
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 13th January 2032
+              visitscotland:location: Glasgow
+              visitscotland:tags: [august]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: c0e6cfc5-53fa-4a5f-89dd-9b23624d08a4
           /www.visitouterhebrides.co.uk---photography-trail[2]:
             jcr:primaryType: visitscotland:SharedLink
             jcr:mixinTypes: ['mix:referenceable']
             jcr:uuid: 94cb6182-9bb8-42e5-a4c9-08aaf6e17cfe
             hippo:availability: []
+            hippostd:retainable: false
             hippostd:state: draft
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-07-10T13:34:45.173+01:00
-            hippostdpubwf:lastModificationDate: 2020-11-26T13:36:46.993Z
+            hippostdpubwf:lastModificationDate: 2026-12-01T11:02:54.865Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: 51dfff09-00d0-4923-b704-26bb28e5b28b
             hippotranslation:locale: en
-            visitscotland:teaser: When it comes to places to stay, Scotland has some
-              fantastic options; but there really is something extra special about
-              a waterside location. If it's a coastal break you fancy, you'll find
-              wonderful holiday cottages on seafronts, near beaches and shorelines.
-              Or you can stay at the edge of an inland loch or sea loch, by a canal,
-              and should you actually fancy staying on the water, there are great
-              choices when it comes to boating and sailing holidays.  Here are just
-              a few ideas for some lovely waterside locations and accommodation suggestions
-              for holidays on or by the water, perfect for a relaxing break.
-            visitscotland:title: When it comes to places to stay, Scotland has some
-              fantastic options; but there really is something extra special about
-              a waterside location. If it's a coastal break you fancy, you'll find
-              wonderful holiday cottages on seafronts, near beaches and shorelines.
-              Or you can stay at the edge of an inland loch or sea loch, by a canal,
-              and should you actually fancy staying on the water, there are great
-              choices when it comes to boating and sailing holidays.  Here are just
-              a few ideas for some lovely waterside locations and accommodation suggestions
-              for holidays on or by the water, perfect for a relaxing break.
+            visitscotland:teaser: Visit Outer Hebrides from behind of a camera.
+            visitscotland:title: Photography Trail
             visitscotland:translation: ''
             /visitscotland:image:
               jcr:primaryType: hippogallerypicker:imagelink
-              hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+              hippo:docbase: 38e2d695-f644-4c92-a62a-a8a7247ba63b
               hippo:facets: []
               hippo:modes: []
               hippo:values: []
             /visitscotland:linkTypes:
-              jcr:primaryType: visitscotland:ExternalLink
-              visitscotland:label: ''
-              visitscotland:link: https://www.visitouterhebrides.co.uk/see-and-do/nature/photography-trail
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 13th January 2032
+              visitscotland:location: Glasgow
+              visitscotland:tags: [august]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: c0e6cfc5-53fa-4a5f-89dd-9b23624d08a4
           /www.visitouterhebrides.co.uk---photography-trail[3]:
             jcr:primaryType: visitscotland:SharedLink
             jcr:mixinTypes: ['mix:referenceable']
@@ -6689,9 +6692,10 @@
             hippo:availability: []
             hippostd:retainable: false
             hippostd:state: draft
+            hippostd:transferable: false
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-07-10T13:34:45.173+01:00
-            hippostdpubwf:lastModificationDate: 2021-06-24T14:58:29.518+01:00
+            hippostdpubwf:lastModificationDate: 2026-11-27T15:38:08.006Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: ddf7cb45-1e57-4157-a0c7-04880361fd14
             hippotranslation:locale: en
@@ -6842,16 +6846,17 @@
           jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
           jcr:uuid: d1bba72c-5315-40df-9372-d03fcf6a0f37
           hippo:name: Pertshire dundee and angus
-          hippo:versionHistory: a745ef26-5e79-44d1-93f9-ccc29a5b7fa3
+          hippo:versionHistory: 0305e87c-97e3-4038-8c83-b50ca67dcc8d
           /pertshire-dundee-and-angus[1]:
             jcr:primaryType: visitscotland:SharedLink
             jcr:mixinTypes: ['mix:referenceable']
             jcr:uuid: 971e8847-7b6b-4856-a959-88977bcac200
             hippo:availability: []
+            hippostd:retainable: false
             hippostd:state: draft
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-12-09T16:35:16.892Z
-            hippostdpubwf:lastModificationDate: 2020-12-09T16:36:59.038Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:19:52.181Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: 5453dcae-33f0-4fcd-9dd6-55232e14d1af
             hippotranslation:locale: en
@@ -6865,18 +6870,19 @@
               hippo:modes: []
               hippo:values: []
             /visitscotland:linkTypes:
-              jcr:primaryType: visitscotland:ExternalDocument
-              visitscotland:category: Things to do
-              visitscotland:link: https://staging.visitscotland.com/ebrochures/en/what-to-see-and-do/perthshireanddundee.pdf
+              jcr:primaryType: visitscotland:ExternalLink
+              visitscotland:label: ''
+              visitscotland:link: https://www.google.com
           /pertshire-dundee-and-angus[2]:
             jcr:primaryType: visitscotland:SharedLink
             jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
             jcr:uuid: 179bd81f-8c84-4952-8835-c26a09724106
             hippo:availability: [preview]
+            hippostd:retainable: false
             hippostd:state: unpublished
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-12-09T16:35:16.892Z
-            hippostdpubwf:lastModificationDate: 2020-12-09T16:36:58.984Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:20:05.035Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: 5453dcae-33f0-4fcd-9dd6-55232e14d1af
             hippotranslation:locale: en
@@ -6890,20 +6896,21 @@
               hippo:modes: []
               hippo:values: []
             /visitscotland:linkTypes:
-              jcr:primaryType: visitscotland:ExternalDocument
-              visitscotland:category: Things to do
-              visitscotland:link: https://staging.visitscotland.com/ebrochures/en/what-to-see-and-do/perthshireanddundee.pdf
+              jcr:primaryType: visitscotland:ExternalLink
+              visitscotland:label: ''
+              visitscotland:link: https://www.google.com
           /pertshire-dundee-and-angus[3]:
             jcr:primaryType: visitscotland:SharedLink
             jcr:mixinTypes: ['mix:referenceable']
             jcr:uuid: 2cedde29-acf9-4804-87d7-20db600eb7f8
             hippo:availability: [live]
+            hippostd:retainable: false
             hippostd:state: published
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-12-09T16:35:16.892Z
-            hippostdpubwf:lastModificationDate: 2020-12-09T16:36:58.984Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:20:05.035Z
             hippostdpubwf:lastModifiedBy: admin
-            hippostdpubwf:publicationDate: 2020-12-09T16:37:37.970Z
+            hippostdpubwf:publicationDate: 2026-12-02T12:20:10.496Z
             hippotranslation:id: 5453dcae-33f0-4fcd-9dd6-55232e14d1af
             hippotranslation:locale: en
             visitscotland:teaser: Things to see in Perthshire Dundee & Angus
@@ -6916,9 +6923,444 @@
               hippo:modes: []
               hippo:values: []
             /visitscotland:linkTypes:
-              jcr:primaryType: visitscotland:ExternalDocument
-              visitscotland:category: Things to do
-              visitscotland:link: https://staging.visitscotland.com/ebrochures/en/what-to-see-and-do/perthshireanddundee.pdf
+              jcr:primaryType: visitscotland:ExternalLink
+              visitscotland:label: ''
+              visitscotland:link: https://www.google.com
+      /events:
+        jcr:primaryType: hippostd:folder
+        jcr:mixinTypes: ['hippo:named', 'hippotranslation:translated', 'mix:versionable']
+        jcr:uuid: dfa6f13f-80f4-4f92-9085-09cd7fab6055
+        hippo:name: Events
+        hippostd:foldertype: [new-translated-folder-shared, new-shared-document]
+        hippotranslation:id: 398c14e0-8873-4535-b357-e77e138ef70c
+        hippotranslation:locale: en
+        /seasonal-events-fringe:
+          jcr:primaryType: hippo:handle
+          jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
+          jcr:uuid: 69235176-9831-4aee-9121-023207fe3b82
+          hippo:name: seasonal events Fringe
+          hippo:versionHistory: 8aa7e049-a36c-47e5-9da7-f36391df10bc
+          /seasonal-events-fringe[1]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: 7b5e5b6a-b56b-447e-827c-56ef4588921d
+            hippo:availability: []
+            hippostd:retainable: false
+            hippostd:state: draft
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:20:40.061Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:20:40.061Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: 394478ad-2f8c-46a2-ac85-30eecbbbe286
+            hippotranslation:locale: en
+            visitscotland:teaser: The Edinburgh Festival Fringe Society has launched
+              a new world-class website for Edinburgh Fringe artists and audiences.
+            visitscotland:title: Edinburgh Festival Fringe
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 8aba559b-049a-47c9-9872-73a2c5aa2d57
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 6 - 30 August 2027
+              visitscotland:location: Edinburgh
+              visitscotland:tags: [august]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:ExternalLink
+                visitscotland:label: ''
+                visitscotland:link: https://www.edfringe.com/
+          /seasonal-events-fringe[2]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
+            jcr:uuid: a1c74390-913c-4e76-87c7-f0d9e02e141b
+            hippo:availability: [preview]
+            hippostd:retainable: false
+            hippostd:state: unpublished
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:20:40.061Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:23:11.087Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: 394478ad-2f8c-46a2-ac85-30eecbbbe286
+            hippotranslation:locale: en
+            visitscotland:teaser: The Edinburgh Festival Fringe Society has launched
+              a new world-class website for Edinburgh Fringe artists and audiences.
+            visitscotland:title: Edinburgh Festival Fringe
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 8aba559b-049a-47c9-9872-73a2c5aa2d57
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 6 - 30 August 2027
+              visitscotland:location: Edinburgh
+              visitscotland:tags: [august]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:ExternalLink
+                visitscotland:label: ''
+                visitscotland:link: https://www.edfringe.com/
+          /seasonal-events-fringe[3]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: 0efb1a31-5f9a-4e1c-b322-818a84c982d3
+            hippo:availability: [live]
+            hippostd:retainable: false
+            hippostd:state: published
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:20:40.061Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:23:11.087Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippostdpubwf:publicationDate: 2026-12-02T12:23:13.468Z
+            hippotranslation:id: 394478ad-2f8c-46a2-ac85-30eecbbbe286
+            hippotranslation:locale: en
+            visitscotland:teaser: The Edinburgh Festival Fringe Society has launched
+              a new world-class website for Edinburgh Fringe artists and audiences.
+            visitscotland:title: Edinburgh Festival Fringe
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 8aba559b-049a-47c9-9872-73a2c5aa2d57
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 6 - 30 August 2027
+              visitscotland:location: Edinburgh
+              visitscotland:tags: [august]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:ExternalLink
+                visitscotland:label: ''
+                visitscotland:link: https://www.edfringe.com/
+        /tour-france:
+          jcr:primaryType: hippo:handle
+          jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
+          jcr:uuid: 219f6b0d-2609-44d2-8495-6cb5523dae39
+          hippo:name: tour france
+          hippo:versionHistory: c2fdf9dd-02f3-4860-b9f0-b428f692ac55
+          /tour-france[1]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: 2d378ad5-becb-4e2d-be73-9c7c787dd732
+            hippo:availability: []
+            hippostd:retainable: false
+            hippostd:state: draft
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:26:04.037Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:35:22.185Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: cf6fe9c4-6324-4127-a80d-c22cc2e45fe6
+            hippotranslation:locale: en
+            visitscotland:teaser: A major moment for Scottish cycling is fast approaching.
+              In 2027, the Tour de France Grand Départ is coming to Scotland.
+            visitscotland:title: Tour de France Grand Départ
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 5b375a60-f027-4300-89f7-32147e2256ec
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 2nd July 2027
+              visitscotland:location: Edinburgh
+              visitscotland:tags: [july]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:ExternalLink
+                visitscotland:label: ''
+                visitscotland:link: https://www.scotland.org/events/tour-de-francegrand-depart
+          /tour-france[2]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
+            jcr:uuid: 6f2ec8de-dbc1-4053-ac8a-d31190d2d77e
+            hippo:availability: [preview]
+            hippostd:retainable: false
+            hippostd:state: unpublished
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:26:04.037Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:35:26.368Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: cf6fe9c4-6324-4127-a80d-c22cc2e45fe6
+            hippotranslation:locale: en
+            visitscotland:teaser: A major moment for Scottish cycling is fast approaching.
+              In 2027, the Tour de France Grand Départ is coming to Scotland.
+            visitscotland:title: Tour de France Grand Départ
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 5b375a60-f027-4300-89f7-32147e2256ec
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 2nd July 2027
+              visitscotland:location: Edinburgh
+              visitscotland:tags: [july]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:ExternalLink
+                visitscotland:label: ''
+                visitscotland:link: https://www.scotland.org/events/tour-de-francegrand-depart
+          /tour-france[3]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: 0335f2f2-e3d2-443a-8dbe-46192392c324
+            hippo:availability: [live]
+            hippostd:retainable: false
+            hippostd:state: published
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:26:04.037Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:35:26.368Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippostdpubwf:publicationDate: 2026-12-02T12:35:28.525Z
+            hippotranslation:id: cf6fe9c4-6324-4127-a80d-c22cc2e45fe6
+            hippotranslation:locale: en
+            visitscotland:teaser: A major moment for Scottish cycling is fast approaching.
+              In 2027, the Tour de France Grand Départ is coming to Scotland.
+            visitscotland:title: Tour de France Grand Départ
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 5b375a60-f027-4300-89f7-32147e2256ec
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 2nd July 2027
+              visitscotland:location: Edinburgh
+              visitscotland:tags: [july]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:ExternalLink
+                visitscotland:label: ''
+                visitscotland:link: https://www.scotland.org/events/tour-de-francegrand-depart
+        /burns-night:
+          jcr:primaryType: hippo:handle
+          jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
+          jcr:uuid: e85dd8e6-a637-4769-be68-2c7c78efb8e6
+          hippo:name: burns night
+          hippo:versionHistory: 07a532aa-1b21-4736-91dd-8f28ec4b07df
+          /burns-night[1]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: c36185f5-6dae-48d1-b6ec-46ace920ca8f
+            hippo:availability: []
+            hippostd:retainable: false
+            hippostd:state: draft
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:27:44.799Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:32:34.088Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: 03435b3c-241c-4361-9aaf-6bcdb8f0acfe
+            hippotranslation:locale: en
+            visitscotland:teaser: Each year, Burns Night takes place on 25 January
+              to celebrate the life and legacy of Scotland’s National Bard, Robert
+              Burns.
+            visitscotland:title: Burns Night
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 4772eda7-856d-44bf-b1f7-9f1344ebb056
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 25th January
+              visitscotland:location: Scotland
+              visitscotland:tags: [january]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: af7bc15d-bc33-4b84-ad01-e77eb5acde61
+          /burns-night[2]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
+            jcr:uuid: 78339b02-9e8a-4851-a498-1229aa7f5139
+            hippo:availability: [preview]
+            hippostd:retainable: false
+            hippostd:state: unpublished
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:27:44.799Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:32:41.875Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: 03435b3c-241c-4361-9aaf-6bcdb8f0acfe
+            hippotranslation:locale: en
+            visitscotland:teaser: Each year, Burns Night takes place on 25 January
+              to celebrate the life and legacy of Scotland’s National Bard, Robert
+              Burns.
+            visitscotland:title: Burns Night
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 4772eda7-856d-44bf-b1f7-9f1344ebb056
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 25th January
+              visitscotland:location: Scotland
+              visitscotland:tags: [january]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: af7bc15d-bc33-4b84-ad01-e77eb5acde61
+          /burns-night[3]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: 3e99c9a6-65bb-4158-adf0-b8cdf27a2b54
+            hippo:availability: [live]
+            hippostd:retainable: false
+            hippostd:state: published
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:27:44.799Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:32:41.875Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippostdpubwf:publicationDate: 2026-12-02T12:32:43.892Z
+            hippotranslation:id: 03435b3c-241c-4361-9aaf-6bcdb8f0acfe
+            hippotranslation:locale: en
+            visitscotland:teaser: Each year, Burns Night takes place on 25 January
+              to celebrate the life and legacy of Scotland’s National Bard, Robert
+              Burns.
+            visitscotland:title: Burns Night
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: 4772eda7-856d-44bf-b1f7-9f1344ebb056
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 25th January
+              visitscotland:location: Scotland
+              visitscotland:tags: [january]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: af7bc15d-bc33-4b84-ad01-e77eb5acde61
+        /tartan-day:
+          jcr:primaryType: hippo:handle
+          jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
+          jcr:uuid: 9095bfa4-5138-43cb-9738-bb476e880f24
+          hippo:name: Tartan day
+          hippo:versionHistory: a52e4a5d-bc31-400b-90f1-6249121dc803
+          /tartan-day[1]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: 09ad507c-82eb-4481-b01b-46f36a83e346
+            hippo:availability: []
+            hippostd:retainable: false
+            hippostd:state: draft
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:29:01.296Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:29:01.297Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: 53aedbeb-d517-41ee-aaee-9c8afbe2c3b3
+            hippotranslation:locale: en
+            visitscotland:teaser: Tartan Day is a chance to celebrate Scotland around
+              the world and strengthen ties between Scotland, the US, and Canada.
+            visitscotland:title: Tartan Day
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: c59864d9-3bbc-44f5-af01-3f3aeca21575
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 6th April
+              visitscotland:location: Scotland
+              visitscotland:tags: [april]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: 7746679b-6821-4a09-9173-664653dad7dd
+          /tartan-day[2]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
+            jcr:uuid: e80a50de-07aa-4ecc-8d9f-81e25da009ce
+            hippo:availability: [preview]
+            hippostd:retainable: false
+            hippostd:state: unpublished
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:29:01.296Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:30:03.619Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippotranslation:id: 53aedbeb-d517-41ee-aaee-9c8afbe2c3b3
+            hippotranslation:locale: en
+            visitscotland:teaser: Tartan Day is a chance to celebrate Scotland around
+              the world and strengthen ties between Scotland, the US, and Canada.
+            visitscotland:title: Tartan Day
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: c59864d9-3bbc-44f5-af01-3f3aeca21575
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 6th April
+              visitscotland:location: Scotland
+              visitscotland:tags: [april]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: 7746679b-6821-4a09-9173-664653dad7dd
+          /tartan-day[3]:
+            jcr:primaryType: visitscotland:SharedLink
+            jcr:mixinTypes: ['mix:referenceable']
+            jcr:uuid: efd9ba80-c397-488f-bf07-dd2e632ea67d
+            hippo:availability: [live]
+            hippostd:retainable: false
+            hippostd:state: published
+            hippostdpubwf:createdBy: admin
+            hippostdpubwf:creationDate: 2026-12-02T12:29:01.296Z
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:30:03.619Z
+            hippostdpubwf:lastModifiedBy: admin
+            hippostdpubwf:publicationDate: 2026-12-02T12:30:05.961Z
+            hippotranslation:id: 53aedbeb-d517-41ee-aaee-9c8afbe2c3b3
+            hippotranslation:locale: en
+            visitscotland:teaser: Tartan Day is a chance to celebrate Scotland around
+              the world and strengthen ties between Scotland, the US, and Canada.
+            visitscotland:title: Tartan Day
+            visitscotland:translation: ''
+            /visitscotland:image:
+              jcr:primaryType: hippogallerypicker:imagelink
+              hippo:docbase: c59864d9-3bbc-44f5-af01-3f3aeca21575
+              hippo:facets: []
+              hippo:modes: []
+              hippo:values: []
+            /visitscotland:linkTypes:
+              jcr:primaryType: visitscotland:SeasonalEventLink
+              visitscotland:dates: 6th April
+              visitscotland:location: Scotland
+              visitscotland:tags: [april]
+              /visitscotland:linkTypes:
+                jcr:primaryType: visitscotland:CMSLink
+                visitscotland:label: ''
+                /visitscotland:link:
+                  jcr:primaryType: hippo:mirror
+                  hippo:docbase: 7746679b-6821-4a09-9173-664653dad7dd
     /video:
       jcr:primaryType: hippostd:folder
       jcr:mixinTypes: ['hippo:named', 'hippotranslation:translated', 'mix:versionable']
@@ -14287,7 +14729,7 @@
           jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
           jcr:uuid: 932f15c1-74d1-47f6-9a3f-f8644e2ae491
           hippo:name: Featured Layout
-          hippo:versionHistory: ed031d73-963c-443c-859e-d7352717d25e
+          hippo:versionHistory: 3588f3a5-7cd5-4265-9eed-49dd68cb5300
           /featured-layout[1]:
             jcr:primaryType: visitscotland:Megalinks
             jcr:mixinTypes: ['mix:referenceable']
@@ -14297,7 +14739,7 @@
             hippostd:state: draft
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-05-21T17:54:15.934+01:00
-            hippostdpubwf:lastModificationDate: 2022-06-16T15:09:16.200+01:00
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:24:00.435Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: 5dc9b699-4821-4c91-b426-7b75aed683e4
             hippotranslation:locale: en
@@ -14316,7 +14758,7 @@
               visitscotland:feature: true
               /visitscotland:links:
                 jcr:primaryType: hippo:mirror
-                hippo:docbase: e16bdb89-c271-46f1-851f-2d2b82d631d4
+                hippo:docbase: 69235176-9831-4aee-9121-023207fe3b82
             /visitscotland:megalinkItems[2]:
               jcr:primaryType: visitscotland:MegalinkItem
               visitscotland:feature: false
@@ -14330,12 +14772,6 @@
                 jcr:primaryType: hippo:mirror
                 hippo:docbase: 17a3588b-6cee-439b-acd8-186ceb2067aa
             /visitscotland:megalinkItems[4]:
-              jcr:primaryType: visitscotland:MegalinkItem
-              visitscotland:feature: false
-              /visitscotland:links:
-                jcr:primaryType: hippo:mirror
-                hippo:docbase: 88deb6dd-d2cd-4d01-85d5-20f756d17dd0
-            /visitscotland:megalinkItems[5]:
               jcr:primaryType: visitscotland:MegalinkItem
               visitscotland:feature: false
               /visitscotland:links:
@@ -14350,7 +14786,7 @@
             hippostd:state: unpublished
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-05-21T17:54:15.934+01:00
-            hippostdpubwf:lastModificationDate: 2022-06-16T15:09:20.867+01:00
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:24:34.473Z
             hippostdpubwf:lastModifiedBy: admin
             hippotranslation:id: 5dc9b699-4821-4c91-b426-7b75aed683e4
             hippotranslation:locale: en
@@ -14369,7 +14805,7 @@
               visitscotland:feature: true
               /visitscotland:links:
                 jcr:primaryType: hippo:mirror
-                hippo:docbase: e16bdb89-c271-46f1-851f-2d2b82d631d4
+                hippo:docbase: 69235176-9831-4aee-9121-023207fe3b82
             /visitscotland:megalinkItems[2]:
               jcr:primaryType: visitscotland:MegalinkItem
               visitscotland:feature: false
@@ -14383,12 +14819,6 @@
                 jcr:primaryType: hippo:mirror
                 hippo:docbase: 17a3588b-6cee-439b-acd8-186ceb2067aa
             /visitscotland:megalinkItems[4]:
-              jcr:primaryType: visitscotland:MegalinkItem
-              visitscotland:feature: false
-              /visitscotland:links:
-                jcr:primaryType: hippo:mirror
-                hippo:docbase: 88deb6dd-d2cd-4d01-85d5-20f756d17dd0
-            /visitscotland:megalinkItems[5]:
               jcr:primaryType: visitscotland:MegalinkItem
               visitscotland:feature: false
               /visitscotland:links:
@@ -14403,9 +14833,9 @@
             hippostd:state: published
             hippostdpubwf:createdBy: admin
             hippostdpubwf:creationDate: 2020-05-21T17:54:15.934+01:00
-            hippostdpubwf:lastModificationDate: 2022-06-16T15:09:20.867+01:00
+            hippostdpubwf:lastModificationDate: 2026-12-02T12:24:34.473Z
             hippostdpubwf:lastModifiedBy: admin
-            hippostdpubwf:publicationDate: 2022-06-16T15:09:24.427+01:00
+            hippostdpubwf:publicationDate: 2026-12-02T12:24:37.451Z
             hippotranslation:id: 5dc9b699-4821-4c91-b426-7b75aed683e4
             hippotranslation:locale: en
             visitscotland:hideTeaser: false
@@ -14423,7 +14853,7 @@
               visitscotland:feature: true
               /visitscotland:links:
                 jcr:primaryType: hippo:mirror
-                hippo:docbase: e16bdb89-c271-46f1-851f-2d2b82d631d4
+                hippo:docbase: 69235176-9831-4aee-9121-023207fe3b82
             /visitscotland:megalinkItems[2]:
               jcr:primaryType: visitscotland:MegalinkItem
               visitscotland:feature: false
@@ -14437,12 +14867,6 @@
                 jcr:primaryType: hippo:mirror
                 hippo:docbase: 17a3588b-6cee-439b-acd8-186ceb2067aa
             /visitscotland:megalinkItems[4]:
-              jcr:primaryType: visitscotland:MegalinkItem
-              visitscotland:feature: false
-              /visitscotland:links:
-                jcr:primaryType: hippo:mirror
-                hippo:docbase: 88deb6dd-d2cd-4d01-85d5-20f756d17dd0
-            /visitscotland:megalinkItems[5]:
               jcr:primaryType: visitscotland:MegalinkItem
               visitscotland:feature: false
               /visitscotland:links:
@@ -59845,7 +60269,7 @@
     jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
     jcr:uuid: 17f57fe1-bd0c-4c54-9bc0-c9e31e74dc10
     hippo:name: Links to itineries
-    hippo:versionHistory: 661115a8-6afc-4aa7-9290-d3bf643c22fd
+    hippo:versionHistory: 377fdcc8-edaa-4ea2-8f4b-ddf27b1e3444
     /links-to-itineries[1]:
       jcr:primaryType: visitscotland:Megalinks
       jcr:mixinTypes: ['mix:referenceable']
@@ -59855,7 +60279,7 @@
       hippostd:state: draft
       hippostdpubwf:createdBy: admin
       hippostdpubwf:creationDate: 2021-05-05T08:35:34.459+01:00
-      hippostdpubwf:lastModificationDate: 2023-05-22T09:11:57.961+01:00
+      hippostdpubwf:lastModificationDate: 2026-12-01T15:05:49.901Z
       hippostdpubwf:lastModifiedBy: admin
       hippotranslation:id: 85dbbd57-b66d-4e36-b9ee-a5473102db82
       hippotranslation:locale: en
@@ -59871,7 +60295,7 @@
         visitscotland:feature: false
         /visitscotland:links:
           jcr:primaryType: hippo:mirror
-          hippo:docbase: a2ca775b-0df5-4e2c-900c-c51c9f2e5d47
+          hippo:docbase: d1bba72c-5315-40df-9372-d03fcf6a0f37
       /visitscotland:megalinkItems[2]:
         jcr:primaryType: visitscotland:MegalinkItem
         visitscotland:feature: true
@@ -59917,7 +60341,7 @@
       hippostd:state: unpublished
       hippostdpubwf:createdBy: admin
       hippostdpubwf:creationDate: 2021-05-05T08:35:34.459+01:00
-      hippostdpubwf:lastModificationDate: 2023-05-22T09:12:21.043+01:00
+      hippostdpubwf:lastModificationDate: 2026-12-01T15:06:25.346Z
       hippostdpubwf:lastModifiedBy: admin
       hippotranslation:id: 85dbbd57-b66d-4e36-b9ee-a5473102db82
       hippotranslation:locale: en
@@ -59933,7 +60357,7 @@
         visitscotland:feature: false
         /visitscotland:links:
           jcr:primaryType: hippo:mirror
-          hippo:docbase: a2ca775b-0df5-4e2c-900c-c51c9f2e5d47
+          hippo:docbase: d1bba72c-5315-40df-9372-d03fcf6a0f37
       /visitscotland:megalinkItems[2]:
         jcr:primaryType: visitscotland:MegalinkItem
         visitscotland:feature: true
@@ -59979,9 +60403,9 @@
       hippostd:state: published
       hippostdpubwf:createdBy: admin
       hippostdpubwf:creationDate: 2021-05-05T08:35:34.459+01:00
-      hippostdpubwf:lastModificationDate: 2023-05-22T09:12:21.043+01:00
+      hippostdpubwf:lastModificationDate: 2026-12-01T15:06:25.346Z
       hippostdpubwf:lastModifiedBy: admin
-      hippostdpubwf:publicationDate: 2023-05-22T09:12:24.835+01:00
+      hippostdpubwf:publicationDate: 2026-12-01T15:06:30.016Z
       hippotranslation:id: 85dbbd57-b66d-4e36-b9ee-a5473102db82
       hippotranslation:locale: en
       visitscotland:layout: Default
@@ -59996,7 +60420,7 @@
         visitscotland:feature: false
         /visitscotland:links:
           jcr:primaryType: hippo:mirror
-          hippo:docbase: a2ca775b-0df5-4e2c-900c-c51c9f2e5d47
+          hippo:docbase: d1bba72c-5315-40df-9372-d03fcf6a0f37
       /visitscotland:megalinkItems[2]:
         jcr:primaryType: visitscotland:MegalinkItem
         visitscotland:feature: true
@@ -60632,9 +61056,10 @@
       hippo:availability: []
       hippostd:retainable: false
       hippostd:state: draft
+      hippostd:transferable: false
       hippostdpubwf:createdBy: admin
       hippostdpubwf:creationDate: 2021-05-25T14:13:14.618+01:00
-      hippostdpubwf:lastModificationDate: 2022-06-16T15:21:51.221+01:00
+      hippostdpubwf:lastModificationDate: 2026-12-02T12:23:30.454Z
       hippostdpubwf:lastModifiedBy: admin
       hippotranslation:id: cbbc6226-475a-4c36-b34c-8767d1b07351
       hippotranslation:locale: en
@@ -61068,3 +61493,160 @@
           jcr:primaryType: visitscotland:ExternalLink
           visitscotland:label: ''
           visitscotland:link: https://www.google.com/maps/@56.5045053,-5.6483568,9z/data=!4m3!11m2!2sAm1reMiHRyuFm49dzeOgog!3e3?entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D
+  /seasonal-events:
+    jcr:primaryType: hippo:handle
+    jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
+    jcr:uuid: 55685ad9-c6a5-4a2f-a14d-06b65cb0833f
+    hippo:name: Seasonal Events
+    hippo:versionHistory: b52b3a0e-1c31-41f9-9bf1-910da4eedf0b
+    /seasonal-events[1]:
+      jcr:primaryType: visitscotland:Megalinks
+      jcr:mixinTypes: ['mix:referenceable']
+      jcr:uuid: 99a60b1f-b477-40c1-9e4a-193d10f1c0e3
+      hippo:availability: []
+      hippostd:retainable: false
+      hippostd:state: draft
+      hippostdpubwf:createdBy: admin
+      hippostdpubwf:creationDate: 2026-12-02T12:31:51.073Z
+      hippostdpubwf:lastModificationDate: 2026-12-02T14:16:32.681Z
+      hippostdpubwf:lastModifiedBy: admin
+      hippotranslation:id: 2cf49f58-fe55-4cc0-8bac-06942e4c4855
+      hippotranslation:locale: en
+      visitscotland:layout: Grid
+      visitscotland:teaserVisible: true
+      visitscotland:title: What's On
+      visitscotland:translation: ''
+      /visitscotland:megalinkItems[1]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 69235176-9831-4aee-9121-023207fe3b82
+      /visitscotland:megalinkItems[2]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: e85dd8e6-a637-4769-be68-2c7c78efb8e6
+      /visitscotland:megalinkItems[3]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 9095bfa4-5138-43cb-9738-bb476e880f24
+      /visitscotland:megalinkItems[4]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 219f6b0d-2609-44d2-8495-6cb5523dae39
+      /visitscotland:introduction:
+        jcr:primaryType: hippostd:html
+        hippostd:content: <p>No matter the time of year, there’s always something
+          going on. When the darker nights arrive, the festival spirit still shines
+          bright with Burns Night, Hogmanay and a range of wonderful winter festivals.</p>
+      /visitscotland:products:
+        jcr:primaryType: visitscotland:ExternalLink
+        visitscotland:label: View all Events
+        visitscotland:link: https://www.visitscotland.com/site-search-results?category=events&page=1
+    /seasonal-events[2]:
+      jcr:primaryType: visitscotland:Megalinks
+      jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
+      jcr:uuid: 63b8c4eb-f799-4ef4-9508-079d4d9ef35f
+      hippo:availability: [preview]
+      hippostd:retainable: false
+      hippostd:state: unpublished
+      hippostdpubwf:createdBy: admin
+      hippostdpubwf:creationDate: 2026-12-02T12:31:51.073Z
+      hippostdpubwf:lastModificationDate: 2026-12-02T14:17:04.039Z
+      hippostdpubwf:lastModifiedBy: admin
+      hippotranslation:id: 2cf49f58-fe55-4cc0-8bac-06942e4c4855
+      hippotranslation:locale: en
+      visitscotland:layout: Grid
+      visitscotland:teaserVisible: true
+      visitscotland:title: What's On
+      visitscotland:translation: ''
+      /visitscotland:megalinkItems[1]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 69235176-9831-4aee-9121-023207fe3b82
+      /visitscotland:megalinkItems[2]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: e85dd8e6-a637-4769-be68-2c7c78efb8e6
+      /visitscotland:megalinkItems[3]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 9095bfa4-5138-43cb-9738-bb476e880f24
+      /visitscotland:megalinkItems[4]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 219f6b0d-2609-44d2-8495-6cb5523dae39
+      /visitscotland:introduction:
+        jcr:primaryType: hippostd:html
+        hippostd:content: <p>No matter the time of year, there’s always something
+          going on. When the darker nights arrive, the festival spirit still shines
+          bright with Burns Night, Hogmanay and a range of wonderful winter festivals.</p>
+      /visitscotland:products:
+        jcr:primaryType: visitscotland:ExternalLink
+        visitscotland:label: View all Events
+        visitscotland:link: https://www.visitscotland.com/site-search-results?category=events&page=1
+    /seasonal-events[3]:
+      jcr:primaryType: visitscotland:Megalinks
+      jcr:mixinTypes: ['mix:referenceable']
+      jcr:uuid: a7533471-fdcc-41c8-9878-9972786c7173
+      hippo:availability: [live]
+      hippostd:retainable: false
+      hippostd:state: published
+      hippostdpubwf:createdBy: admin
+      hippostdpubwf:creationDate: 2026-12-02T12:31:51.073Z
+      hippostdpubwf:lastModificationDate: 2026-12-02T14:17:04.039Z
+      hippostdpubwf:lastModifiedBy: admin
+      hippostdpubwf:publicationDate: 2026-12-02T14:17:05.938Z
+      hippotranslation:id: 2cf49f58-fe55-4cc0-8bac-06942e4c4855
+      hippotranslation:locale: en
+      visitscotland:layout: Grid
+      visitscotland:teaserVisible: true
+      visitscotland:title: What's On
+      visitscotland:translation: ''
+      /visitscotland:megalinkItems[1]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 69235176-9831-4aee-9121-023207fe3b82
+      /visitscotland:megalinkItems[2]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: e85dd8e6-a637-4769-be68-2c7c78efb8e6
+      /visitscotland:megalinkItems[3]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 9095bfa4-5138-43cb-9738-bb476e880f24
+      /visitscotland:megalinkItems[4]:
+        jcr:primaryType: visitscotland:MegalinkItem
+        visitscotland:feature: false
+        /visitscotland:links:
+          jcr:primaryType: hippo:mirror
+          hippo:docbase: 219f6b0d-2609-44d2-8495-6cb5523dae39
+      /visitscotland:introduction:
+        jcr:primaryType: hippostd:html
+        hippostd:content: <p>No matter the time of year, there’s always something
+          going on. When the darker nights arrive, the festival spirit still shines
+          bright with Burns Night, Hogmanay and a range of wonderful winter festivals.</p>
+      /visitscotland:products:
+        jcr:primaryType: visitscotland:ExternalLink
+        visitscotland:label: View all Events
+        visitscotland:link: https://www.visitscotland.com/site-search-results?category=events&page=1
