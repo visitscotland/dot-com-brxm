@@ -12,10 +12,11 @@ public class ApiOnlyFilter implements Filter {
 
     private static final Logger logger = LoggerFactory.getLogger(ApiOnlyFilter.class);
 
-    private static final String[] ALLOW_LIST = new String[]{
+    private static final String[] ALLOW_LIST = {
             "/api/",
             "/icons/",
-            "/binaries/"
+            "/binaries/",
+            "/_" // CMS Internal paths
     };
 
     private static final String RESOURCEAPI = "/resourceapi";
