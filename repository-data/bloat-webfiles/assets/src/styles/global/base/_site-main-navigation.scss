@@ -1,0 +1,392 @@
+$main-nav-link-color: $vs-black-01;
+$main-nav-border-color: $vs-grey-05;
+$main-navigation-small-font-size: vs-font-size(sm);
+$main-navigation-font-size: 22px;
+$drop-down-background: $vs-ptarmigan;
+$second-nav-link-color: $vs-color-brand-primary;
+$second-nav-border-color: $vs-grey-04;
+$third-nav-link-color: $vs-black-01;
+
+.site-header__container nav {
+    height: 100%;
+    text-align: right;
+    width: 100%;
+}
+
+.main-nav-bar {
+    height: 100%;
+    opacity: 1;
+    transition: opacity 250ms;
+
+    &--hide {
+        opacity: 0;
+    }
+
+    ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+
+        &.main-nav__list {
+            display: flex;
+            height: 100%;
+        }
+    }
+
+    &__search-show {
+        background: transparent;
+        border: 0;
+        cursor: pointer;
+        display: none;
+        height: 100%;
+        padding: 0;
+        position: relative;
+        top: 0;
+        right: 0;
+        width: 55px;
+
+        .icon {
+            font-size: vs-font-size(md);
+            color: $vs-color-brand-primary;
+            position: relative;
+            top: 2px;
+        }
+
+        &:focus,
+        &:hover {
+            color: $vs-black-01;
+        }
+
+        @include media-breakpoint-up(xl) {
+            display: block;
+        }
+    }
+
+    &__search-form {
+        visibility: hidden;
+        position: absolute;
+        top: 17px;
+        right: 0;
+        font-size: vs-font-size(md);
+        width: 7em;
+        transition: width 250ms cubic-bezier(0.165, 0.84, 0.44, 1);
+
+        &__row {
+            position: relative;
+
+            &__input {
+                display: block;
+                width: 100%;
+                padding: 0.5em 2.5em 0.5em 1em;
+                border: 1px solid $vs-grey-04;
+                border-radius: 5em;
+
+                &:focus,
+                &:hover {
+                    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+                }
+
+                &::-ms-clear {
+                    display: none;
+                }
+            }
+
+            &__button {
+                // resets
+                background: transparent;
+                border: 0;
+                padding: 0;
+                line-height: 1;
+
+                // styline
+                position: absolute;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                left: auto;
+                margin: auto;
+                width: 3em;
+                height: 2em;
+                color: $vs-grey-03;
+                cursor: pointer;
+
+                .icon {
+                    position: relative;
+                    top: 1px;
+                }
+
+                &:focus,
+                &:hover {
+                    color: $vs-grey-01;
+                }
+            }
+        }
+
+        @include media-breakpoint-up(lg) {
+            &--show {
+                visibility: visible;
+                width: 20em;
+            }
+        }
+    }
+
+    .main-nav {
+        display: inline-block;
+        height: 100%;
+
+        &__item {
+            align-items: center;
+            display: flex;
+            height: 100%;
+            justify-content: center;
+
+            &:last-child {
+                margin-right: 1em;
+            }
+
+            &:hover,
+            &--hover {
+                .icon-nav-arrow-down {
+                    &::after {
+                        bottom: -30px;
+                        left: 50%;
+                        position: absolute;
+                        content: ' ';
+                        width: 0;
+                        height: 0;
+                        border-style: solid;
+                        border-width: 0 10px 10px 10px;
+                        border-color: transparent transparent $drop-down-background transparent;
+                    }
+                }
+            }
+
+            &:hover > .second-nav,
+            &--hover > .second-nav {
+                visibility: visible;
+                animation: nav-bar-transition 0.2s ease-out;
+            }
+        }
+
+        &__link {
+            padding: 0 vs-padding(xs);
+            border-right: 1px solid $main-nav-border-color;
+            color: $main-nav-link-color;
+            position: relative;
+
+            .icon-nav-arrow-down {
+                color: $vs-grey-03;
+                font-size: 10px;
+                padding-left: 5px;
+
+                &::after {
+                    bottom: -25px;
+                    left: 50%;
+                    position: absolute;
+                    content: ' ';
+                    width: 0;
+                    height: 0;
+                }
+            }
+
+            &:focus {
+                box-shadow: none;
+            }
+
+            &:focus-visible {
+                outline: -webkit-focus-ring-color auto 1px;
+            }
+
+            &:hover + .second-nav {
+                visibility: visible;
+                animation: nav-bar-transition 0.2s ease-out;
+            }
+        }
+    }
+
+    .second-nav {
+        font-size: 14px;
+        visibility: hidden;
+        text-align: left;
+        position: absolute;
+        top: 85px;
+        right: 0;
+        z-index: 3;
+        background: $drop-down-background;
+        width: 100%;
+        padding: vs-padding(sm) 0;
+        line-height: 1.2;
+        box-shadow: 0 3px 7px rgba(black, 0.16);
+
+        &__list {
+            display: flex;
+
+            .second-nav__item--promo {
+                margin: -24px -1px;
+                min-height: 334px;
+                min-width: 300px;
+                padding: 0;
+
+                .promo-content {
+                    background-color: vs-colors(es-blue);
+                    background-image: url(../../images/background/es-promo-panel-image.jpg);
+                    background-position: center;
+                    background-size: cover;
+                    height: 100%;
+                    position: relative;
+
+                    &::after {
+                        background-color: lighten(vs-colors(es-blue), 40%);
+                        content: '';
+                        height: 100%;
+                        opacity: 0;
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        transition: opacity 0.3s ease;
+                    }
+
+                    &:hover::after {
+                        opacity: 0.3;
+                    }
+
+                    &__logo {
+                        align-items: center;
+                        background-color: vs-colors(es-blue);
+                        display: flex;
+                        height: 30px;
+                        position: absolute;
+                        top: 10px;
+                        right: 20px;
+                        z-index: 2;
+
+                        .es-bar__logo {
+                            height: 20px;
+                            margin-top: 0;
+                            width: 150px;
+                        }
+                    }
+
+                    &__cta {
+                        align-items: center;
+                        background-color: vs-colors(es-blue);
+                        color: #fff;
+                        display: flex;
+                        height: 50px;
+                        justify-content: space-between;
+                        padding: 0 20px;
+                        position: absolute;
+                        bottom: 0;
+                        left: 0;
+                        width: 100%;
+                        z-index: 2;
+
+                        .cta__text {
+                            font-size: 1rem;
+                            margin-bottom: 0;
+                        }
+
+                        .icon {
+                            margin-top: 3px;
+                        }
+                    }
+                }
+            }
+        }
+
+        &__item {
+            flex-grow: 1;
+            flex-basis: 300px;
+            padding: 0 vs-padding(sm);
+            border-right: 1px solid $second-nav-border-color;
+            display: inline-block;
+            &:last-child {
+                border-right: 0;
+            }
+
+            &.second-nav__primary {
+                border-right: 0;
+                width: 100%;
+
+                .second-nav__link {
+                    width: 100%;
+                    border-bottom: 1px solid $second-nav-border-color;
+                    padding-bottom: vs-padding(xs);
+                }
+            }
+        }
+
+        &__link {
+            color: $second-nav-link-color;
+            display: block;
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: vs-margin(xs);
+
+            &:hover {
+                color: black;
+                text-decoration: underline;
+            }
+        }
+
+        @keyframes nav-bar-transition {
+            0% {
+                opacity: 0;
+                -webkit-transform: translateY(-0%);
+                transform: translateY(-0%);
+            }
+
+            100% {
+                opacity: 1;
+                -webkit-transform: translateY(0);
+                transform: translateY(0);
+            }
+        }
+    }
+
+    .third-nav {
+        &__list {
+            padding: 10px 0;
+        }
+
+        &__item {
+            padding-bottom: 12px;
+        }
+
+        &__link {
+            display: block;
+            color: $third-nav-link-color;
+
+            &:hover {
+                color: $vs-black-01;
+                text-decoration: underline;
+            }
+        }
+    }
+
+    @include media-breakpoint-up(xl) {
+        .main-nav__link {
+            font-size: $main-navigation-small-font-size;
+        }
+    }
+
+    @include media-breakpoint-up(xxl) {
+        top: 25px;
+
+        .main-nav {
+            &__link {
+                font-size: $main-navigation-font-size;
+                padding: 0 vs-padding(xs);
+            }
+        }
+    }
+
+    @include media-breakpoint-down(lg) {
+        .main-nav {
+            .second-nav {
+                right: -20px;
+            }
+        }
+    }
+}

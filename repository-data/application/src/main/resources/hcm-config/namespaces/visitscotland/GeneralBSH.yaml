@@ -166,7 +166,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: ''
           /seoDescription:
             jcr:primaryType: frontend:plugin
             caption: Meta Description
@@ -176,7 +175,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: ''
           /title:
             jcr:primaryType: frontend:plugin
             caption: Heading
@@ -186,7 +184,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: ''
           /teaser:
             jcr:primaryType: frontend:plugin
             caption: Page Summary
@@ -196,7 +193,6 @@ definitions:
             wicket.id: ${cluster.id}.left.item
             /cluster.options:
               jcr:primaryType: frontend:pluginconfig
-              maxlength: ''
           /introduction:
             jcr:primaryType: frontend:plugin
             caption: Introduction

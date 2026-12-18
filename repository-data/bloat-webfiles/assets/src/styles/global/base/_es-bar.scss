@@ -1,0 +1,11 @@
+.es-bar {
+    background-color: vs-colors(es-blue);
+    padding: 14px vs-padding(lg);
+
+    &__logo {
+        fill: white;
+        width: 160px;
+        height: 24px;
+        margin-top: -4px;
+    }
+}

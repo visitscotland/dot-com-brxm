@@ -1,0 +1,6 @@
+.site-base {
+    padding: 2rem 0;
+    background: lighten(vs-colors(black), 12%);
+
+    @extend %invert-color;
+}

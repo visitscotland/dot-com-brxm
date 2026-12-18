@@ -1,0 +1,31 @@
+.content-form {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    flex-wrap: wrap;
+
+    @include media-breakpoint-up(lg) {
+        flex-direction: row;
+        font-size: 1.25rem;
+    }
+
+    &__image {
+        width: 100%;
+        max-width: 70%;
+        flex: 0 1 45%;
+
+        @include media-breakpoint-up(xl) {
+            max-width: unset;
+        }
+    }
+
+    &__form {
+        width: 100%;
+        flex: 0 1 45%;
+    }
+
+    p a {
+        text-decoration: underline;
+    }
+}

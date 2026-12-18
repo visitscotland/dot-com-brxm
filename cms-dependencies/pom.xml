@@ -89,7 +89,7 @@
       <groupId>io.micrometer</groupId>
       <artifactId>micrometer-registry-prometheus</artifactId>
       <!-- Note: on versions lower than 15.3.0, use version 1.5.5 -->
-      <version>1.9.7</version>
+      <version>${micrometer.version}</version>
     </dependency>
     <dependency>
       <!-- This dependecy has been included for compatibility between BloomReach CMS and Spring actuators
@@ -98,7 +98,7 @@
       <groupId>io.micrometer</groupId>
       <artifactId>micrometer-registry-jmx</artifactId>
       <!-- Note: on versions lower than 15.3.0, use version 1.5.5 -->
-      <version>1.9.7</version>
+      <version>${micrometer.version}</version>
       <exclusions>
         <exclusion>
           <groupId>org.slf4j</groupId>
@@ -119,5 +119,17 @@
       <groupId>org.onehippo.cms7</groupId>
       <artifactId>hippo-plugin-taxonomy-addon-repository</artifactId>
     </dependency>
+
+    <!-- Bloat eForms dependencies -->
+    <dependency>
+      <groupId>com.onehippo.cms7</groupId>
+      <artifactId>hippo-addon-eforms-repository</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.onehippo.cms7</groupId>
+      <artifactId>hippo-addon-eforms-cms</artifactId>
+    </dependency>
+    <!-- End of Bloat eForms dependencies -->
+
   </dependencies>
 </project>

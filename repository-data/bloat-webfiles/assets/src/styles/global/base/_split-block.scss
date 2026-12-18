@@ -1,0 +1,37 @@
+.split-block {
+    @include media-breakpoint-up(md) {
+        font-size: 1.25rem;
+    }
+
+    a.button {
+        font-size: 1rem;
+    }
+
+    &__first-column {
+        padding-bottom: 1.5rem;
+
+        @include media-breakpoint-up(lg) {
+            padding-right: 4rem;
+            padding-bottom: 0;
+        }
+    }
+
+    &__image {
+        width: 100%;
+    }
+
+    &--reverse {
+        .row {
+            flex-direction: row-reverse;
+        }
+
+        .split-block__first-column {
+            padding-top: 1.5rem;
+
+            @include media-breakpoint-up(lg) {
+                padding-left: 4rem;
+                padding-top: 0;
+            }
+        }
+    }
+}

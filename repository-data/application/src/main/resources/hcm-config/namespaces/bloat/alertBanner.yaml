@@ -1,0 +1,197 @@
+definitions:
+  config:
+    /hippo:namespaces/bloat/alertBanner:
+      jcr:primaryType: hipposysedit:templatetype
+      jcr:mixinTypes: ['editor:editable', 'mix:referenceable']
+      jcr:uuid: a4e1709f-5ec8-4d67-af59-8b70e09e4121
+      /hipposysedit:nodetype:
+        jcr:primaryType: hippo:handle
+        jcr:mixinTypes: ['mix:referenceable']
+        jcr:uuid: 071fc36d-2b56-4460-9e76-c18d7e3cd9a4
+        /hipposysedit:nodetype:
+          jcr:primaryType: hipposysedit:nodetype
+          jcr:mixinTypes: ['mix:referenceable', 'hipposysedit:remodel']
+          jcr:uuid: 64ddb213-242f-436f-a849-e2319b028d98
+          hipposysedit:node: true
+          hipposysedit:supertype: ['bloat:basedocument', 'hippostd:relaxed', 'hippotranslation:translated']
+          hipposysedit:uri: http://www.onehippo.org/bloat/nt/1.0
+          /bannerText:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:bannerText
+            hipposysedit:primary: false
+            hipposysedit:type: Text
+            hipposysedit:validators: [required]
+          /buttonText:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonText
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /buttonLink:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonLink
+            hipposysedit:primary: false
+            hipposysedit:type: hippo:mirror
+          /buttonAriaLabel:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonAriaLabel
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /siteWideBanner:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:siteWideBanner
+            hipposysedit:primary: false
+            hipposysedit:type: Boolean
+          /backgroundColor:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:backgroundColor
+            hipposysedit:primary: false
+            hipposysedit:type: StaticDropdown
+          /anchorId:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:anchorId
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /externalLink:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:externalLink
+            hipposysedit:primary: false
+            hipposysedit:type: String
+      /hipposysedit:prototypes:
+        jcr:primaryType: hipposysedit:prototypeset
+        /hipposysedit:prototype:
+          jcr:primaryType: bloat:alertBanner
+          hippostd:holder: holder
+          hippostd:state: draft
+          hippostdpubwf:createdBy: ''
+          hippostdpubwf:lastModifiedBy: ''
+          hippotranslation:id: document-type-locale-id
+          hippotranslation:locale: document-type-locale
+          jcr:mixinTypes: ['mix:referenceable']
+          bloat:buttonText: ''
+          bloat:bannerText: ''
+          jcr:uuid: 7749e04d-e260-49fd-846d-cee721b54e73
+          hippostdpubwf:lastModificationDate: 2020-07-21T12:17:48.212+01:00
+          hippostdpubwf:creationDate: 2020-07-21T12:17:48.212+01:00
+          bloat:buttonAriaLabel: ''
+          bloat:siteWideBanner: false
+          bloat:anchorId: ''
+          bloat:externalLink: ''
+          /bloat:buttonLink:
+            jcr:primaryType: hippo:mirror
+            hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+      /editor:templates:
+        jcr:primaryType: editor:templateset
+        /_default_:
+          jcr:primaryType: frontend:plugincluster
+          frontend:properties: [mode]
+          frontend:references: [wicket.model, model.compareTo, engine, validator.id]
+          frontend:services: [wicket.id, validator.id]
+          documentation.link: https://visitscotland.atlassian.net/l/cp/BvEg4V1y
+          documentation.link.text: Editing Guide
+          /root:
+            jcr:primaryType: frontend:plugin
+            item: ${cluster.id}.field
+            plugin.class: org.hippoecm.frontend.service.render.ListViewPlugin
+          /anchorId:
+            jcr:primaryType: frontend:plugin
+            caption: Anchor ID
+            field: anchorId
+            hint: This is used for anchor links to this content item. The id must
+              be lowercase with no spaces.
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /bannerText:
+            jcr:primaryType: frontend:plugin
+            caption: Banner text
+            field: bannerText
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonText:
+            jcr:primaryType: frontend:plugin
+            caption: Button text
+            field: buttonText
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            hint: Limited to 20 characters. REQUIRED for the button to appear within
+              the banner.
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonAriaLabel:
+            jcr:primaryType: frontend:plugin
+            caption: Button aria label
+            field: buttonAriaLabel
+            hint: Used for accessibility to give more context for the button. This
+              will be read out by the screen reader instead of the button text. E.g.
+              Visit our Coronavirus advice pages. REQUIRED for the button to appear
+              within the banner.
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonLink:
+            jcr:primaryType: frontend:plugin
+            caption: Button link
+            field: buttonLink
+            hint: To link to a landing page, select the page's metadata content item.
+              REQUIRED for the button to appear within the banner.
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /externalLink:
+            jcr:primaryType: frontend:plugin
+            caption: External link
+            field: externalLink
+            hint: ''
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /siteWideBanner:
+            jcr:primaryType: frontend:plugin
+            caption: Site wide banner?
+            field: siteWideBanner
+            hint: This MUST only be ticked if this content item is within the "Alert
+              banner" folder at the route of the site.
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /backgroundColor:
+            jcr:primaryType: frontend:plugin
+            caption: Background colour
+            field: backgroundColor
+            hint: The defaults to VS pink
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              selectable.options: pink=Pink (default),black=Black

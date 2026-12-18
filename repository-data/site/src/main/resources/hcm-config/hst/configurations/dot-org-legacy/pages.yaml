@@ -1,0 +1,4 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:pages:
+      jcr:primaryType: hst:pages

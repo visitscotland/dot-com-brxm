@@ -1,0 +1,4 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:sitemenus/main/News:
+  jcr:primaryType: hst:sitemenuitem
+  hst:referencesitemapitem: news
+  hst:repobased: false

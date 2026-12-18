@@ -35,6 +35,21 @@
                 <entry key="bsh-training-topics" value="/content/documents/administration/options/business-support-hub/topics---training-events"/>
                 <entry key="bsh-obs-features" value="/content/documents/administration/options/comparison-tool/obs-features"/>
                 <entry key="bsh-obs-groups" value="/content/documents/administration/options/comparison-tool/obs-group-categories"/>
+
+                <!-- DOT-ORG Mappings -->
+                <!-- These dot-org mappings should be renamed -->
+                <entry key="newsListCategories" value="/content/documents/administration/options/news-list-categories"/>
+                <entry key="cardSizes" value="/content/documents/dot-org/configuration/cardsizes"/>
+                <entry key="businessTypes" value="/content/documents/dot-org/configuration/businesstypes"/>
+                <entry key="newsCategories" value="/content/documents/dot-org/configuration/newscategories"/>
+                <entry key="eventTopics" value="/content/documents/dot-org/configuration/eventtopics"/>
+                <entry key="eventType" value="/content/documents/dot-org/configuration/eventtype"/>
+                <entry key="locations" value="/content/documents/dot-org/configuration/locations"/>
+                <entry key="fundingProgramme" value="/content/documents/dot-org/configuration/fundingprogramme"/>
+                <entry key="regions" value="/content/documents/dot-org/configuration/regions"/>
+                <entry key="ttLocations" value="/content/documents/administration/options/travel-trade---locations"/>
+                <entry key="ttSuitability" value="/content/documents/administration/options/travel-trade---suitability"/>
+                <entry key="ttThemes" value="/content/documents/administration/options/travel-trade---themes"/>
             </map>
         </constructor-arg>
     </bean>

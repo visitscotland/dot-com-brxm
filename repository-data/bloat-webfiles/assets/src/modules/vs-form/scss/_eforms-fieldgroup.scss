@@ -1,0 +1,58 @@
+.eforms-radiogroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.eforms-fieldgroup {
+    margin-bottom: $grid-gutter-width;
+    padding: $grid-gutter-width;
+    border: 1px solid $vs-bluebell;
+    border-radius: $border-radius;
+    position: relative;
+
+    legend {
+        padding: 0 0.5em;
+    }
+
+    .eforms-field--error {
+        margin-bottom: 2rem;
+    }
+
+    &[name='group_print'] {
+        padding: 0;
+        border: 0;
+        margin: 0;
+
+        .eforms-fieldgroupname,
+        .error-icon {
+            display: none;
+        }
+
+        .form-row {
+            margin-right: -12px;
+            margin-left: -12px;
+
+            > .col,
+            > [class*='col-'] {
+                padding-right: 12px;
+                padding-left: 12px;
+            }
+
+            .form-group {
+                margin: 2rem 0 2.6rem;
+            }
+
+            .form-control {
+                background: none;
+                border: 0;
+                padding: 0.375rem 0;
+                border-bottom: 1px solid vs-colors(gray-mid);
+
+                &:focus {
+                    box-shadow: none;
+                }
+            }
+        }
+    }
+}

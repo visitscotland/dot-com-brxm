@@ -1,0 +1,185 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:sitemenus/main/Research and insights:
+  .meta:order-before: News
+  jcr:primaryType: hst:sitemenuitem
+  hst:referencesitemapitem: research-insights
+  hst:repobased: false
+  /About our visitors:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: research-insights/about-our-visitors
+    hst:repobased: false
+    /Accommodation types visitors use in Scotland:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/accommodation-types
+      hst:repobased: false
+    /How visitors travel to and around Scotland:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/how-visitors-travel-to-scotland
+      hst:repobased: false
+    /International visitors:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/international
+      hst:repobased: false
+    /Planning and booking insights:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/planning-booking-behaviours
+      hst:repobased: false
+    /Scotland Visitor Survey:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/visitor-survey
+      hst:repobased: false
+    /Types of visitors:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/types
+      hst:repobased: false
+    /Visitors from the UK:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/uk
+      hst:repobased: false
+    /Visitor interests and activities:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/interests-activities
+      hst:repobased: false
+    /Why people choose Scotland:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-visitors/why-people-choose-scotland
+      hst:repobased: false
+  /About our industry:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: research-insights/about-our-industry
+    hst:repobased: false
+    /Accommodation performance:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/accommodation
+      hst:repobased: false
+    /Cruise tourism:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/cruise-tourism-insights
+      hst:repobased: false
+    /Events industry reports:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/events-industry-reports
+      hst:repobased: false
+    /Impact of coronavirus (COVID-19):
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/covid-19-impact
+      hst:repobased: false
+    /Scotland Outlook 2030 tracker:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/scotland-outlook-2030-tracker
+      hst:repobased: false
+    /Scottish tourism observatory:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/scottish-tourism-observatory
+      hst:repobased: false
+    /Tourism employment in Scotland:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/tourism-employment
+      hst:repobased: false
+    /Visitor attraction performance:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/about-our-industry/visitor-attractions
+      hst:repobased: false
+  /Scotland_x0027_s regions:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: research-insights/regions
+    hst:repobased: false
+    /Aberdeen, Aberdeenshire and Moray Speyside:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/aberdeen-aberdeenshire
+      hst:repobased: false
+    /Argyll and the Isles:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/argyll-isles
+      hst:repobased: false
+    /Ayrshire and Arran:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/ayrshire-arran
+      hst:repobased: false
+    /Dumfries and Galloway:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/dumfries-galloway
+      hst:repobased: false
+    /Dundee and Angus:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/dundee-angus
+      hst:repobased: false
+    /Edinburgh and the Lothians:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/edinburgh-lothians
+      hst:repobased: false
+    /Fife:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/fife
+      hst:repobased: false
+    /Glasgow and the Clyde Valley:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/glasgow-clyde-valley
+      hst:repobased: false
+    /Highlands:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/highlands
+      hst:repobased: false
+    /Orkney:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/orkney
+      hst:repobased: false
+    /Outer Hebrides:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/outer-hebrides
+      hst:repobased: false
+    /Perthshire:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/perthshire
+      hst:repobased: false
+    /Scottish Borders:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/scottish-borders
+      hst:repobased: false
+    /Shetland:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/shetland
+      hst:repobased: false
+    /Stirling and Forth Valley:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/stirling-forth-valley
+      hst:repobased: false
+    /Scotland_x0027_s national parks:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/regions/national-parks
+      hst:repobased: false
+  /Responsible tourism insights:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: research-insights/responsible-tourism
+    hst:repobased: false
+    /Accessible and inclusive tourism insights:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/responsible-tourism/accessible
+      hst:repobased: false
+    /Tourism and events industry research:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/responsible-tourism/industry-research
+      hst:repobased: false
+    /Visitor and community insights:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/responsible-tourism/visitor-community-research
+      hst:repobased: false
+  /Scottish tourism trends:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: research-insights/trends
+    hst:repobased: false
+    /Travel trends for Scotland:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/trends/trends-for-tomorrow
+      hst:repobased: false
+  /Latest research:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: research-insights/latest-research
+    hst:repobased: false
+    /Scotland_x0027_s visitor economy research:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/latest-research/visitor-economy
+      hst:repobased: false
+    /Tourism performance:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: research-insights/latest-research/tourism-performance
+      hst:repobased: false

@@ -7,6 +7,7 @@
     <artifactId>dot-com-brxm-site</artifactId>
     <version>3.15.2-SNAPSHOT</version>
   </parent>
+
   <artifactId>dot-com-brxm-webapp</artifactId>
   <packaging>war</packaging>
   <name>www.visitscotland.com CMS Pages Site Webapp</name>
@@ -20,19 +21,30 @@
     </dependency>
     <dependency>
       <groupId>com.visitscotland</groupId>
-      <artifactId>dot-com-brxm-repository-data-webfiles</artifactId>
-      <version>${project.version}</version>
-    </dependency>
-    <dependency>
-      <groupId>com.visitscotland</groupId>
       <artifactId>dot-com-brxm-components</artifactId>
-      <version>3.15.2-SNAPSHOT</version>
+      <version>${project.version}</version>
     </dependency>
     <dependency>
       <groupId>org.onehippo.cms7.hst.toolkit-resources.addon</groupId>
       <artifactId>hst-addon-hcm-site</artifactId>
-      <version>${hippo.hst.version}</version>
     </dependency>
+
+    <!-- Bloat dependencies -->
+    <dependency>
+      <groupId>com.visitscotland</groupId>
+      <artifactId>bloat-repository-data-webfiles</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>com.onehippo.cms7</groupId>
+      <artifactId>hippo-addon-eforms-hst</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.onehippo.cms7</groupId>
+      <artifactId>hippo-addon-eforms-hcm-site</artifactId>
+    </dependency>
+    <!-- End of Bloat dependencies -->
+
   </dependencies>
 
   <build>
@@ -53,7 +65,7 @@
     <plugins>
       <plugin>
         <groupId>org.codehaus.cargo</groupId>
-        <artifactId>cargo-maven2-plugin</artifactId>
+        <artifactId>cargo-maven3-plugin</artifactId>
         <configuration>
           <configuration>
             <type>runtime</type>

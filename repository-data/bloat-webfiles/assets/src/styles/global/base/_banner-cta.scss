@@ -1,0 +1,125 @@
+/**
+ * Banner CTA template
+ */
+
+.banner-cta {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3rem 0;
+
+    @include media-breakpoint-up(lg) {
+        flex-direction: row;
+        padding: 4rem 0;
+    }
+
+    &--white {
+        background-color: vs-colors(white);
+    }
+
+    &--silver {
+        background-color: vs-colors(gray-xxlight);
+    }
+
+    &--es-blue {
+        background-color: vs-colors(es-blue);
+    }
+
+    &--image-right {
+        flex-direction: column-reverse;
+
+        @include media-breakpoint-up(lg) {
+            flex-direction: row-reverse;
+        }
+    }
+
+    &__image {
+        align-items: center;
+        display: flex;
+        height: 200px;
+        justify-content: center;
+        margin: vs-margin(sm);
+        width: 300px;
+
+        @include media-breakpoint-up(lg) {
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        // Flexbox is shrinking svg images on chrome (ORG3-895).
+        img[src*='.svg'] {
+            width: 100%;
+        }
+    }
+
+    &__text {
+        margin: vs-margin(sm);
+        max-width: 25rem;
+    }
+
+    &__title,
+    &__subheading,
+    &__content {
+        margin-right: vs-margin(sm);
+        margin-bottom: vs-margin(sm);
+        margin-left: vs-margin(sm);
+
+        @include media-breakpoint-up(lg) {
+            margin-right: 0;
+            margin-left: 0;
+        }
+
+        .banner-cta--es-blue & {
+            color: vs-colors(white);
+            max-width: none;
+        }
+    }
+
+    &__title {
+        line-height: 1;
+        font-size: vs-font-size(xxl);
+        max-width: 25rem;
+
+        @extend .mb-2;
+    }
+
+    &__subheading {
+        font-size: vs-font-size(md);
+        font-weight: 600;
+        max-width: 25rem;
+
+        @extend .mb-2;
+    }
+
+    &__content {
+        color: $vs-black-01;
+        max-width: 25rem;
+    }
+
+    &__button {
+        margin: vs-margin(sm) 5% 0 25px;
+        min-width: 40%;
+
+        @include media-breakpoint-up(lg) {
+            margin-left: 0;
+        }
+
+        .banner-cta--es-blue & {
+            background-color: transparent;
+            border-color: vs-colors(white);
+            color: vs-colors(white);
+
+            &:focus,
+            &:hover {
+                background-color: vs-colors(white);
+                border-color: vs-colors(white);
+                color: vs-colors(es-blue);
+            }
+        }
+    }
+
+    @media print {
+        display: none;
+    }
+}

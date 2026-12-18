@@ -1,0 +1,142 @@
+definitions:
+  config:
+    /hippo:namespaces/bloat/stepByStepCompound:
+      jcr:primaryType: hipposysedit:templatetype
+      jcr:mixinTypes: ['editor:editable', 'mix:referenceable']
+      jcr:uuid: 7e9fe0f0-e7fb-4102-a9aa-00dd4882ca9f
+      /hipposysedit:nodetype:
+        jcr:primaryType: hippo:handle
+        jcr:mixinTypes: ['mix:referenceable']
+        jcr:uuid: 3f5ff5a4-8e05-4ec8-9a63-fd385bc22a86
+        /hipposysedit:nodetype:
+          jcr:primaryType: hipposysedit:nodetype
+          jcr:mixinTypes: ['mix:referenceable', 'hipposysedit:remodel']
+          jcr:uuid: de6105a4-aada-48cb-a70f-e07517284a43
+          hipposysedit:node: true
+          hipposysedit:supertype: ['hippo:compound', 'hippostd:relaxed']
+          hipposysedit:uri: http://www.onehippo.org/bloat/nt/1.0
+          /stepTitle:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:stepTitle
+            hipposysedit:primary: false
+            hipposysedit:type: String
+            hipposysedit:validators: [required]
+          /description:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:description
+            hipposysedit:primary: false
+            hipposysedit:type: hippostd:html
+            hipposysedit:validators: [required]
+          /download:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:download
+            hipposysedit:primary: false
+            hipposysedit:type: hippo:mirror
+          /ctaButtonCompound:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:ctaButtonCompound
+            hipposysedit:primary: false
+            hipposysedit:type: bloat:ctaButtonCompound
+          /mediaBlock:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:multiple: true
+            hipposysedit:ordered: true
+            hipposysedit:path: bloat:mediaBlock
+            hipposysedit:type: hippo:compound
+            hipposysedit:validators: [contentblocks-validator]
+      /hipposysedit:prototypes:
+        jcr:primaryType: hipposysedit:prototypeset
+        /hipposysedit:prototype:
+          jcr:primaryType: bloat:stepByStepCompound
+          bloat:stepTitle: ''
+          /bloat:description:
+            jcr:primaryType: hippostd:html
+            hippostd:content: ''
+          /bloat:download:
+            jcr:primaryType: hippo:mirror
+            hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+          /bloat:ctaButtonCompound:
+            jcr:primaryType: bloat:ctaButtonCompound
+            bloat:ctaButtonAriaLabel: ''
+            bloat:ctaButtonExternalLink: ''
+            bloat:ctaButtonText: ''
+            /bloat:ctaButtonInternalLink:
+              jcr:primaryType: hippo:mirror
+              hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+      /editor:templates:
+        jcr:primaryType: editor:templateset
+        /_default_:
+          jcr:primaryType: frontend:plugincluster
+          frontend:properties: [mode]
+          frontend:references: [wicket.model, model.compareTo, engine, validator.id]
+          frontend:services: [wicket.id, validator.id]
+          /root:
+            jcr:primaryType: frontend:plugin
+            item: ${cluster.id}.field
+            plugin.class: org.hippoecm.frontend.service.render.ListViewPlugin
+          /stepTitle:
+            jcr:primaryType: frontend:plugin
+            caption: Step Title
+            field: stepTitle
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              compoundNamesMaxLength: '75'
+          /description:
+            jcr:primaryType: frontend:plugin
+            caption: Description
+            field: description
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              ckeditor.config.overlayed.json: '{toolbarGroups: [{ name: ''styles''
+                },{ name: ''basicstyles'' }, { name: ''list'' }, { name: ''links''
+                },{name:''insert''}] , removeButtons: ''Underline,Italic,Subscript,Superscript,Strike,Anchor,Unlink,PickImage,Youtube,Table''}'
+              ckeditor.config.appended.json: '{extraPlugins: ''removeTargetBlank''
+                }'
+          /download:
+            jcr:primaryType: frontend:plugin
+            caption: Download
+            field: download
+            hint: ''
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              nodetypes: ['bloat:download']
+          /ctaButtonCompound:
+            jcr:primaryType: frontend:plugin
+            caption: ctaButtonCompound
+            field: ctaButtonCompound
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /mediaBlock:
+            jcr:primaryType: frontend:plugin
+            caption: Media
+            compoundList: bloat:Image,bloat:Video
+            contentPickerType: links
+            field: mediaBlock
+            plugin.class: org.onehippo.forge.contentblocks.ContentBlocksFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              maxitems: 1

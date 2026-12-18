@@ -1,0 +1,58 @@
+.funding-programme {
+    &__title {
+        font-size: vs-font-size(xl);
+
+        @include media-breakpoint-up(md) {
+            font-size: vs-font-size(xxl);
+        }
+    }
+
+    &__text {
+        font-size: vs-font-size(xs);
+
+        @include media-breakpoint-up(md) {
+            font-size: vs-font-size(md);
+        }
+    }
+
+    &__contact {
+        &__text {
+            margin-bottom: 3rem;
+        }
+
+        &.gray {
+            background-color: vs-colors(gray-xxlight);
+        }
+
+        &.white {
+            background-color: vs-colors(white);
+        }
+    }
+
+    &__details {
+        .cards {
+            @include media-breakpoint-up(sm) {
+                display: block;
+            }
+
+            @include media-breakpoint-up(md) {
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+            .card__static__content__deadline {
+                .closed-for-apps {
+                    font-size: 2rem;
+                    line-height: 1;
+                    color: vs-colors(gray-light);
+                }
+            }
+        }
+    }
+
+    &__apply {
+        .link-to-apply__text {
+            color: vs-colors(purple);
+        }
+    }
+}

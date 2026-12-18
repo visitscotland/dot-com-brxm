@@ -1,0 +1,5 @@
+group: 
+  name: bloat
+  after: hippo-cms
+project: bloat
+module: bloat-repository-data-webfiles

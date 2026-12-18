@@ -1,0 +1,74 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:workspace:
+      jcr:primaryType: hst:workspace
+      /hst:containers:
+        jcr:primaryType: hst:containercomponentfolder
+        /base:
+          jcr:primaryType: hst:containercomponentfolder
+          /top:
+            .meta:residual-child-node-category: content
+            jcr:primaryType: hst:containercomponent
+            hippo:identifier: 2480dd84-44dc-4ff5-aeaa-043f6d510901
+            hst:label: Top
+            hst:lastmodified: 2018-03-20T08:58:03.145Z
+            hst:xtype: hst.vbox
+          /footer:
+            .meta:residual-child-node-category: content
+            jcr:primaryType: hst:containercomponent
+            hippo:identifier: bab92e3b-48e3-482b-81d5-36425752cd33
+            hst:label: Footer
+            hst:lastmodified: 2022-11-25T11:28:22.955+01:00
+            hst:xtype: hst.vbox
+        /homepage:
+          jcr:primaryType: hst:containercomponentfolder
+          /main:
+            .meta:residual-child-node-category: content
+            jcr:primaryType: hst:containercomponent
+            hippo:identifier: 15c01498-35c8-4728-86d7-150db915cc12
+            hst:label: Home Page Main
+            hst:lastmodified: 2023-11-22T16:23:44.449+01:00
+            hst:xtype: hst.vbox
+          /banner:
+            .meta:residual-child-node-category: content
+            jcr:primaryType: hst:containercomponent
+            hippo:identifier: 9d586ef6-3b70-45bd-9da6-e57b7630b161
+            hst:label: Banner
+            hst:lastmodified: 2023-10-19T13:58:46.441+02:00
+            hst:xtype: hst.vbox
+        /pagenotfound:
+          jcr:primaryType: hst:containercomponentfolder
+          /main:
+            .meta:residual-child-node-category: content
+            jcr:primaryType: hst:containercomponent
+            hippo:identifier: 8123f6ed-9cd1-4e24-afb9-7f1a9cf6e428
+            hst:label: Page-Not-Found Main
+            hst:lastmodified: 2022-11-25T13:09:47.046+01:00
+            hst:xtype: hst.vbox
+        /contactslist:
+          jcr:primaryType: hst:containercomponentfolder
+          /main:
+            .meta:residual-child-node-category: content
+            jcr:primaryType: hst:containercomponent
+            hippo:identifier: 1c46515d-f656-469c-a309-42675d307a85
+            hst:label: Contacts List Main
+            hst:lastmodified: 2018-02-12T09:22:08.203Z
+            hst:xtype: hst.vbox
+        /standardarticlelist:
+          jcr:primaryType: hst:containercomponentfolder
+          /main:
+            .meta:residual-child-node-category: content
+            jcr:primaryType: hst:containercomponent
+            hippo:identifier: 591fda97-6659-4c9e-9ff8-503c8c454242
+            hst:label: Standard Article List
+            hst:xtype: hst.vbox
+      /hst:sitemenus:
+        jcr:primaryType: hst:sitemenus
+        /footermenu:
+          .meta:residual-child-node-category: content
+          jcr:primaryType: hst:sitemenu
+          hst:lastmodified: 2025-03-25T12:48:47.234+01:00
+        /main:
+          .meta:residual-child-node-category: content
+          jcr:primaryType: hst:sitemenu
+          hst:lastmodified: 2026-11-17T16:27:46.711+01:00

@@ -1,0 +1,169 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:sitemenus/main/What we do:
+  .meta:order-before: Research and insights
+  jcr:primaryType: hst:sitemenuitem
+  hst:referencesitemapitem: what-we-do
+  hst:repobased: false
+  /Our key focus areas:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: what-we-do/focus-areas
+    hst:repobased: false
+    /Business and experience development:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/focus-areas/business-experience-development
+      hst:repobased: false
+    /Market development:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/focus-areas/market-development
+      hst:repobased: false
+    /Organisation development:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/focus-areas/organisation-development
+      hst:repobased: false
+    /Place and destination development:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/focus-areas/place-development
+      hst:repobased: false
+  /Our latest activity:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: what-we-do/activity
+    hst:repobased: false
+    /Business events:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/activity/business-events
+      hst:repobased: false
+    /Celebrating our awards:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/activity/awards
+      hst:repobased: false
+    /Helping visitors discover Scotland online:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/activity/helping-visitors-discover-scotland
+      hst:repobased: false
+    /Marketing partnerships:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/activity/marketing-partnerships
+      hst:repobased: false
+    /Our current marketing activity:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/activity/current-campaign
+      hst:repobased: false
+    /Our owned channels:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/activity/owned-channels
+      hst:repobased: false
+  /Our plans:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: what-we-do/plans
+    hst:repobased: false
+    /Gaelic language plan:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/plans/gaelic-language
+      hst:repobased: false
+    /Our corporate plan:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/plans/corporate
+      hst:repobased: false
+    /Our destination climate action plan:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/plans/destination-climate-action
+      hst:repobased: false
+    /Our global tourism marketing plan:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/plans/marketing
+      hst:repobased: false
+  /Our past activity:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: what-we-do/past-activity
+    hst:repobased: false
+    /Our response to COVID-19:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/past-activity/covid-19
+      hst:repobased: false
+    /Previous campaigns:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/past-activity/previous-campaigns
+      hst:repobased: false
+    /Quality Assurance:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/past-activity/quality-assurance
+      hst:repobased: false
+    /Scotland_x0027_s Themed Years:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/past-activity/themed-years
+      hst:repobased: false
+    /Visitor information:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/past-activity/visitor-information
+      hst:repobased: false
+    /Visitor Levy Expert Group:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/groups/visitor-levy-expert
+      hst:repobased: false
+  /Our policies:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: what-we-do/policies
+    hst:repobased: false
+    /Our environmental sustainability policy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/policies/sustainability
+      hst:repobased: false
+    /Our equality strategy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/policies/equality-strategy
+      hst:repobased: false
+    /Our fair work first policy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/policies/fair-work
+      hst:repobased: false
+    /Our freedom of information policy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/policies/freedom-of-information
+      hst:repobased: false
+    /Our procurement policy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/policies/procurement
+      hst:repobased: false
+  /Our reports:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: what-we-do/reports
+    hst:repobased: false
+    /Our annual report:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/reports/annual
+      hst:repobased: false
+    /Our disclosures:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/reports/disclosures
+      hst:repobased: false
+    /Our sustainability reports:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/reports/sustainability
+      hst:repobased: false
+  /Privacy centre:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: what-we-do/privacy-centre
+    hst:repobased: false
+    /Contact our data protection and legal team:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/privacy-centre/contact-us
+      hst:repobased: false
+    /Data protection laws and rights:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/privacy-centre/data-protection-laws-rights
+      hst:repobased: false
+    /Our data protection policies:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/privacy-centre/policies
+      hst:repobased: false
+    /Our data sharing agreement:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/privacy-centre/data-sharing-agreement
+      hst:repobased: false
+    /Privacy notices:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/privacy-centre/notices
+      hst:repobased: false
+    /Privacy statement:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: what-we-do/privacy-centre/statement
+      hst:repobased: false

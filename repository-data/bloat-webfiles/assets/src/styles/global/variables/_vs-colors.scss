@@ -1,0 +1,80 @@
+$vs-bramble: #a8308c;
+$vs-bluebell: #afafd5;
+$vs-thistle: #5c2489;
+$vs-saltire: #1f49d6;
+$vs-snow: #ffffff;
+$vs-cuillin: #e71845;
+$vs-gorse: #ffe45c;
+$vs-glencoe: #04c852;
+$vs-harr: #a4f4f2;
+$vs-buchaille: #ffd400;
+$vs-cranachan: #ff476f;
+$vs-dunnock: #37e6e3;
+$vs-etive: #72a7fe;
+$vs-heather: #23014a;
+$vs-foxglove: #fbb1ea;
+$vs-irnBru: #feaf48;
+$vs-kelp: #73fcaa;
+$vs-lavender: #535396;
+$vs-limestone: #fff1ad;
+$vs-lochness: #122b80;
+$vs-oatcake: #feca85;
+$vs-ptarmigan: #f0eff4;
+$vs-salmon: #f9b3c2;
+$vs-tolsta: #19c8c5;
+$vs-unicorn: #f551bc;
+
+$vs-whisky: #f18701;
+$vs-black-01: #200f2e;
+$vs-black-02: #271438;
+$vs-black-03: #484063;
+
+$vs-grey-01: #5d5478;
+$vs-grey-02: #756d94;
+$vs-grey-03: #9f9ab8;
+$vs-grey-04: #c3bfd6;
+$vs-grey-05: #dedbe6;
+
+$vs-color-border-tertiary: $vs-bramble;
+$vs-color-text-tertiary: $vs-bramble;
+$vs-color-background-inverse: $vs-snow;
+
+// speculative primitive (?) tokens
+$vs-tint-20: $vs-snow;
+
+// speculative semantic tokens
+$vs-color-brand-primary: $vs-thistle;
+$vs-interaction-color: $vs-saltire;
+$vs-interaction-hover-color: $vs-lochness;
+$vs-error: #d0163e;
+
+$vs-colors: (
+    black: #1d1d1b,
+    blue: #3082b4,
+    gray-dark: #39393b,
+    gray-mid: #595959,
+    gray-light: #707070,
+    gray-lighter: #a3a3a3,
+    gray-xlight: #e5e5e5,
+    gray-xxlight: $vs-ptarmigan,
+    pink: #af006e,
+    pink-dark: #660041,
+    purple: #700e57,
+    dark-purple: #4c093c,
+    yellow: #fcca1b,
+    silver: #f5f6fa,
+    white: #fff,
+    // dark-red: #ac010d,
+    dark-red: #d0163e,
+    green: #65af1f,
+    es-blue: #0068b1,
+);
+
+// SASS function
+@function vs-colors($key) {
+    @if map-has-key($vs-colors, $key) {
+        @return map-get($vs-colors, $key);
+    }
+
+    @error '"#{$key}" was not found.';
+}

@@ -1,0 +1,8 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:containers/homepage/banner/banner:
+  jcr:primaryType: hst:containeritemcomponent
+  hst:componentclassname: org.onehippo.cms7.essentials.components.EssentialsBannerComponent
+  hst:iconpath: images/essentials/catalog-component-icons/banner.png
+  hst:label: Banner
+  hst:parameternames: [document, org.hippoecm.hst.core.component.template]
+  hst:parametervalues: [home-page/content-items/bannersplitblock-header, 'webfile:/freemarker/hstdefault/essentials-banner/essentials-banner-splitblock.ftl']
+  hst:template: essentials-banner

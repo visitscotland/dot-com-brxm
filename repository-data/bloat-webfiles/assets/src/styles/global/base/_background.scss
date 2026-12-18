@@ -1,0 +1,50 @@
+.background-tartan {
+    background: transparent url(../../images/background/tartan-light.jpg) repeat 50% 50%;
+
+    .button--tag {
+        background: vs-colors(white);
+
+        &:focus,
+        &:hover {
+            background: vs-colors(gray-xxlight);
+        }
+    }
+}
+
+.background-gray {
+    background-color: $vs-ptarmigan;
+}
+
+/**
+ * Automatically change background based on nth-child of <main> element.
+ */
+
+// Landing pages
+main > div > div {
+    &:nth-child(even) > .background-auto {
+        background-color: vs-colors(gray-xxlight);
+    }
+
+    &:nth-child(odd) > .background-auto {
+        background-color: vs-colors(white);
+    }
+}
+
+// Page content blocks (e.g. standard article)
+.background-auto-wrapper {
+    .background-auto:nth-child(even) {
+        background-color: vs-colors(gray-xxlight);
+
+        .card-item {
+            background-color: vs-colors(white);
+        }
+    }
+
+    .background-auto:nth-child(odd) {
+        background-color: vs-colors(white);
+
+        .card-item {
+            background-color: vs-colors(gray-xxlight);
+        }
+    }
+}

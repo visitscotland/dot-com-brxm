@@ -1,0 +1,82 @@
+// Fallback for iframe content blocked by OneTrust.
+
+.wrapper-video,
+.stackla-widget,
+.ugc {
+    .iframe-fallback,
+    &__fallback {
+        align-items: center;
+        background-color: vs-colors(gray-xlight);
+        background-image: url(../../images/background/blocked-cookie-fallback-background.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        color: vs-colors(white);
+        flex-direction: column;
+        justify-content: center;
+
+        .icon {
+            font-size: vs-font-size(xxl);
+
+            @media print {
+                display: none;
+            }
+        }
+
+        @include media-breakpoint-up(md) {
+            font-size: vs-font-size(md);
+
+            .icon {
+                font-size: vs-font-size(xxxxl);
+            }
+        }
+
+        &__message {
+            p {
+                margin-bottom: 0;
+            }
+
+            a {
+                cursor: pointer;
+                text-decoration: underline;
+            }
+
+            /* stylelint-disable selector-max-id */
+            #ot-sdk-btn.ot-sdk-show-settings {
+                background-color: transparent;
+                color: vs-colors(white);
+                text-decoration: underline;
+
+                &:focus,
+                &:hover {
+                    color: vs-colors(gray-xlight);
+                    outline: 5px auto -webkit-focus-ring-color;
+                }
+            }
+
+            /* stylelint-enable selector-max-id */
+            @media print {
+                display: none;
+            }
+        }
+    }
+}
+
+.wrapper-video {
+    .iframe-fallback {
+        border: 0;
+        height: 100%;
+        display: flex;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+    }
+}
+
+.ugc .iframe-fallback {
+    display: flex;
+    height: 255px;
+    padding: 2rem;
+}

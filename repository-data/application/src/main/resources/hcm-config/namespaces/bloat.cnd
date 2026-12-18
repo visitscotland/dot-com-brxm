@@ -1,0 +1,202 @@
+<'bloat'='http://www.onehippo.org/bloat/nt/1.0'>
+<'hippo'='http://www.onehippo.org/jcr/hippo/nt/2.0.4'>
+<'hippostd'='http://www.onehippo.org/jcr/hippostd/nt/2.0'>
+<'hippostdpubwf'='http://www.onehippo.org/jcr/hippostdpubwf/nt/1.0'>
+<'hippotranslation'='http://www.onehippo.org/jcr/hippotranslation/nt/1.0'>
+<'hippogallery'='http://www.onehippo.org/jcr/hippogallery/nt/2.0'>
+<'relateddocs'='http://forge.onehippo.org/relateddocs/nt/1.1'>
+
+[bloat:Article] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:basedocument] > hippo:document, hippostd:publishableSummary, hippostdpubwf:document
+  orderable
+
+[bloat:bannerdocument] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:BannerSplitblock] > bloat:bannerdocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:CardItem] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:CardList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:Contact] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:ContactList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:ContentForm] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:DevDocument] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:EventsList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:FundingList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:Image] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:Include] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:IndustryEventsList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:NewsList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:Page] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:Quote] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:TravelTradeEvent] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:UGC] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:Video] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:accordionGroup] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:accordionItem] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:alertBanner] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:anchorLinkList] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:articleSecondColumnCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:bannerModalDocument] > bloat:bannerdocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:chart] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:chartCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:contentList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:contentListCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:ctaButtonCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:deadline] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:download] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:eventScotlandEvent] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:eventsList] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:eventsdocument] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:externalLinkCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:externalLinks] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:fundingProgramme] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:galleryDocument] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:introduction] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:keyBenefits] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:keyBenefitsCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:keyStatistics] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:keyStatisticsCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:metadata] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:navigationCardCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:navigationGrid] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:newsdocument] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:newsletter] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:primary] > hippogallery:imageset, hippogallery:relaxed
+
+[bloat:simpleContent] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:splitBlock] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:standardarticle] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated, relateddocs:relatabledocs
+  orderable
+
+[bloat:stepByStep] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:stepByStepCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:thankYouPage] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:timeline] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:timelineDecade] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:timelineEntry] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:timelineEntryCompound] > hippo:compound, hippostd:relaxed
+  orderable
+
+[bloat:twoColumnArticle] > bloat:standardarticle, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:videoDocument] > bloat:basedocument, hippostd:relaxed, hippotranslation:translated
+  orderable
+
+[bloat:videoLink] > hippo:compound, hippostd:relaxed
+  orderable
+

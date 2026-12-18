@@ -1,0 +1,52 @@
+table {
+    border: 1px solid vs-colors(gray-xlight);
+    margin: 1rem 0;
+    width: 100% !important;
+
+    thead {
+        tr {
+            th {
+                padding: 0.8rem 1.2rem;
+                color: vs-colors(black);
+                border: 1px solid vs-colors(gray-xlight);
+            }
+        }
+    }
+
+    tbody {
+        tr {
+            &:first-child {
+                td:not(td.disabled) {
+                    padding: 1.2rem;
+                    color: vs-colors(pink);
+                    vertical-align: middle;
+                    font-weight: 600;
+                }
+            }
+
+            td {
+                height: 70px;
+                padding: 0.8rem 1.2rem;
+                color: vs-colors(black);
+                border: 1px solid vs-colors(gray-xlight);
+                vertical-align: top;
+
+                p {
+                    font-size: 1rem;
+                }
+            }
+        }
+    }
+}
+
+.xdsoft_datetimepicker table tbody tr:first-child td:not(td.disabled) {
+    padding: 0;
+}
+
+#ot-sdk-cookie-policy {
+    table {
+        max-width: 100%;
+        overflow-x: scroll;
+        display: block;
+    }
+}

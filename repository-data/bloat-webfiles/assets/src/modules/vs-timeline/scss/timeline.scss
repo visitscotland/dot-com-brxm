@@ -1,0 +1,395 @@
+@import '../../../styles/global/variables/vs-colors';
+
+@import '../../../../../node_modules/bootstrap/scss/functions';
+
+@import '../../../../../node_modules/bootstrap/scss/variables';
+
+@import '../../../../../node_modules/bootstrap/scss/mixins';
+
+@import '../../../../../node_modules/bootstrap/scss/modal';
+
+.ios-device {
+    .vs-timeline {
+        &__section {
+            .banner {
+                background-attachment: scroll;
+            }
+        }
+    }
+}
+
+.timeline-article {
+    position: relative;
+
+    .vs-timeline {
+        &__wrapper {
+            position: relative;
+        }
+
+        &__nav {
+            box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.2);
+            position: sticky;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+
+            ul {
+                display: inline-flex;
+                justify-content: space-between;
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+                text-align: center;
+                width: 100%;
+            }
+
+            li {
+                width: 100%;
+            }
+
+            a {
+                background-color: vs-colors(purple);
+                color: vs-colors(white);
+                display: block;
+                font-size: 1.125rem;
+                line-height: 60px;
+                text-decoration: none;
+                transition: background-color 0.4s;
+                width: 100%;
+
+                @include media-breakpoint-down(sm) {
+                    font-size: 1rem;
+                }
+
+                @include media-breakpoint-down(xs) {
+                    font-size: 0.9rem;
+                    line-height: 50px;
+                }
+
+                &:hover,
+                &.current {
+                    background-color: vs-colors(pink);
+                    color: vs-colors(white);
+                }
+            }
+        }
+
+        &__list-item-heading {
+            color: vs-colors(purple);
+            font-family:
+                'evelethclean-regular',
+                -apple-system,
+                BlinkMacSystemFont,
+                Segoe UI,
+                Roboto,
+                Helvetica Neue,
+                Arial,
+                sans-serif;
+            font-size: 2.4rem;
+            margin: 20px 0;
+            position: relative;
+            width: 100%;
+
+            &::before {
+                background-color: vs-colors(white);
+                border: 4px solid vs-colors(pink);
+                border-radius: 50%;
+                content: '';
+                height: 20px;
+                position: absolute;
+                top: 16px;
+                left: -36px;
+                width: 20px;
+                z-index: 10;
+            }
+
+            &--col-1 {
+                @include media-breakpoint-up(md) {
+                    &::before {
+                        right: -30px;
+                    }
+                }
+            }
+        }
+
+        &__decade-heading {
+            h2 {
+                color: vs-colors(white);
+                font-family:
+                    'evelethclean-regular',
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    Segoe UI,
+                    Roboto,
+                    Helvetica Neue,
+                    Arial,
+                    sans-serif;
+                font-size: 3rem;
+
+                @include media-breakpoint-up(md) {
+                    font-size: 5rem;
+                }
+            }
+        }
+
+        &__media-wrapper {
+            width: 100%;
+        }
+
+        &__image-responsive {
+            margin: 10px 0;
+            max-height: 500px;
+            overflow: hidden;
+            width: 100%;
+
+            @include media-breakpoint-up(md) {
+                margin: 5.8rem 0 10px;
+            }
+
+            @include media-breakpoint-down(md) {
+                .font-size-xxs.mt-2 {
+                    font-size: 0.8rem;
+                    margin-top: 0.25rem !important;
+                }
+            }
+
+            iframe {
+                width: 100%;
+            }
+
+            img {
+                height: auto;
+                width: 100%;
+            }
+
+            figure {
+                margin: 0;
+            }
+        }
+
+        &__content-list {
+            list-style-type: none;
+            margin: 0 0 10px 0;
+            padding: 0;
+
+            @include media-breakpoint-up(md) {
+                margin: 0;
+            }
+        }
+
+        &__section {
+            overflow: hidden;
+
+            &:first-of-type {
+                padding-top: 0;
+            }
+
+            .banner {
+                background-attachment: fixed;
+                background-color: vs-colors(purple);
+                position: relative;
+                text-align: center;
+
+                @supports (-ms-ime-align: auto) {
+                    background-attachment: scroll;
+                }
+
+                @media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+                    // IE10 and IE11
+                    background-attachment: scroll;
+                }
+
+                .vs-timeline__decade-heading {
+                    padding: 50px 0;
+
+                    @include media-breakpoint-up(md) {
+                        padding: 200px 0;
+                    }
+
+                    &::after {
+                        background-color: vs-colors(purple);
+                        content: '';
+                        display: block;
+                        height: 100%;
+                        opacity: 0.8;
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        z-index: -1;
+                    }
+                }
+            }
+        }
+
+        &__content-list-item {
+            @include media-breakpoint-up(md) {
+                &:first-of-type {
+                    .container > .row > .col-md-6 {
+                        padding: 6rem 1.6rem 3rem;
+                    }
+                }
+
+                &:last-of-type {
+                    .container > .row > .col-md-6 {
+                        padding: 3rem 1.6rem 6rem;
+                    }
+                }
+            }
+
+            .container > .row {
+                @include media-breakpoint-down(sm) {
+                    > .col-md-6 {
+                        &:nth-of-type(even) {
+                            padding: 0.8rem 1.6rem 1.6rem;
+                        }
+
+                        &:nth-of-type(odd) {
+                            padding: 1.6rem 1.6rem 0.8rem;
+                        }
+                    }
+                }
+
+                > .col-md-6 {
+                    border-left: 1px solid vs-colors(gray-xlight);
+                    margin-left: 20px;
+                    padding: 3rem 1.6rem 3rem;
+                }
+            }
+
+            ul,
+            ol {
+                margin-bottom: 20px;
+                padding: 0 20px;
+            }
+
+            ul {
+                list-style-type: disc;
+            }
+
+            table {
+                background-color: transparent;
+                margin-bottom: 1rem;
+            }
+
+            .vs-timeline__list-item-body {
+                width: 100%;
+            }
+
+            &:nth-of-type(even) {
+                background: #fbfbfb;
+
+                ul,
+                ol {
+                    list-style-position: inside;
+                    padding: 0;
+                }
+
+                .container > .row {
+                    @include media-breakpoint-up(md) {
+                        > .col-md-6 {
+                            margin-left: 0;
+
+                            &:nth-of-type(even) {
+                                border-right: 0;
+                                border-left: 1px solid vs-colors(gray-xlight);
+                            }
+
+                            &:nth-of-type(odd) {
+                                border-left: 0;
+                                text-align: left;
+
+                                .vs-timeline__list-item-heading {
+                                    margin-left: auto;
+                                    text-align: right;
+
+                                    &::before {
+                                        right: -36px;
+                                        left: auto;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    @include media-breakpoint-up(lg) {
+                        > .col-md-6 {
+                            &:nth-of-type(even) {
+                                padding-right: 6rem;
+                            }
+
+                            &:nth-of-type(odd) {
+                                padding-left: 6rem;
+                            }
+                        }
+                    }
+
+                    @include media-breakpoint-up(xl) {
+                        > .col-md-6 {
+                            &:nth-of-type(even) {
+                                padding-right: 10rem;
+                            }
+
+                            &:nth-of-type(odd) {
+                                padding-left: 10rem;
+                            }
+                        }
+                    }
+                }
+            }
+
+            &:nth-of-type(odd) .container > .row {
+                @include media-breakpoint-up(md) {
+                    flex-direction: row-reverse;
+
+                    > .col-md-6 {
+                        margin-left: 0;
+
+                        &:nth-of-type(even) {
+                            border-left: 0;
+                        }
+
+                        &:nth-of-type(odd) {
+                            border-right: 0;
+                            border-left: 1px solid vs-colors(gray-xlight);
+                            text-align: left;
+
+                            .vs-timeline__list-item-heading {
+                                margin-right: auto;
+
+                                &::before {
+                                    right: auto;
+                                    left: -36px;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                @include media-breakpoint-up(lg) {
+                    > .col-md-6 {
+                        &:nth-of-type(even) {
+                            padding-left: 6rem;
+                        }
+
+                        &:nth-of-type(odd) {
+                            padding-right: 6rem;
+                        }
+                    }
+                }
+
+                @include media-breakpoint-up(xl) {
+                    > .col-md-6 {
+                        &:nth-of-type(even) {
+                            padding-left: 10rem;
+                        }
+
+                        &:nth-of-type(odd) {
+                            padding-right: 10rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

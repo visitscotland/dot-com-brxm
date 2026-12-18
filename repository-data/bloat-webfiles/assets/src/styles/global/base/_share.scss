@@ -1,0 +1,64 @@
+/**
+ * Page Share Links
+ */
+
+.share {
+    background-color: $vs-grey-05;
+    border-top: 1px solid $vs-grey-05;
+    color: $vs-black-01;
+
+    &__list {
+        align-items: center;
+        display: flex;
+        font-weight: $font-weight-bold;
+        justify-content: flex-end;
+        list-style: none;
+        margin: 0;
+        padding: 0.3rem;
+        color: $vs-thistle;
+
+        &__link,
+        &__text {
+            display: inline-block;
+            margin: 0.25rem 0 0.25rem 0.75rem;
+        }
+
+        &__text {
+            margin-right: 1rem;
+        }
+
+        &__link {
+            a {
+                border: 1px solid $vs-thistle;
+                color: $vs-thistle;
+                font-size: 1rem;
+
+                &:hover {
+                    background: $vs-thistle;
+                    color: $vs-snow;
+                    border-color: transparent;
+                }
+
+                &.email {
+                    padding: 0.2rem 0.45rem 0.06rem 0.45rem;
+                }
+
+                &.twitter {
+                    padding: 0.2rem 0.45rem 0.06rem 0.45rem;
+                }
+
+                &.facebook {
+                    padding: 0.2rem 0.65rem 0.06rem 0.65rem;
+                }
+
+                &.linkedin {
+                    padding: 0.13em 0.5em;
+                }
+            }
+        }
+    }
+
+    @media print {
+        display: none;
+    }
+}

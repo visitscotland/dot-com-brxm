@@ -1,0 +1,400 @@
+definitions:
+  config:
+    /hippo:namespaces/bloat/bannerdocument:
+      jcr:primaryType: hipposysedit:templatetype
+      jcr:mixinTypes: ['editor:editable', 'mix:referenceable']
+      jcr:uuid: fbd65acc-1bec-429e-ab55-1cc90b5a4cc2
+      /hipposysedit:nodetype:
+        jcr:primaryType: hippo:handle
+        jcr:mixinTypes: ['mix:referenceable']
+        jcr:uuid: 5c2be7e6-0e21-47e5-a264-84f1071df442
+        /hipposysedit:nodetype:
+          jcr:primaryType: hipposysedit:nodetype
+          jcr:mixinTypes: ['hipposysedit:remodel', 'mix:referenceable']
+          jcr:uuid: 1821ea22-7e47-448a-af09-e1391bf70b99
+          hipposysedit:node: true
+          hipposysedit:supertype: ['bloat:basedocument', 'hippostd:relaxed', 'hippotranslation:translated']
+          hipposysedit:uri: http://www.onehippo.org/bloat/nt/1.0
+          /title:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:title
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /content:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:content
+            hipposysedit:primary: false
+            hipposysedit:type: hippostd:html
+          /image:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:image
+            hipposysedit:primary: false
+            hipposysedit:type: hippogallerypicker:imagelink
+          /subheading:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:subheading
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /buttonprimarytext:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonprimarytext
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /buttonprimarylink:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonprimarylink
+            hipposysedit:primary: false
+            hipposysedit:type: hippo:mirror
+          /buttonprimarylinkexternal:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonprimarylinkexternal
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /buttonsecondarytext:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonsecondarytext
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /buttonsecondarylink:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonsecondarylink
+            hipposysedit:primary: false
+            hipposysedit:type: hippo:mirror
+          /buttonsecondarylinkexternal:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonsecondarylinkexternal
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /theme:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:theme
+            hipposysedit:primary: false
+            hipposysedit:type: StaticDropdown
+          /alignimage:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:alignimage
+            hipposysedit:primary: false
+            hipposysedit:type: StaticDropdown
+          /buttonPrimaryAriaLabel:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonPrimaryAriaLabel
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /buttonSecondaryAriaLabel:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonSecondaryAriaLabel
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /imageType:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:imageType
+            hipposysedit:primary: false
+            hipposysedit:type: selection:BooleanRadioGroup
+          /buttonPrimaryStyle:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonPrimaryStyle
+            hipposysedit:primary: false
+            hipposysedit:type: StaticDropdown
+          /buttonSecondaryStyle:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:buttonSecondaryStyle
+            hipposysedit:primary: false
+            hipposysedit:type: StaticDropdown
+          /anchorId:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:anchorId
+            hipposysedit:primary: false
+            hipposysedit:type: String
+      /hipposysedit:prototypes:
+        jcr:primaryType: hipposysedit:prototypeset
+        /hipposysedit:prototype:
+          jcr:primaryType: bloat:bannerdocument
+          jcr:mixinTypes: ['mix:referenceable']
+          jcr:uuid: 817b5292-0634-4ebf-b24c-72fe6013b1ff
+          bloat:title: ''
+          hippo:related___pathreference: []
+          hippostd:holder: holder
+          hippostd:state: draft
+          hippostdpubwf:createdBy: ''
+          hippostdpubwf:creationDate: 2014-03-20T16:49:00+01:00
+          hippostdpubwf:lastModificationDate: 2014-03-20T16:49:00+01:00
+          hippostdpubwf:lastModifiedBy: ''
+          hippotranslation:id: document-type-locale-id
+          hippotranslation:locale: document-type-locale
+          bloat:subheading: ''
+          bloat:buttonsecondarylinkexternal: ''
+          bloat:buttonsecondarytext: ''
+          bloat:buttonprimarytext: ''
+          bloat:buttonprimarylinkexternal: ''
+          bloat:buttonPrimaryAriaLabel: ''
+          bloat:buttonSecondaryAriaLabel: ''
+          bloat:imageType: false
+          bloat:anchorId: ''
+          /bloat:content:
+            jcr:primaryType: hippostd:html
+            hippostd:content: ''
+          /bloat:image:
+            jcr:primaryType: hippogallerypicker:imagelink
+            hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+            hippo:facets: []
+            hippo:modes: []
+            hippo:values: []
+          /bloat:buttonprimarylink:
+            jcr:primaryType: hippo:mirror
+            hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+          /bloat:buttonsecondarylink:
+            jcr:primaryType: hippo:mirror
+            hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+      /editor:templates:
+        jcr:primaryType: editor:templateset
+        /_default_:
+          jcr:primaryType: frontend:plugincluster
+          frontend:properties: [mode]
+          frontend:references: [wicket.model, model.compareTo, engine, validator.id]
+          frontend:services: [wicket.id, validator.id]
+          type: bloat:bannerdocument
+          /root:
+            jcr:primaryType: frontend:plugin
+            extension.left: ${cluster.id}.left
+            extension.right: ${cluster.id}.right
+            plugin.class: org.hippoecm.frontend.editor.layout.TwoColumn
+            wicket.extensions: [extension.left, extension.right]
+          /left:
+            jcr:primaryType: frontend:plugin
+            item: ${cluster.id}.left.item
+            plugin.class: org.hippoecm.frontend.service.render.ListViewPlugin
+            wicket.id: ${cluster.id}.left
+          /right:
+            jcr:primaryType: frontend:plugin
+            item: ${cluster.id}.right.item
+            plugin.class: org.hippoecm.frontend.service.render.ListViewPlugin
+            wicket.id: ${cluster.id}.right
+          /anchorId:
+            jcr:primaryType: frontend:plugin
+            caption: Anchor ID
+            field: anchorId
+            hint: ''
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /title:
+            jcr:primaryType: frontend:plugin
+            field: title
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            caption: ''
+            hint: No more than 55 characters can be entered.
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              compoundNamesMaxLength: '55'
+          /subheading:
+            jcr:primaryType: frontend:plugin
+            caption: Sub Heading
+            field: subheading
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            hint: No more than 90 characters can be entered.
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              compoundNamesMaxLength: '90'
+          /image:
+            jcr:primaryType: frontend:plugin
+            field: image
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonprimarytext:
+            jcr:primaryType: frontend:plugin
+            caption: Button Primary Text
+            field: buttonprimarytext
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            hint: No more than 44 characters can be entered.
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              compoundNamesMaxLength: '44'
+          /buttonPrimaryStyle:
+            jcr:primaryType: frontend:plugin
+            caption: Button Primary Style
+            field: buttonPrimaryStyle
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              selectable.options: Primary,Secondary
+          /buttonPrimaryAriaLabel:
+            jcr:primaryType: frontend:plugin
+            caption: Button primary aria label
+            field: buttonPrimaryAriaLabel
+            hint: Used for accessibility to give more context for the button. This
+              will be read out by the screen reader instead of the button text. E.g.
+              Subscribe to our newsletter
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonprimarylink:
+            jcr:primaryType: frontend:plugin
+            caption: Button Primary Link
+            field: buttonprimarylink
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonprimarylinkexternal:
+            jcr:primaryType: frontend:plugin
+            caption: Button Primary Link External
+            field: buttonprimarylinkexternal
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonsecondarytext:
+            jcr:primaryType: frontend:plugin
+            caption: Button Secondary Text
+            field: buttonsecondarytext
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            hint: No more than 44 characters can be entered
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              compoundNamesMaxLength: '44'
+          /imageType:
+            jcr:primaryType: frontend:plugin
+            caption: Image type
+            field: imageType
+            hint: Informative images will use the images description to set the alt
+              text attribute. Decorative images will not have alt text.
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              source: /content/documents/dot-org/configuration/imagetype
+          /alignimage:
+            jcr:primaryType: frontend:plugin
+            caption: Align Image
+            field: alignimage
+            hint: ''
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              selectable.options: left=Left,right=Right
+          /buttonSecondaryStyle:
+            jcr:primaryType: frontend:plugin
+            caption: Button Secondary Style
+            field: buttonSecondaryStyle
+            hint: ''
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              selectable.options: Primary,Secondary
+          /buttonSecondaryAriaLabel:
+            jcr:primaryType: frontend:plugin
+            caption: Button secondary aria label
+            field: buttonSecondaryAriaLabel
+            hint: Used for accessibility to give more context for the button. This
+              will be read out by the screen reader instead of the button text. E.g.
+              Find out more about our newsletter
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /content:
+            jcr:primaryType: frontend:plugin
+            field: content
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            hint: No more than 170 characters can be entered.
+            caption: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              ckeditor.config.appended.json: '{ extraPlugins: ''responsivetables,
+                removeTargetBlank'' }'
+              ckeditor.config.overlayed.json: '{extraPlugins: ''responsivetables'',extraAllowedContent:
+                {div: {classes: ''table-responsive''}} }'
+          /buttonsecondarylink:
+            jcr:primaryType: frontend:plugin
+            caption: Button Secondary Link
+            field: buttonsecondarylink
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /buttonsecondarylinkexternal:
+            jcr:primaryType: frontend:plugin
+            caption: Button Secondary Link External
+            field: buttonsecondarylinkexternal
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.right.item
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /theme:
+            jcr:primaryType: frontend:plugin
+            caption: Theme
+            field: theme
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.left.item
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              selectable.options: white=White,silver=Silver,es-blue=Blue

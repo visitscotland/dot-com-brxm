@@ -84,8 +84,8 @@ if (!env.VS_BRC_API_STACK_NAME) { env.VS_BRC_API_STACK_NAME = "visitscotland" }
 if (!env.VS_BRC_ENV) { env.VS_BRC_ENV = "demo" }
 if (!env.VS_BRC_API_STACK_NAME) { env.VS_BRC_API_STACK_NAME = "visitscotland" }
 if (!env.VS_BRC_STACK_API_VERSION) { env.VS_BRC_STACK_API_VERSION = "v3" }
-if (!env.VS_DOCKER_IMAGE_NAME) { env.VS_DOCKER_IMAGE_NAME = "vs/vs-brxm15:node18" }
-if (!env.VS_DOCKER_BUILDER_IMAGE_NAME) { env.VS_DOCKER_BUILDER_IMAGE_NAME = "vs/vs-brxm15-builder:node18" }
+if (!env.VS_DOCKER_IMAGE_NAME) { env.VS_DOCKER_IMAGE_NAME = "vs/vs-brxm16" }
+if (!env.VS_DOCKER_BUILDER_IMAGE_NAME) { env.VS_DOCKER_BUILDER_IMAGE_NAME = "vs/vs-brxm16-builder" }
 if (!env.VS_USE_DOCKER_BUILDER) { env.VS_USE_DOCKER_BUILDER = "TRUE" }
 if (!env.VS_RUN_BRC_STAGES) { env.VS_RUN_BRC_STAGES = "FALSE" }
 if (!env.VS_BRANCH_PROPERTIES_DIR) { env.VS_BRANCH_PROPERTIES_DIR = "ci/properties" }
@@ -101,7 +101,8 @@ if (!env.VS_BRXM_DSSR_SITES) { env.VS_BRXM_DSSR_SITES = "feature.visitscotland.c
 if (!env.VS_BRXM_PERSISTENCE_METHOD) { env.VS_BRXM_PERSISTENCE_METHOD = "h2" }
 if (!env.VS_BRXM_BVC_SPA_URL) { env.VS_BRXM_BVC_SPA_URL = "https://feature-businessevents.visitscotland.com" }
 if (!env.VS_BRXM_SVO_SPA_URL) { env.VS_BRXM_SVO_SPA_URL = "https://feature-support.visitscotland.org" }
-if (!env.VS_SSR_PROXY_ON) { env.VS_SSR_PROXY_ON = "TRUE" }
+echo "SSR Packaging has been disabled."
+env.VS_SSR_PROXY_ON = "FALSE"
 echo "==/Setting default application variables"
 
 echo "== Setting default container variables"
@@ -122,11 +123,6 @@ pipeline {
     triggers { cron( cron_string ) }
     environment {
         MAVEN_SETTINGS = credentials('maven-settings')
-    }
-
-    tools {
-        maven 'Maven 3.5.4'
-        jdk 'jdk11'
     }
 
     stages {
@@ -170,6 +166,7 @@ pipeline {
 			agent {
 				docker {
 					image '$VS_DOCKER_BUILDER_IMAGE_NAME'
+					alwaysPull 'true'
 					args '-v $JENKINS_HOME/.m2:$WORKSPACE/.m2:rw,z --env VS_AGENT_IS_DOCKER=TRUE'
 					label 'thisAgent'
 					reuseNode true
@@ -237,7 +234,7 @@ pipeline {
 				}
 			}
 			steps {
-				sh 'mvn test -Pdefault -P!fed-build'
+				sh 'mvn test -Pdefault'
 			}
 		} //end stage
 
@@ -251,7 +248,7 @@ pipeline {
 			}
 			steps {
 				// -- 20200712: QUESTION FOR SE, "brC does not recognise the package, maybe it needs Enterprise Features?"
-				sh 'mvn verify && mvn -Pdist-with-development-data -P!fed-build -DskipTests'
+				sh 'mvn verify && mvn -Pdist-with-development-data -DskipTests'
 			}
 			post {
 				success {

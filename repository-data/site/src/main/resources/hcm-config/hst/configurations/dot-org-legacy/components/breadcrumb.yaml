@@ -1,0 +1,9 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:components/breadcrumb:
+      jcr:primaryType: hst:component
+      hst:componentclassname: com.visitscotland.hippo.org.components.BreadcrumbComponent
+      hst:parameternames: [breadcrumb-link-not-found-mode, breadcrumb-add-content-based,
+        breadcrumb-menus, breadcrumb-separator]
+      hst:parametervalues: [hide, 'false', 'footermenu,main', '>']
+      hst:template: breadcrumb

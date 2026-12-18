@@ -12,6 +12,16 @@
   <description>www.visitscotland.com CMS Pages Repository Data For Site</description>
   <artifactId>dot-com-brxm-repository-data-site</artifactId>
 
+  <dependencies>
+    <!-- TODO: To be removed after dot-org freemarker is retired -->
+    <dependency>
+      <groupId>org.freemarker</groupId>
+      <artifactId>freemarker</artifactId>
+      <version>${freemarker.version}</version>
+    </dependency>
+
+
+  </dependencies>
   <build>
     <defaultGoal>install</defaultGoal>
     <plugins>

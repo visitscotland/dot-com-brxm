@@ -39,12 +39,12 @@ public class YoutubeApiService {
      */
     @Cacheable(value = "youtube", unless = "#result == null")
     public Optional<YoutubeVideo> getVideoInfo(String youtubeId) {
-        logger.debug("Retrieving information from YouTube API for video {}", youtubeId);
-        String youtubeApiKey = properties.getYoutubeApiKey();
-        if (Contract.isEmpty(properties.getYoutubeApiKey())) {
+        String youtubeApiKey = properties.getYoutubeApiKey().orElse(null);
+        if (youtubeApiKey == null) {
             logger.warn("No YouTube API key set");
             return Optional.empty();
         }
+        logger.debug("Retrieving information from YouTube API for video {}", youtubeId);
         try {
             YoutubeListResponse jsonResponse = requestMetadata(youtubeId);
             if (jsonResponse != null && jsonResponse.items.size() == 1 && jsonResponse.items.get(0) != null) {

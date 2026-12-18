@@ -1,5 +1,5 @@
 definitions:
   config:
     /hippo:configuration/hippo:modules/webfiles/hippo:moduleconfig:
-      watchedModules: [repository-data/webfiles]
+      watchedModules: [repository-data/bloat-webfiles]
       maxFileLengthKb: 4000

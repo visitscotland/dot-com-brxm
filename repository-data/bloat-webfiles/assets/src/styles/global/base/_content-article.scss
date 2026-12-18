@@ -1,0 +1,54 @@
+.content-article {
+    @include media-breakpoint-up(md) {
+        p {
+            font-size: vs-font-size(md);
+        }
+
+        &__layout {
+            display: flex;
+            gap: 5rem;
+        }
+
+        &__content-column {
+            flex: 1 1 0;
+        }
+
+        .article__summary {
+            font-size: vs-font-size(lg);
+            max-width: 75%;
+        }
+    }
+
+    h2 {
+        font-size: vs-font-size(sm);
+
+        @include media-breakpoint-up(md) {
+            font-size: vs-font-size(xxl);
+        }
+    }
+
+    ul,
+    ol {
+        padding-left: 1.2em;
+
+        @include media-breakpoint-up(md) {
+            font-size: vs-font-size(md);
+        }
+
+        li {
+            margin-bottom: vs-margin(sm);
+        }
+    }
+
+    &.error-page {
+        min-height: 200px;
+    }
+
+    .article-read-time {
+        padding: 0;
+    }
+
+    iframe {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,4 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:sitemenus/footermenu/Join our industry user panel:
+  jcr:primaryType: hst:sitemenuitem
+  hst:referencesitemapitem: who-we-are/contact/industry-user-panel
+  hst:repobased: false

@@ -3,3 +3,6 @@ definitions:
     visitscotland:
       uri: http://www.visitscotland.com/visitscotland/nt/1.0
       cnd: namespaces/visitscotland.cnd
+    bloat:
+      uri: http://www.onehippo.org/bloat/nt/1.0
+      cnd: namespaces/bloat.cnd

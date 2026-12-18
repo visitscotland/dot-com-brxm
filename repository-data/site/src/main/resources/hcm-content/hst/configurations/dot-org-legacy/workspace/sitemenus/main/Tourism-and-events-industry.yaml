@@ -1,0 +1,89 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:sitemenus/main/Tourism and events industry:
+  .meta:order-before: News
+  jcr:primaryType: hst:sitemenuitem
+  hst:referencesitemapitem: tourism-events-industry
+  hst:repobased: false
+  /Funding support:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: tourism-events-industry/funding-support
+    hst:repobased: false
+    /Rural Tourism Infrastructure Fund:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/funding-support/rural-tourism-infrastructure-fund
+      hst:repobased: false
+    /Supported events:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/funding-support/supported-events
+      hst:repobased: false
+    /Sustainable Destination Development Programme:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/funding-support/sustainable-destination-development
+      hst:repobased: false
+  /Industry groups:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: tourism-events-industry/groups
+    hst:repobased: false
+    /Events Industry Advisory Group:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/groups/events-industry-advisory
+      hst:repobased: false
+    /Tourism and Hospitality Industry Leadership Group:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/groups/tourism-hospitality-industry-leadership
+      hst:repobased: false
+    /Visitor management group:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/groups/visitor-management-group
+      hst:repobased: false
+  /Industry platforms:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: tourism-events-industry/platforms
+    hst:repobased: false
+    /National Events Conference:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/platforms/national-events-conference
+      hst:repobased: false
+    /Scottish Thistle Awards:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/platforms/scottish-thistle-awards
+      hst:repobased: false
+    /VisitScotland Connect:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/platforms/connect
+      hst:repobased: false
+  /Industry strategies:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: tourism-events-industry/strategies
+    hst:repobased: false
+    /Gaelic tourism strategy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/strategies/gaelic
+      hst:repobased: false
+    /Scotland_x0027_s agritourism strategy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/strategies/agritourism
+      hst:repobased: false
+    /Scotland_x0027_s National Events Strategy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/strategies/national-events
+      hst:repobased: false
+    /Scotland_x0027_s National Tourism Strategy:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/strategies/national-tourism
+      hst:repobased: false
+  /Scotland_x0027_s visitor economy:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: tourism-events-industry/visitor-economy
+    hst:repobased: false
+    /Visitor economy case studies:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: tourism-events-industry/visitor-economy/case-studies
+      hst:repobased: false
+  /Scottish tourism timeline:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: tourism-events-industry/timeline
+    hst:repobased: false
+  /Visitor levy guidance for local authorities:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: tourism-events-industry/visitor-levy
+    hst:repobased: false

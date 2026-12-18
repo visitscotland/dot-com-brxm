@@ -1,0 +1,11 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:containers/contactslist/main/form:
+  jcr:primaryType: hst:containeritemcomponent
+  hst:componentclassname: com.onehippo.cms7.eforms.hst.components.AutoDetectFormComponent
+  hst:iconpath: resources/addon/eforms/images/icons/form.png
+  hst:label: Enterprise Form
+  hst:parameternames: [form, eforms-from-email, eforms-from-name]
+  hst:parametervalues: [/content/documents/dot-org/forms/vip-programme-form, changeit@example.com,
+    ChangeIt]
+  hst:resourcetemplate: eforms-validation-default
+  hst:template: eforms-default
+  hst:xtype: HST.Item

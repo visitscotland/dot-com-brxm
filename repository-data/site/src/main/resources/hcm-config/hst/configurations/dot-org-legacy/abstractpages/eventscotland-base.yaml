@@ -1,0 +1,6 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/dot-org-legacy/hst:abstractpages/eventscotland-base:
+      jcr:primaryType: hst:component
+      hst:referencecomponent: hst:abstractpages/base
+      hst:template: eventscotland-base-layout

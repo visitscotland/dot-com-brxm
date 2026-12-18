@@ -1,0 +1,65 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:sitemenus/main/Who we are:
+  .meta:order-before: What we do
+  jcr:primaryType: hst:sitemenuitem
+  hst:referencesitemapitem: who-we-are
+  hst:repobased: false
+  /Our team:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: who-we-are/team
+    hst:repobased: false
+    /Our Board members:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/team/board
+      hst:repobased: false
+    /Our Chair:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/team/chair
+      hst:repobased: false
+    /Our Chief Executive:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/team/chief-executive
+      hst:repobased: false
+    /Our directorates:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/team/directorates
+      hst:repobased: false
+  /Jobs and careers:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: who-we-are/jobs-careers
+    hst:repobased: false
+    /Current vacancies:
+      jcr:primaryType: hst:sitemenuitem
+      hst:externallink: https://eiht.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
+      hst:repobased: false
+    /Our recruitment process:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/jobs-careers/recruitment-process
+      hst:repobased: false
+    /Our workforce:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/jobs-careers/life-at-visitscotland
+      hst:repobased: false
+  /Contact us:
+    jcr:primaryType: hst:sitemenuitem
+    hst:referencesitemapitem: who-we-are/contact
+    hst:repobased: false
+    /Feedback and complaints:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/contact/feedback-complaints
+      hst:repobased: false
+    /Industry user panel:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/contact/industry-user-panel
+      hst:repobased: false
+    /Influencer programmes:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/contact/influencer-programmes
+      hst:repobased: false
+    /Our office locations:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/contact/office-locations
+      hst:repobased: false
+    /Website feedback:
+      jcr:primaryType: hst:sitemenuitem
+      hst:referencesitemapitem: who-we-are/contact/website
+      hst:repobased: false

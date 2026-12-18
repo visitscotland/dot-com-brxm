@@ -1,0 +1,16 @@
+.skip-to-content {
+    &:focus-visible {
+        outline: none;
+    }
+
+    &__container {
+        background-color: $vs-saltire;
+        text-align: center;
+    }
+
+    &__text {
+        display: inline-block;
+        padding: 0.5rem;
+        color: $vs-snow;
+    }
+}

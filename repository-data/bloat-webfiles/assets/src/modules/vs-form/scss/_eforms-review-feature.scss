@@ -1,0 +1,89 @@
+.review-feature {
+    .reviewPage {
+        margin-top: 30px;
+
+        .eforms-fieldgroup {
+            border-color: vs-colors(gray-light);
+            margin-bottom: 70px;
+        }
+
+        .review-field {
+            .review-value {
+                font-size: 1rem;
+                font-weight: 400;
+                margin-bottom: 2rem;
+
+                .no-answer {
+                    color: vs-colors(gray-light);
+                    font-size: 0.9rem;
+                }
+            }
+
+            .review-label {
+                color: #1d1d1b;
+                margin-bottom: 0.5rem;
+                font-weight: 600;
+            }
+
+            &.likert-group {
+                .review-value {
+                    padding: 0 15px;
+
+                    .likert-a {
+                        color: vs-colors(gray-mid);
+                    }
+                }
+            }
+
+            &.checkbox-group,
+            &.radio-group {
+                .review-value {
+                    .group-item {
+                        border-color: #c2c8e1;
+                        display: flex;
+                        flex: 1 0 auto;
+                        min-height: 68px;
+                        margin: 0;
+                        padding: 1em 0.66em;
+                        border: 1px solid $input-border-color;
+                        line-height: 1.1;
+                        text-align: center;
+                        align-items: center;
+                        border-radius: 0.3rem;
+
+                        span {
+                            width: 100%;
+                            display: block;
+                            word-wrap: break-word;
+                        }
+                    }
+                }
+            }
+        }
+
+        fieldset .eforms-fieldgroup {
+            border: 0;
+            padding: 0 12px;
+            margin-bottom: 0;
+
+            legend {
+                padding: 0;
+                display: none;
+            }
+        }
+
+        .button--update {
+            position: absolute;
+            right: 60px;
+            bottom: -22px;
+            background: darken(vs-colors(gray-xxlight), 2%);
+            outline: 18px solid darken(vs-colors(gray-xxlight), 2%);
+
+            &:hover,
+            &:focus {
+                outline: 18px solid darken(vs-colors(gray-xxlight), 2%);
+                background: darken(vs-colors(gray-xxlight), 2%);
+            }
+        }
+    }
+}

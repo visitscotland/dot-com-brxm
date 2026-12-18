@@ -1,0 +1,120 @@
+definitions:
+  config:
+    /hippo:namespaces/bloat/ctaButtonCompound:
+      jcr:primaryType: hipposysedit:templatetype
+      jcr:mixinTypes: ['editor:editable', 'mix:referenceable']
+      jcr:uuid: d97713b6-6fdf-44d7-adc3-30b5de3a2838
+      /hipposysedit:nodetype:
+        jcr:primaryType: hippo:handle
+        jcr:mixinTypes: ['mix:referenceable']
+        jcr:uuid: 717826e0-1b04-4593-8dca-132fb952f2db
+        /hipposysedit:nodetype:
+          jcr:primaryType: hipposysedit:nodetype
+          jcr:mixinTypes: ['mix:referenceable', 'hipposysedit:remodel']
+          jcr:uuid: e43d8468-507c-4960-94e1-91bd637a4e4d
+          hipposysedit:node: true
+          hipposysedit:supertype: ['hippo:compound', 'hippostd:relaxed']
+          hipposysedit:uri: http://www.onehippo.org/bloat/nt/1.0
+          /ctaButtonText:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:ctaButtonText
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /ctaButtonExternalLink:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:ctaButtonExternalLink
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /ctaButtonInternalLink:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:ctaButtonInternalLink
+            hipposysedit:primary: false
+            hipposysedit:type: hippo:mirror
+          /ctaButtonAriaLabel:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:ctaButtonAriaLabel
+            hipposysedit:primary: false
+            hipposysedit:type: String
+          /ctaButtonStyle:
+            jcr:primaryType: hipposysedit:field
+            hipposysedit:mandatory: false
+            hipposysedit:multiple: false
+            hipposysedit:ordered: false
+            hipposysedit:path: bloat:ctaButtonStyle
+            hipposysedit:primary: false
+            hipposysedit:type: StaticDropdown
+      /hipposysedit:prototypes:
+        jcr:primaryType: hipposysedit:prototypeset
+        /hipposysedit:prototype:
+          jcr:primaryType: bloat:ctaButtonCompound
+          bloat:ctaButtonText: ''
+          bloat:ctaButtonExternalLink: ''
+          bloat:ctaButtonAriaLabel: ''
+          /bloat:ctaButtonInternalLink:
+            jcr:primaryType: hippo:mirror
+            hippo:docbase: cafebabe-cafe-babe-cafe-babecafebabe
+      /editor:templates:
+        jcr:primaryType: editor:templateset
+        /_default_:
+          jcr:primaryType: frontend:plugincluster
+          frontend:properties: [mode]
+          frontend:references: [wicket.model, model.compareTo, engine, validator.id]
+          frontend:services: [wicket.id, validator.id]
+          /root:
+            jcr:primaryType: frontend:plugin
+            item: ${cluster.id}.field
+            plugin.class: org.hippoecm.frontend.service.render.ListViewPlugin
+          /ctaButtonText:
+            jcr:primaryType: frontend:plugin
+            caption: CTA Button Text
+            field: ctaButtonText
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /ctaButtonExternalLink:
+            jcr:primaryType: frontend:plugin
+            caption: CTA Button External Link
+            field: ctaButtonExternalLink
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /ctaButtonInternalLink:
+            jcr:primaryType: frontend:plugin
+            caption: CTA Button Internal Link
+            field: ctaButtonInternalLink
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.NodeFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /ctaButtonAriaLabel:
+            jcr:primaryType: frontend:plugin
+            caption: CTA Button Aria Label
+            field: ctaButtonAriaLabel
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+          /ctaButtonStyle:
+            jcr:primaryType: frontend:plugin
+            caption: CTA Button Style
+            field: ctaButtonStyle
+            plugin.class: org.hippoecm.frontend.editor.plugins.field.PropertyFieldPlugin
+            wicket.id: ${cluster.id}.field
+            hint: ''
+            /cluster.options:
+              jcr:primaryType: frontend:pluginconfig
+              selectable.options: Primary,Secondary

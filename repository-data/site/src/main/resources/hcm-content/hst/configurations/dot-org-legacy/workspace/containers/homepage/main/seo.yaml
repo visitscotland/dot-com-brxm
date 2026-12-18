@@ -1,0 +1,20 @@
+/hst:hst/hst:configurations/dot-org-legacy/hst:workspace/hst:containers/homepage/main/seo:
+  jcr:primaryType: hst:containeritemcomponent
+  hst:componentclassname: org.onehippo.forge.seo.support.SEOHelperComponent
+  hst:iconpath: images/essentials/catalog-component-icons/seo.png
+  hst:label: SEO
+  hst:parameternames: [menu-name, site-dc-copyright-link, template-page-title, dc-language,
+    document-title-bean-props, dc-schema-link, site-title-in-template, menu-item-allow-expanded,
+    site-title, default-meta-description, document-description-bean-props, dc-terms-link,
+    enable-dc-language]
+  hst:parametervalues: [main, '', '%(siteTitle) - %(menuItem) - %(pageTitle) : %(keywords)',
+    '', title, 'http://purl.org/dc/elements/1.1/', 'off', 'off', The Corporate site
+      for Scotland's National Tourism Organisation - VisitScotland.org, 'Welcome to
+      VisitScotland.org, the corporate website for Scotland''s national tourism organisation.
+      Find tourism statistics and research, news, marketing campaigns, and advice
+      on how we can support your business.', 'Welcome to VisitScotland.org, the corporate
+      website for Scotland''s national tourism organisation. Find tourism statistics
+      and research, news, marketing campaigns, and advice on how we can support your
+      business.', 'http://purl.org/dc/terms/', '']
+  hst:template: seo
+  hst:xtype: hst.item
