@@ -29,6 +29,7 @@ public class EventHstQueryService {
                     .addDatesFilters()
                     .addPriceFilters().addLocationFilters()
                     .addSectorsFilters().addTopicsFilters()
+                    .addRegionsFilters()
                     .build();
 
             return hstQuery.execute();
@@ -64,7 +65,7 @@ public class EventHstQueryService {
                     .addPagination(getPageSize()).sort()
                     .addDatesFilters()
                     .addPriceFilters().addLocationFilters()
-                    .addInternationalFilters()
+                    .addMultiselectInternationalFilters()
                     .build();
 
             return hstQuery.execute();

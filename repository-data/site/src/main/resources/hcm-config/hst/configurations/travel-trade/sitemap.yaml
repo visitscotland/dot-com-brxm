@@ -258,7 +258,6 @@ definitions:
         jcr:primaryType: hst:sitemapitem
         hst:componentconfigurationid: hst:pages/pagenotfound
         hst:relativecontentpath: site/blog
-        hst:sitemapitemhandlerids: [translation-fallback]
         /_index_:
           jcr:primaryType: hst:sitemapitem
           hst:componentconfigurationid: hst:pages/pagenotfound
@@ -271,7 +270,6 @@ definitions:
           jcr:primaryType: hst:sitemapitem
           hst:componentconfigurationid: hst:pages/pagenotfound
           hst:relativecontentpath: ${parent}/${1}
-          hst:sitemapitemhandlerids: [translation-fallback]
           /_index_:
             jcr:primaryType: hst:sitemapitem
             hst:componentconfigurationid: hst:pages/pagenotfound
@@ -284,27 +282,22 @@ definitions:
             jcr:primaryType: hst:sitemapitem
             hst:componentconfigurationid: hst:pages/pagenotfound
             hst:relativecontentpath: ${parent}/${2}
-            hst:sitemapitemhandlerids: [translation-fallback]
             /_default_:
               jcr:primaryType: hst:sitemapitem
               hst:componentconfigurationid: hst:pages/pagenotfound
               hst:relativecontentpath: ${parent}/${3}
-              hst:sitemapitemhandlerids: [translation-fallback]
               /_default_:
                 jcr:primaryType: hst:sitemapitem
                 hst:componentconfigurationid: hst:pages/pagenotfound
                 hst:relativecontentpath: ${parent}/${4}
-                hst:sitemapitemhandlerids: [translation-fallback]
                 /_default_:
                   jcr:primaryType: hst:sitemapitem
                   hst:componentconfigurationid: hst:pages/pagenotfound
                   hst:relativecontentpath: ${parent}/${5}
-                  hst:sitemapitemhandlerids: [translation-fallback]
                   /_default_:
                     jcr:primaryType: hst:sitemapitem
                     hst:componentconfigurationid: hst:pages/pagenotfound
                     hst:relativecontentpath: ${parent}/${6}
-                    hst:sitemapitemhandlerids: [translation-fallback]
                     /_index_:
                       jcr:primaryType: hst:sitemapitem
                       hst:componentconfigurationid: hst:pages/pagenotfound
@@ -317,7 +310,6 @@ definitions:
                       jcr:primaryType: hst:sitemapitem
                       hst:componentconfigurationid: hst:pages/pagenotfound
                       hst:relativecontentpath: ${parent}/${7}
-                      hst:sitemapitemhandlerids: [translation-fallback]
                       /_index_:
                         jcr:primaryType: hst:sitemapitem
                         hst:componentconfigurationid: hst:pages/pagenotfound
@@ -330,7 +322,6 @@ definitions:
                         jcr:primaryType: hst:sitemapitem
                         hst:componentconfigurationid: hst:pages/pagenotfound
                         hst:relativecontentpath: ${parent}/${8}
-                        hst:sitemapitemhandlerids: [translation-fallback]
                         /_index_:
                           jcr:primaryType: hst:sitemapitem
                           hst:componentconfigurationid: hst:pages/pagenotfound
@@ -343,7 +334,6 @@ definitions:
                           jcr:primaryType: hst:sitemapitem
                           hst:componentconfigurationid: hst:pages/pagenotfound
                           hst:relativecontentpath: ${parent}/${9}
-                          hst:sitemapitemhandlerids: [translation-fallback]
                           /_index_:
                             jcr:primaryType: hst:sitemapitem
                             hst:componentconfigurationid: hst:pages/pagenotfound
